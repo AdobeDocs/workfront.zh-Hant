@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1974'
 ht-degree: 0%
 ---
 # 跨工作區記錄型別總覽
-
-
 
 <span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
 
@@ -128,6 +126,7 @@ ht-degree: 0%
   * 使其可從其他工作區連線
   * 建立及管理申請表單
   * 建立及管理自動化
+  * 建立和管理業務規則
 
 * 下列記錄會顯示在全域記錄型別的「主要」工作區中：
 
@@ -135,7 +134,7 @@ ht-degree: 0%
   * 在新增記錄的次要工作區中，從全域記錄型別新增記錄
 
     您從次要工作區新增的記錄會彙總並顯示在主要工作區中。 原始主要工作區的所有成員都會獲得其檢視許可權，且即使他們沒有次要工作區的許可權，也只能從主要工作區看見記錄。
-* 根據記錄從何處新增，您對主要工作區中顯示的記錄具有的許可權種類如下：
+* 根據記錄從何處新增，您在主要工作區中所顯示的記錄許可權種類如下：
 
   * 您對在主要工作區中建立的記錄擁有與對工作區和原始全域記錄型別相同的許可權。
   * 您對在次要工作區中建立的記錄擁有與對次要工作區以及該工作區中的全域記錄型別相同的許可權。
@@ -158,7 +157,9 @@ ht-degree: 0%
 
   在原始工作區中建立的欄位設定在所有成員的次要工作區中是唯讀的，無論其在次要工作區上的許可權為何。
 
-  次要工作區管理員無法修改原始工作區中設定的欄位設定。 只有原始工作區的工作區管理員才能修改原始工作區中的欄位設定。
+  次要工作區管理員無法修改原始工作區中設定的欄位設定。 只有原始工作區的工作區管理員可以修改原始工作區中的欄位設定。
+
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
 
 ### 關於次要工作區中全域記錄型別的考量事項
 
@@ -170,7 +171,7 @@ ht-degree: 0%
 
   * 刪除它。
 
-    從次要工作區中刪除記錄型別只會將其從次要工作區中移除， 從次要工作區新增至此的記錄和欄位也會從次要空間刪除。 新增至次要空間的記錄會保留在主要工作區中。 這不會從其原始工作區或已新增記錄型別的任何其他次要工作區中刪除記錄型別。
+    從次要工作區中刪除記錄型別只會將其從次要工作區中移除， 從次要工作區新增至此的記錄也會從次要空間刪除。 新增至次要空間的記錄會保留在主要工作區中。 這不會從其原始工作區或已新增記錄型別的任何其他次要工作區中刪除記錄型別。
 
     如需詳細資訊，請參閱[刪除記錄型別](/help/quicksilver/planning/architecture/delete-record-types.md)。
 
@@ -186,16 +187,30 @@ ht-degree: 0%
 
     如需詳細資訊，請參閱[共用檢視](/help/quicksilver/planning/access/share-views.md)。
 
+  <div class="preview">
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
+  * 建立和管理業務規則
+
+    新增至次要工作區中記錄型別的商業規則僅適用於此工作區中的記錄。
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
+
+
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
