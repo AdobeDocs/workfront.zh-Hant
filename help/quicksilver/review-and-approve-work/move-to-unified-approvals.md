@@ -6,7 +6,7 @@ description: 瞭解當您的組織移至支援統一核准的Workfront版本時�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 1%
@@ -23,7 +23,7 @@ Adobe雲端儲存空間專案預設使用統一核准。 本文說明與舊版�
 
 ## 瞭解從舊版檔案核准到統一核准的變更
 
-|  | 舊版檔案核准 | 整合式核准 |
+|  | 舊版檔案核准 | 統一核准 |
 | --- | --- | --- |
 | 核准者和稽核者 | 僅由個別使用者核准 | 由個別使用者或團隊核准或檢閱 |
 | 截止日期和提醒 | 沒有自動提醒 | 72小時、24小時及到期日的自動提醒 |
@@ -41,7 +41,7 @@ Adobe雲端儲存空間專案預設使用統一核准。 本文說明與舊版�
 ## 準備移動
 
 * 與一般使用者共用[開始進行統一檢閱和核准](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)文章。
-* 檢閱您現有的Workfront Fusion案例。 如果您使用含校訂的舊版檔案核准，請先參閱[更新Workfront Fusion案例以進行統一檢閱和核准](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)，然後再將團隊帶入Adobe雲端儲存空間。
+* 檢閱您現有的Workfront Fusion案例。 如果您使用含校訂的舊版檔案核准，請先參閱[更新Workfront Fusion案例以進行統一檢閱和核准](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)，然後再將團隊帶入Adobe雲端儲存空間。
 * 在畫布儀表板中設定檢閱和核准儀表板，以取代任何舊版核准報告。 如需詳細資訊，請參閱[建立稽核與核准儀表板](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md)。
 
 

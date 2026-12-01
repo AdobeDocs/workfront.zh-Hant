@@ -30,14 +30,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '417'
 ht-degree: 7%
 ---
 # 提醒核准者已提交的核准
 
-您可以提醒核准者下列物件的擱置核准： 
+您可以提醒核准者下列物件的擱置核准：
 
 * 存取要求
 * 文件
@@ -104,7 +104,7 @@ ht-degree: 7%
 
 1. 在&#x200B;**工作清單**&#x200B;區域中，前往我已提交的&#x200B;**核准**&#x200B;群組。
 
-1. 在工作清單中選取&#x200B;**存取要求**&#x200B;核准。
+1. 在工作清單中，Select並核准&#x200B;**存取要求**。
 
    這會開啟工作清單右側的存取要求。
 

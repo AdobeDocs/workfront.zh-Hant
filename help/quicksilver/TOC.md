@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14829'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -1947,6 +1947,7 @@ ht-degree: 2%
     * [規劃您的Adobe雲端儲存空間轉出](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md)
     * [為您的組織啟用Adobe雲端儲存空間](administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md)
     * [將舊版物件轉換為Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)
+    * [更新Workfront Fusion案例以進行統一檢閱和核准](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)
   * 工作核准 {#work-approvals}
     * [工作核准](review-and-approve-work/manage-approvals/manage-approvals.md)
     * [核准程序概觀](review-and-approve-work/manage-approvals/approval-process-in-workfront.md)
@@ -2112,7 +2113,6 @@ ht-degree: 2%
     * [透過Frame.io整合開始使用Adobe Express和Workfront](/help/quicksilver/review-and-approve-work/native-integrations/frame-io/express-wf-frame.md)
   * 核准的秘訣、技巧和疑難排解 {#ttt-approvals}
     * [核准的秘訣、技巧和疑難排解：文章索引](review-and-approve-work/tips-tricks-troubleshooting-approvals/tips-tricks-troubleshooting-approvals.md)
-    * [更新Workfront Fusion案例以進行統一檢閱和核准](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)
     * [檢視所有使用者的校訂和檔案決策數量](review-and-approve-work/tips-tricks-troubleshooting-approvals/view-number-of-decisions-for-users.md)
 * 時程表 {#timesheets}
   * [時程表：文章索引](timesheets/timesheets-all.md)

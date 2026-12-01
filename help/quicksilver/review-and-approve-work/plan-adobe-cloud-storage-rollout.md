@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -72,7 +72,7 @@ Adobe雲端儲存空間會強制實施嚴格的命名規則，而Workfront會自
 
 ### 圍繞Workfront Fusion進行規劃
 
-現有的校訂型Fusion案例會繼續用於舊版專案，但不會自動用於Adobe雲端儲存空間專案。 將依賴這些情境的團隊帶入Adobe雲端儲存空間之前，請將每個情境分類為「編輯」、「重建」或「淘汰」。 如需詳細資訊，請參閱[更新Workfront Fusion的整合稽核與核准案例](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)。
+現有的校訂型Fusion案例會繼續用於舊版專案，但不會自動用於Adobe雲端儲存空間專案。 將依賴這些情境的團隊帶入Adobe雲端儲存空間之前，請將每個情境分類為「編輯」、「重建」或「淘汰」。 如需詳細資訊，請參閱[更新Workfront Fusion的整合稽核與核准案例](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。
 
 ### 規劃報告變更
 

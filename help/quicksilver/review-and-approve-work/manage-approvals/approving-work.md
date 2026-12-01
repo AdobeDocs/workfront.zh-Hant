@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '851'
 ht-degree: 3%
@@ -64,7 +64,7 @@ ht-degree: 3%
   <tr> 
    <td role="rowheader">Adobe Workfront授權</td> 
    <td> 
-   <p>投稿人或以上</p>
+   <p>淺色或更高</p>
    <p>評論或以上</p> </td> 
   </tr> 
   <tr> 
@@ -99,7 +99,7 @@ ht-degree: 3%
    >指派給工作角色或群組的核准未顯示在首頁中。 指派給團隊的核准會顯示在每個團隊成員的「我的核准」小工具中。
 
 
-1. 選取您要進行核准決定的專案。
+1. Select您要做出核准決定的專案。
 
    ![我的核准Widget](assets/my-approvals-widget.png)
 
@@ -195,7 +195,7 @@ ht-degree: 3%
 ## 直接從檔案核准檔案
 
 1. 移至檔案區域，其中包含需要您核准的檔案。
-1. 選取檔案，然後按一下&#x200B;**核准**、**變更**&#x200B;或&#x200B;**拒絕**。\
+1. Select檔案，然後按一下&#x200B;**核准**、**變更**&#x200B;或&#x200B;**拒絕**。\
    ![核准檔案](assets/approval-approve-document-350x215.png)\
    ![檔案核准](assets/document-approval-350x199.png)
 
