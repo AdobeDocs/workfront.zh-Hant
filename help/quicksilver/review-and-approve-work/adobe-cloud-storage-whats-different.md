@@ -6,7 +6,7 @@ description: 瞭解Adobe雲端儲存體物件的主要差異，包括新的檔�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -162,4 +162,4 @@ For more information, see [Plan your Adobe cloud storage rollout](/help/quicksil
 
 建置在舊版校訂上的現有Workfront Fusion案例不會自動針對Adobe雲端儲存空間專案運作。 校訂特定的模組、webhook和API端點在某些情況下有直接的同等功能，而在其他情況下會有重大變更。 範圍設定為舊版專案的情境照常運作。
 
-如需常見情境型別所受影響的詳細資訊，以及如何根據情境的功能將每個情境分類為「編輯」、「重新建置」或「淘汰」，請參閱[更新Workfront Fusion情境以進行統一稽核和核准](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md)。
+如需常見情境型別所受影響的詳細資訊，以及如何根據情境的功能將每個情境分類為「編輯」、「重新建置」或「淘汰」，請參閱[更新Workfront Fusion情境以進行統一稽核和核准](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。
