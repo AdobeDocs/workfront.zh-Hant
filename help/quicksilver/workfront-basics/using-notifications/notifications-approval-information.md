@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9803bd48a48eee4fc1df34e902b443f0306a63e5
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
 source-wordcount: '704'
 ht-degree: 0%
@@ -25,7 +25,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->這些通知僅適用於舊版檔案核准。 如需統一核准通知，請參閱[通知：統一核准](notifications-unified-approvals.md)。
+>這些通知僅適用於舊版檔案核准。 如需統一核准通知，請參閱[通知：統一核准](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)。
 
 另請參閱[事件通知](../../workfront-basics/using-notifications/event-notifications.md)。
 

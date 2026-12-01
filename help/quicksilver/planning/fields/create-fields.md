@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 1%
 ---
 <!--
@@ -246,6 +246,13 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 按一下您要為其建立欄位記錄的工作區。
 
    工作區隨即開啟，且記錄型別隨即顯示。
+
+   >[!TIP]
+   >
+   >您無法在其次要工作區<!--in the Production environment-->中建立全域記錄型別的欄位。
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. 按一下記錄型別的卡片。
 
@@ -483,17 +490,17 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
    * **日期格式**：您要在此欄位中顯示的日期格式型別。<!--update this casing - submitted bug for it-->
-   * 從下列格式中選取：
+   * Select的下列格式：
      * **短整數**： 6/9/26
      * **Medium**：2026年6月9日
      * **長** 2026年6月9日
-     * **包含時間**：若要包含時間戳記，請選取此選項。 預設會取消選取此選項。 您無法包含儲存欄位後的時間。
+     * **包含時間**：如果您想要包含時間戳記，請Select此選項。 預設會取消選取此選項。 您無法包含儲存欄位後的時間。
 
-   * 從下列選項中選取：
+   * 從下列選項選取Select：
 
      * **24hr**：例如： 18:00
      * **12hr**：例如：下午6:00
-     * **對所有使用者顯示相同的時區**，然後選取&#x200B;**時區**：如果您想要對所有檢視欄位的人顯示相同的時戳，而不論其使用者的時區為何，請選取此選項。 選取的時區會新增至此欄位的欄標題。
+     * **向所有使用者顯示相同的時區**，然後選取&#x200B;**時區**：如果您想要為所有檢視欄位的人顯示相同的時戳，而不論其使用者的時區為何，請選取Select。 選取的時區會新增至此欄位的欄標題。
 
 1. 按一下「**建立**」。
 
@@ -522,7 +529,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
     * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
     -->
    * **精確度**：您要為欄位記錄的小數位數。 您最多可以顯示6個小數位數。
-   * **允許負數**：如果您要在此欄位中允許負數，請選取此選項。 預設會取消選取此選項。
+   * **允許負數**：如果您要在此欄位中允許負數，請Select此選項。 預設會取消選取此選項。
 
    >[!NOTE]
    >
@@ -552,13 +559,13 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
    * **精確度**：您要為欄位記錄的小數位數。 您最多可以顯示6個小數位數。
-   * **允許負數**：若要允許此欄位中有負百分比值，請選取此選項。 預設會取消選取此選項。
+   * **允許負數**：如果您想要允許此欄位中的負百分比值，請Select此選項。 預設會取消選取此選項。
 
      >[!NOTE]
      >
      >如果您選取「允許負數」，且負值儲存在附加欄位的記錄上，則以後無法再取消選取設定。
 
-   * **顯示為**：從下拉式功能表，選擇百分比值在表格檢視中的顯示方式。 從下列選項中選取：
+   * **顯示為**：從下拉式功能表，選擇百分比值在表格檢視中的顯示方式。 從下列選項選取Select：
      * **數字**：百分比值顯示為後面跟著百分比符號的數字。
      * **列**：百分比值會在百分比數字旁顯示成列。 長條的填色顏色表示百分比值。 這是預設選取範圍。
      * **圓形**：百分比值在百分比數字旁邊顯示為圓形的外框。 圓形外框的填色顏色表示百分比值。
@@ -592,7 +599,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
    * **貨幣**：您要在此欄位中顯示的貨幣型別。 這是一份國際標準化組織(ISO)的貨幣清單。
    * **精確度**：您要為欄位記錄的小數位數。 您最多可以顯示6個小數。
-   * **允許負數**：如果您要允許此欄位中有負貨幣值，請選取此選項。 預設會取消選取此選項。
+   * **允許負數**：如果您想要允許此欄位中的負貨幣值，請Select此選項。 預設會取消選取此選項。
 
    >[!NOTE]
    >
@@ -711,7 +718,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 在&#x200B;**新欄位**&#x200B;索引標籤中新增下列資訊：
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
-   * **允許多個值**：如果您要允許使用者在此欄位中新增一個以上的使用者，請選取此選項。 預設會取消選取此選項。
+   * **允許多個值**：如果您想要允許使用者在此欄位中新增一個以上的使用者，請Select此選項。 預設會取消選取此選項。
 
    >[!NOTE]
    >
@@ -763,16 +770,16 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。<!--this might change and they might prepopulate it with "Created date"-->
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
-   * **日期格式**：從下列格式選取：
+   * **日期格式**：來自下列格式的Select：
 
      * **地區**：符合瀏覽器的地區。
      * **標準**： 05/16/2023
      * **長**：2023年5月16日
      * **歐洲**： 16/05/2023
      * **ISO**： 2023-05-16
-   * **包含時間**：若要包含時間戳記，請選取此選項。 預設會取消選取此選項。 您無法包含儲存欄位後的時間。
+   * **包含時間**：如果您想要包含時間戳記，請Select此選項。 預設會取消選取此選項。 您無法包含儲存欄位後的時間。
 
-     從下列選項中選取：
+     從下列選項選取Select：
 
      * **24hr**：例如： 18:00
      * **12hr**：例如：下午6:00
@@ -812,16 +819,16 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。<!--this might change and they might prepopulate it with "Created date"-->
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
-   * **日期格式**：從下列格式選取：
+   * **日期格式**：來自下列格式的Select：
 
      * **地區**：符合瀏覽器的地區。
      * **標準**： 05/16/2023
      * **長**：2023年5月16日
      * **歐洲**： 16/05/2023
      * **ISO**： 2023-05-16
-   * **包含時間**：若要包含時間戳記，請選取此選項。 預設會取消選取此選項。 您無法包含儲存欄位後的時間。
+   * **包含時間**：如果您想要包含時間戳記，請Select此選項。 預設會取消選取此選項。 您無法包含儲存欄位後的時間。
 
-     從下列選項中選取：
+     從下列選項選取Select：
 
      * **24hr**：例如： 18:00
      * **12hr**：例如：下午6:00

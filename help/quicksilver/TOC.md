@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: f99606351c7bf862b535f1a8c83f7a35ef3053c3
+source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
 workflow-type: tm+mt
-source-wordcount: '14829'
+source-wordcount: '14779'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -1028,6 +1028,7 @@ ht-degree: 2%
     * [通知：關於指派給我的工作的資訊](workfront-basics/using-notifications/notifications-information-about-work-assigned-to-me.md)
     * [通知：其他資訊](workfront-basics/using-notifications/notifications-misc-information.md)
     * [通知：我已進行的請求](workfront-basics/using-notifications/notifications-requests-i-have-made.md)
+    * [通知：統一核准](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md)
   * 授予物件許可權並請求物件 {#grant-request-object-permissions}
     * [授予物件許可權並請求物件：文章索引](workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
     * [物件許可權共用概觀](workfront-basics/grant-and-request-access-to-objects/sharing-permissions-on-objects-overview.md)
