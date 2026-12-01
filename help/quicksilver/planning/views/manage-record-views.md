@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '1394'
 ht-degree: 2%
@@ -234,6 +234,23 @@ Old:
   >
   >某些檢視元素並非對所有檢視都可用。
 
+<!--    
+<div class="preview">
+
+* Record views are organized in the following sections, by default: 
+
+    * **My views**: Views you created. 
+    * **Shared views**: Views shared with you by others. 
+    * **System views**: Views created by the system. System views are available only for list views. 
+
+    You cannot rename of modify default view sections. 
+
+* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+
+</div>
+-->
+
+<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## 記錄檢視之間的相似之處和差異
 
@@ -293,13 +310,15 @@ Old:
 
 1. 按一下目前檢視名稱旁邊的下拉式清單圖示![下拉式清單圖示](assets/drop-down-icon.png)，然後按一下&#x200B;**+新增檢視**。
 
-1. 從下列檢視型別中選取：
+1. 來自下列檢視型別的Select：
 
    * 表格
    * 時間軸
    * 行事曆
 
-1. 選擇檢視型別，然後按一下[建立]。**&#x200B;** 新檢視會新增至下拉式功能表。
+1. 選擇檢視型別，然後按一下[建立]。**** 新檢視已新增至下拉式功能表<!--<span class="preview">in the **My views** section</span>-->。
+
+   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
 
    >[!TIP]
    >
@@ -312,6 +331,17 @@ Old:
 
    ![建立檢視方塊](assets/create-view-box.png)
 
+   <!--
+    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
+        <span class="preview">Or</span>
+        <span class="preview">Click **New section** to create a section.</span>
+        <span class="preview">The **New section** box opens.</span>
+    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
+        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
+        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
+        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
+    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
+    -->
 1. （選擇性）若要編輯現有檢視，請按一下目前檢視名稱右側的下拉式功能表，然後在&#x200B;**搜尋**&#x200B;欄位中輸入檢視名稱，然後在鍵盤上按Enter鍵。
 
    >[!TIP]
@@ -337,7 +367,7 @@ Old:
 
    數字是自動產生的增量。
 
-1. （視條件而定）針對將在時間軸或行事曆檢視中顯示的記錄，選取&#x200B;**開始**&#x200B;和&#x200B;**結束日期**。
+1. （視條件而定）對於將在時間軸或行事曆檢視中顯示的記錄，Select會提供&#x200B;**開始**&#x200B;和&#x200B;**結束日期**。
 
    >[!NOTE]
    >

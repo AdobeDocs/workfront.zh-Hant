@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2016'
 ht-degree: 1%
@@ -248,7 +248,7 @@ Old:
 
    ![與團隊共用檢視](assets/share-view-with-team-expanding-arrow-highlighted.png)
 
-1. 從下拉式功能表中選取下列其中一個許可權等級：
+1. 從下拉式選單中選取Select的下列其中一個許可權層級：
    * 檢視
    * 管理
 
@@ -258,7 +258,7 @@ Old:
 
 1. 按一下「**儲存**」。
 
-   您共用檢視的使用者會同時收到應用程式內和電子郵件通知，告知其擁有檢視的許可權。
+   您共用檢視的使用者會同時收到應用程式內和電子郵件通知，告知其擁有檢視的許可權。<!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
 
 1. 與他人共用複製的連結。 收到連結的使用者必須是作用中使用者，並登入Workfront，才能存取記錄型別頁面並在選取的檢視中顯示該頁面。
 
@@ -371,7 +371,7 @@ Old:
      ![檢視](assets/in-app-notification-for-access-request-for-view.png)存取要求的應用程式內通知
 1. （視條件而定）從Workfront的通知區域，按一下應用程式內通知
 或
-在電子郵件通知中，按一下&#x200B;**檢視所有通知**，然後按一下清單中的通知。
+在電子郵件通知中，按一下**檢視所有通知**，然後按一下清單中的通知。
 
    顯示&#x200B;**擱置中的存取要求**&#x200B;方塊。
 
@@ -379,7 +379,7 @@ Old:
 1. （選擇性）對於您要核准其許可權的使用者，從使用者名稱右側的下拉式功能表中選取下列選項之一：
    * **檢視**
    * **管理**
-1. 選取您要核准或拒絕許可權的使用者，然後按一下&#x200B;**全部核准**&#x200B;或&#x200B;**全部拒絕**。
+1. Select您要核准或拒絕許可權的使用者，然後按一下[核准全部] **或[拒絕全部]**。****
 1. 按一下&#x200B;**擱置存取要求**&#x200B;左側的向左箭頭，然後按一下&#x200B;**儲存**。
 
    如果您核准請求，使用者會新增至檢視的共用方塊。 請求許可權的使用者會收到一封電子郵件，確認其請求已核准。<!--will they also get an in-app notification??-->

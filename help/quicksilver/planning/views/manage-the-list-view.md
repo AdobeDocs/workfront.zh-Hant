@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '2096'
 ht-degree: 0%
@@ -181,6 +181,7 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >檢視會在整個系統中共用。 如果您為一個記錄型別建立「專案」檢視，則可以在顯示已連線專案的其他記錄型別上檢視它。
+      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
 
    1. 將滑鼠停留在現有檢視的名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下下列其中一項：
       * **重新命名**，為檢視提供新名稱
@@ -279,7 +280,7 @@ Removed - more direct steps below:
          格式會立即套用至清單檢視。
          **格式化儲存格**&#x200B;圖示旁有一個藍點，表示檢視已套用特殊格式。
 
-   1. （選擇性）按一下&#x200B;**群組**&#x200B;圖示![群組圖示](assets/grouping-icon.png)，以共用欄位將清單中的專案群組。 選取其中一個選項，或使用搜尋列來尋找欄位。
+   1. （選擇性）按一下&#x200B;**群組**&#x200B;圖示![群組圖示](assets/grouping-icon.png)，以共用欄位將清單中的專案群組。 Select其中一個選項，或使用搜尋列尋找欄位。
 
       該欄位必須是清單中的欄，然後才能按它分組。 並非所有欄位型別都可用於分組。
 
@@ -317,7 +318,7 @@ Removed - more direct steps below:
 
    或
 
-   選取一或多個專案，並注意清單底部的動作列，然後按一下下列其中一項（如果可用）。
+   Select顯示一或多個專案，並注意清單底部的動作列，然後按一下下列其中一項（如果可用）。
 
    根據您從哪個區域存取清單檢視，按一下下列其中一個選項：
 
