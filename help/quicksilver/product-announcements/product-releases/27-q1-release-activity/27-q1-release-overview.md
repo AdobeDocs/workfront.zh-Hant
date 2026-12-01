@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 2%
 ---
 
@@ -58,7 +58,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">適用於Workfront Planning的環境升級</a></p>
-                <p>[!BADGE Off Schedule]{type=Neutral}</p>
+                <p>[！BADGE Off Schedule]{type=Neutral}</p>
                 <p>Workfront管理員現在可以將Workfront Planning工作區及其物件從一個環境提升至另一個環境。</p>
             </td>
             <td><p>2026年12月17日</p></td>
@@ -95,7 +95,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md">變更記錄現在會追蹤畫布控制面板物件</a></p>
-                <p>[!BADGE Off Schedule]{type=Neutral}</p>
+                <p>[！BADGE Off Schedule]{type=Neutral}</p>
                 <p>「變更歷史記錄」現在會記錄建立、更新或刪除畫布控制面板或報表的人員、變更時間以及變更內容。</p>
             </td>
             <td><p>2026年10月29日</p></td>
@@ -142,7 +142,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">設定攝入協調員預先建立的AI共同作業人員</a></p>
-                <p>[!BADGE 同時發行]{type=Neutral}</p>
+                <p>[！BADGE同時發行]{type=Neutral}</p>
                 <p>管理員現在可以將攝入協調員（預先建立的AI共同作業人員）設定為工作代理程式，以檢查資訊是否遺失、不明確或不一致的問題。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -152,7 +152,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">使用Writer教戰手冊建立工作代理</a></p>
-                <p>[!BADGE 同時發行]{type=Neutral}</p>
+                <p>[！BADGE同時發行]{type=Neutral}</p>
                 <p>您現在可以使用Writer教戰手冊來建立工作代理。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -162,7 +162,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">工作代理程式：Adobe原生支援</a></p>
-                <p>[!BADGE 同時發行]{type=Neutral}</p>
+                <p>[！BADGE同時發行]{type=Neutral}</p>
                 <p>您現在可以建立使用CX Enterprise Coworker collaborator （由CX Enterprise Coworker Agent Orchestrator提供支援的Adobe代理程式）的工作代理程式，而不需要設定外部平台或輸入外部認證。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -192,11 +192,21 @@ ht-degree: 2%
             <td><strong>快速發行</strong></td>
             <td><strong>每季</strong></td>
         </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">評估Adobe雲端儲存空間的Workfront Fusion案例，並進行統一檢閱和核准</a></p>
+                <p>您現在可以使用Fusion移轉評估技能，在移到支援Workfront雲端儲存空間以及統一檢閱和核准的Workfront版本之前，找出哪些Adobe Fusion案例需要更新。 </p>
+                <p>重要：此技能是移轉工具，不會變更Workfront或您的案例。</p>
+            </td>
+            <td><p>不適用</p></td>
+            <td><p>不適用</p></td>
+            <td><p>不適用</p></td>
+        </tr>
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Adobe Cloud Drive v1.2.0中的新功能</a></p>
-                <p>[!BADGE 同時發行]{type=Neutral}</p>
-                <p>[!BADGE Workflow Ultimate]{type=Informative}</p>
+                <p>[！BADGE同時發行]{type=Neutral}</p>
+                <p>[！BADGE Workflow Ultimate]{type=Informative}</p>
                 <p>Adobe Cloud Drive v1.2.0匯入Direct Upload、暫停並繼續同步、版本記錄、本機儲存空間管理、同步活動以及Workfront中的開啟。</p>
             </td>
             <td><p>2026年11月25日</p></td>
@@ -298,7 +308,7 @@ ht-degree: 2%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md">無法使用的狀態指引</a></p>
-                <p>[!BADGE Off Schedule]{type=Neutral}</p>
+                <p>[！BADGE Off Schedule]{type=Neutral}</p>
                 <p>當已儲存的問題、任務或專案狀態無法使用時，現在會出現警告，說明原因並顯示已儲存的狀態代碼。</p>
             </td>
             <td><p>2026年11月4</p></td>
@@ -445,7 +455,7 @@ ht-degree: 2%
 
 * 將基礎架構(Electron)更新至最新版本，該版本會在Chrome版本156上執行，以提升效能和安全性。
 
-如需有關下載和更新案頭校訂檢視器的資訊，請參閱[更新案頭校訂檢視器](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)。
+如需有關下載和更新案頭校訂檢視器的資訊，請參閱[更新案頭校訂檢視器](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)。
 
 ## 公告
 
@@ -487,14 +497,14 @@ Workfront Planning現在包含創意空間，這是團隊可以擷取、組織�
 
 作為報表中的替代專案，您可以使用建議的文字模式代碼（視需要使用`costRates`或`billingRates`）：
 
-    &grave;&grave;
+    ``
     displayname=Test
     listdelimiter=&lt;br>
     listmethod=nested(costRates)。lists
     type=iterate
     valueexpression=CONCAT({startDate}，&quot; - &quot;，{endDate}，&quot;： &quot;，{value})
     valueformat=HTML
-    &grave;&grave;
+    ``
 
 有關工作角色費率的資訊，請參閱[建立和管理工作角色](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)。
 
@@ -502,10 +512,10 @@ Workfront Planning現在包含創意空間，這是團隊可以擷取、組織�
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=zh-Hant).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
 ### 訓練更新
 
-探索每個Adobe Workfront產品版本的學習計畫、學習路徑、影片和指南的最新更新。 如需詳細資訊，請參閱[Workfront教學課程頁面](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html?lang=zh-Hant)的「新增功能」一節。
+探索每個Adobe Workfront產品版本的學習計畫、學習路徑、影片和指南的最新更新。 如需詳細資訊，請參閱[Workfront教學課程頁面](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/home.html)的「新增功能」一節。
