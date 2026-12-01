@@ -316,7 +316,7 @@ Old:
    * 時間軸
    * 行事曆
 
-1. 選擇檢視型別，然後按一下[建立]。**** 新檢視已新增至下拉式功能表<!--<span class="preview">in the **My views** section</span>-->。
+1. 選擇檢視型別，然後按一下[建立]。**&#x200B;** 新檢視已新增至下拉式功能表<!--<span class="preview">in the **My views** section</span>-->。
 
    <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
 
