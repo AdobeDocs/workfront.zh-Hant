@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 2%
@@ -362,7 +362,7 @@ Old:
      * 上次修改者
      * 記錄 ID
    * 公式欄位和查詢欄位具有與其欄位格式相對應的彙總。
-   * 彙總器會在計算熒幕上載入的所有記錄（而非所有可用的記錄）時顯示結果。
+   * 計算熒幕上載入的所有記錄（而非所有可用的記錄）時，<!--column-level <span class="preview">or group-level</span>-->彙總器會顯示結果。
 
 
 
