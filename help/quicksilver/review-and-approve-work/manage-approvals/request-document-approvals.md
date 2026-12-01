@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '557'
 ht-degree: 3%
@@ -61,7 +61,7 @@ ht-degree: 3%
   <tr> 
    <td role="rowheader">Adobe Workfront授權</td> 
    <td>
-   <p>貢獻或更高</p>
+   <p>淺色或更高</p>
    <p>評論或以上</p>
    </td> 
   </tr> 

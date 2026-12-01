@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 2%
@@ -68,7 +68,7 @@ ht-degree: 2%
   <tr> 
    <td role="rowheader">Adobe Workfront授權</td> 
    <td>
-   <p></p>貢獻或更高</p>
+   <p></p>淺色或更高</p>
    <p>評論或以上</p>
    </td> 
   </tr> 
@@ -96,7 +96,7 @@ ht-degree: 2%
 * 在「首頁」區域中
 
   * 所有等待您核准的專案、任務、問題、時程表、檔案、存取權和<span class="preview">Workfront計畫請求</span>都會顯示在首頁區域的我的核准Widget中。
-  * 當您選擇我已提交的核准篩選選項時，您自己提交的核准也會顯示在首頁區域的我的核准Widget中。 如需詳細資訊，請參閱本文中[首頁]區域[&#128279;](#review-work-you-submit-for-approval-in-the-home-area)一節中的檢閱您提交核准的工作。
+  * 當您選擇我已提交的核准篩選選項時，您自己提交的核准也會顯示在首頁區域的我的核准Widget中。 如需詳細資訊，請參閱本文中[首頁]區域](#review-work-you-submit-for-approval-in-the-home-area)一節中的[檢閱您提交核准的工作。
   * 當專案、任務或問題標籤為「已解決」、「保留」、「已關閉」或「已取消」時，工作核准會從「我的核准」Widget中移除。
   * 當檔案或校訂工作流程完成或刪除時，整合檔案和校訂核准會從我的核准Widget中移除。
 

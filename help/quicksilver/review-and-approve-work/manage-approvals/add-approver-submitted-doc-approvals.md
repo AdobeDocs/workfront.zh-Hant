@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '297'
 ht-degree: 6%
@@ -55,7 +55,7 @@ ht-degree: 6%
   <tr> 
    <td role="rowheader">Adobe Workfront授權</td> 
    <td> 
-   <p>投稿人或以上</p> 
+   <p>淺色或更高</p> 
    <p>評論或以上</p> </td> 
   </tr> 
   <tr> 
@@ -86,7 +86,7 @@ ht-degree: 6%
 
 1. 在&#x200B;**工作清單**&#x200B;區域中，前往我已提交的&#x200B;**核准**&#x200B;群組。
 
-1. 選取&#x200B;**檔案**&#x200B;核准。
+1. Select **檔案**&#x200B;核准。
 
 1. 按一下右面板右上角的&#x200B;**管理核准**。
 1. 在&#x200B;**請某人核准此檔案**&#x200B;方塊中，輸入核准者的名稱。
