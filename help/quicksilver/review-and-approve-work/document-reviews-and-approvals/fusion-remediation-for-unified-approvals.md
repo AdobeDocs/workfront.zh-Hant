@@ -39,7 +39,7 @@ Fusion移轉評估技能會透過Adobe Workfront Fusion MCP伺服器讀取您的
 
 您必須先完成下列步驟，才能使用此技能：
 
-* 使用Adobe Workfront Fusion MCP伺服器將Fusion連線至您的AI代理平台。 如需詳細資訊，請參閱Workfront Fusion檔案中的[設定Adobe Workfront Fusion MCP伺服器](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)。
+* 使用Adobe Workfront Fusion MCP伺服器將Fusion連線至您的AI代理平台。 如需詳細資訊，請參閱Workfront Fusion檔案中的[設定Adobe Workfront Fusion MCP伺服器](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)。
 * 擁有使用中的Adobe Workfront Fusion授權，並存取您要檢閱的Fusion組織。
 * 擁有Fusion使用者角色和團隊角色，可授予您要檢閱之情境的存取權。
 * 存取支援技能的MCP相容AI代理平台，例如Claude、ChatGPT或Copilot。
@@ -79,7 +79,7 @@ Fusion移轉評估技能會透過Adobe Workfront Fusion MCP伺服器讀取您的
 
 如果您可以存取多個Fusion組織，則可以在對話期間切換組織。 要求代理程式列出您的組織，然後要求它切換到您要檢閱的組織。 例如： _切換至行銷作業組織_。
 
-當您重建情境時，我們建議使用Adobe Workfront統一檢閱和核准聯結器。 如需詳細資訊，請參閱Workfront Fusion檔案中的[Adobe Workfront統一檢閱和核准模組](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)。
+當您重建情境時，我們建議使用Adobe Workfront統一檢閱和核准聯結器。 如需詳細資訊，請參閱Workfront Fusion檔案中的[Adobe Workfront統一檢閱和核准模組](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-review-and-approvals-modules)。
 
 >[!NOTE]
 >
@@ -91,7 +91,7 @@ Fusion移轉評估技能會透過Adobe Workfront Fusion MCP伺服器讀取您的
 
 ## 相關文章
 
-* [設定Adobe Workfront Fusion MCP伺服器](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
+* [設定Adobe Workfront Fusion MCP伺服器](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/set-up-and-manage-fusion/use-fusion-mcp-server/configure-fusion-mcp-server)
 * [在Adobe雲端儲存空間上移至Workfront](/help/quicksilver/review-and-approve-work/workfront-storage.md)
 * [統一檢閱和核准總覽](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/document-approvals-overview.md)
 * [開始使用統一檢閱和核准](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md)
