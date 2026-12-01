@@ -4,9 +4,9 @@ description: 2027年第一季度檔案增強功能
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '548'
 ht-degree: 0%
 ---
 
@@ -15,6 +15,21 @@ ht-degree: 0%
 本頁說明了2027年第一季度版本對預覽環境所做的「檔案」增強功能。 如上所述，這些增強功能將於生產環境中提供。
 
 如需2027年第一季發行週期目前可用的所有變更清單，請參閱[2027年第一季發行概觀](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md)。
+
+## 評估Adobe雲端儲存空間的Workfront Fusion案例，並進行統一檢閱和核准
+
+>[!NOTE]
+>
+>這是自助式移轉評估工具。 此版本尚未發行Workfront功能，不會變更Workfront或您的案例。
+
+
+您現在可以使用Fusion移轉評估技能，在移到支援Workfront雲端儲存空間以及統一檢閱和核准的Workfront版本之前，找出哪些Adobe Fusion案例需要更新。
+
+此技能會在受支援的AI代理平台（例如Claude、ChatGPT或Copilot）中執行，並透過Adobe Workfront Fusion MCP伺服器讀取您的情境。 針對每個受影響的案例，說明需要變更的專案及後續動作。
+
+重要：此技能是移轉工具，不會變更Workfront或您的案例。
+
+如需詳細資訊，請參閱[更新Workfront Fusion的整合稽核與核准案例](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md)。
 
 ## Adobe Cloud Drive v1.2.0中的新功能
 

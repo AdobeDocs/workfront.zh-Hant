@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 2%
 ---
 
@@ -191,6 +191,16 @@ ht-degree: 2%
             <td><strong>預覽</strong></td>
             <td><strong>快速發行</strong></td>
             <td><strong>每季</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">評估Adobe雲端儲存空間的Workfront Fusion案例，並進行統一檢閱和核准</a></p>
+                <p>您現在可以使用Fusion移轉評估技能，在移到支援Workfront雲端儲存空間以及統一檢閱和核准的Workfront版本之前，找出哪些Adobe Fusion案例需要更新。 </p>
+                <p>重要：此技能是移轉工具，不會變更Workfront或您的案例。</p>
+            </td>
+            <td><p>不適用</p></td>
+            <td><p>不適用</p></td>
+            <td><p>不適用</p></td>
         </tr>
         <tr>
             <td>
