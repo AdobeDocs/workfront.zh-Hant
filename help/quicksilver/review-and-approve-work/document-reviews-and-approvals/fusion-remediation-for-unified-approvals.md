@@ -54,10 +54,10 @@ Fusion移轉評估技能會透過Adobe Workfront Fusion MCP伺服器讀取您的
 在您的AI代理平台中安裝一次該技能，然後開始新的對話以使用它。
 
 * **Claude**：在[自訂] > [技能]中上傳技能檔。 如需詳細資訊，請參閱Claude檔案中的[在Claude中使用技能](https://support.claude.com/en/articles/12512180-use-skills)。
-* **ChatGPT**：在「外掛程式>技能」中上傳技能。 如需詳細資訊，請參閱ChatGPT檔案中的[ ChatGPT技能](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。
+* **ChatGPT**：在「外掛程式>技能」中上傳技能。 如需詳細資訊，請參閱ChatGPT檔案中的[&#x200B; ChatGPT技能](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。
 * **Copilot**：將技能加入您的Copilot代理程式或工作區。 如需詳細資訊，請參閱下列文章：
   * 在Microsoft Copilot Studio檔案中[新增現有技能至您的代理程式](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-add-existing)
-  * 在GitHub Copilot檔案中新增GitHub Copilot的代理程式技能](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)[
+  * 在GitHub Copilot檔案中新增GitHub Copilot的代理程式技能[&#128279;](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)
 
 若要確認已安裝技能，請要求代理程式列出其可用的技能。
 
