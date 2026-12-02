@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 3%
 ---
 # 稽核記錄概觀
@@ -282,20 +282,25 @@ Business Rules僅適用於已購買Ultimate Workfront套件的客戶。 如需�
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+當使用者執行下列其中一個動作時，系統會產生「登入嘗試」稽核記錄專案：
+
+* 在Workfront中登入、登出或登入嘗試失敗（在瀏覽器和行動應用程式中）
+* 在任何Workfront整合中（例如適用於Slack的Workfront），登入、登出或登入嘗試失敗
+* 登入或登出Workfront API
+
+Workfront管理員使用「登入身份」功能時，不會記錄登入嘗試記錄檔。
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->由於所有組織都已上線至Adobe Admin Console，因此此功能已無法使用。如需詳細資訊，請洽詢您的網路或IT管理員。
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### 優先順序 {#priority}
 
