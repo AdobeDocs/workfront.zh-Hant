@@ -6,9 +6,9 @@ description: 瞭解Adobe雲端儲存體物件的主要差異，包括新的檔�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Adobe雲端儲存空間有何不同
@@ -39,7 +39,7 @@ Adobe雲端儲存空間最大的日常變更是新的「檔案」區域和Frame.
 | [檔案許可權](#document-permissions) | 檔案會繼承其所連結專案、任務或問題的許可權。 | 您無法共用或設定個別檔案的許可權。 您可以透過Workfront中的物件「共用」模式管理所有存取權，該模式會級聯至系統產生的檔案資料夾。 |
 | [物件許可權對應](#object-permissions-mapping) | 管理和貢獻許可權都對應到Frame.io中的編輯和共用。 僅檢視註解的對應。 | 您可以在Workfront中管理許可權。 「管理」和「貢獻」使用者都能在Frame.io中獲得外部共用功能。 |
 | [檢閱和核准檢視者](#review-and-approval-viewer) | Frame.io檢視器會取代Workfront校訂檢視器。 | 所有Workfront使用者皆可使用此功能，包括指派給稽核或核准的外部使用者。 支援標示、時間戳記評論、版本記錄、行動裝置、40多種格式，以及最大500 GB的檔案。 |
-| [物件命名規則](#object-naming-rules) | 套用嚴格的命名規則：產品組合或專案中的唯一名稱、無特殊字元、無結尾句點或空格，以及255個字元的限制。 | 發生衝突時，Workfront會自動重新命名物件。 稽核產生新專案名稱和結構的範本。 |
+| [物件命名規則](#object-naming-rules) | 套用嚴格的命名規則：產品組合或專案中的唯一名稱、無特殊字元、無結尾句點或空格，以及255個字元的限制。 | Workfront會自動重新命名投資組合和專案名稱中的無效字元。 它會顯示方案、任務、問題和請求的錯誤。 稽核產生新專案名稱和結構的範本。 |
 | [物件可攜性](#object-portability) | 在大多數情況下，您只能在類似儲存模型之間移動、複製和轉換物件。 | 您可以在三種特定情況下，將舊版物件轉換為Adobe雲端儲存空間。 在轉換期間，檔案和檔案資料夾不會從舊版儲存空間移動。 |
 | [功能無法使用](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof、Workfront檔案檢視器、我的最愛檔案和請求檔案不屬於體驗。 | 舊版物件仍保留這些功能。 Workfront Proof將不會獲得新投資，並將在未來版本中淘汰。 |
 | [儲存配額](#storage-quota) | 儲存空間會針對舊版Workfront專案和Adobe雲端儲存空間專案進行集區，每個獲授權的使用者儲存空間為60 GB，並無硬性上限。 | 系統管理員可以在「設定」的「客戶資訊」頁面上檢視儲存空間使用量。 |
@@ -111,7 +111,7 @@ Adobe雲端儲存空間會強制實施嚴格的命名和結構規則，以保持
 | 結尾字元 | 計畫、投資組合、專案、範本、任務、問題和檔案資料夾不能有以句點或空格結尾的名稱。 |
 | 名稱長度限制 | 物件名稱長度上限為255個字元。 |
 
-如果名稱與這些規則衝突，Workfront會自動重新命名物件以解決衝突。
+如果您在投資組合或專案名稱中輸入無效字元，Workfront會自動重新命名名稱。 如果您在計畫、任務、問題或請求名稱中輸入無效字元，Workfront會顯示錯誤。
 
 >[!TIP]
 >
