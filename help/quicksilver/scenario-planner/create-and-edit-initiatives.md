@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1611
+source-wordcount: '1611'
 ht-degree: 1%
-
 ---
-
 # 在[!DNL Scenario Planner]中建立和編輯方案
 
 <!--Audited: 07/2024-->
@@ -121,7 +119,7 @@ Old:
 
 您必須先建立計畫，或必須讓其他使用者與您共用計畫，才能在該計畫內建立方案。 如需有關建立計畫的資訊，請參閱[在 [!DNL Scenario Planner]](../scenario-planner/create-and-edit-plans.md)中建立和編輯計畫。
 
-如需有關哪些方案的詳細資訊，請參閱 [!DNL Scenario Planner][&#128279;](../scenario-planner/initiatives-overview.md)中的方案概觀。
+如需有關哪些方案的詳細資訊，請參閱 [!DNL Scenario Planner]&#x200B;[&#128279;](../scenario-planner/initiatives-overview.md)中的方案概觀。
 
 ## 建立方案
 
