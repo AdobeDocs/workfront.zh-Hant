@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
+source-wordcount: '653'
 ht-degree: 3%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -51,9 +51,10 @@ Adobe Workfront Planning限制您可在執行個體中建立的物件數目。 �
 | 一個Workfront例項的工作區數 | 無限制* |
 | 一個工作區的區段數 | 50 |
 | 一個工作區的記錄型別數 | 100 （這包括來自所有區段的記錄型別，以及在使用工作區範本時建立的記錄型別） |
-| 一種記錄型別的記錄數 | 25,000 |
-| 一個工作區的記錄數 | 計畫選取： 25,000 <br>計畫Prime： 500,000 <br>計畫Ultimate： 1,000,000 |
-| Workfront Planning單一例項的總記錄數 | 計畫選取： 500,000 <br>計畫Prime： 2,000,000 <br>計畫Ultimate：無限制 |
+| 生產環境中一種記錄型別的記錄數 | 25,000 |
+| 預覽中<span class="preview">單一記錄型別的記錄數</span> | <span class="preview">計畫Select： 25,000 <br>計畫Prime： 50,000 <br>計畫Ultimate： 100,000</span> |
+| 一個工作區的記錄數 | 計畫Select： 25,000 <br>計畫Prime： 500,000 <br>計畫Ultimate： 1,000,000 |
+| Workfront Planning單一例項的總記錄數 | 計畫Select：500,000 <br>計畫Prime：2,000,000 <br>計畫Ultimate：無限制 |
 | 一種記錄型別或分類法的欄位數 | 500 |
 | 單行文字欄位的字元數 | 1,000 個字元 |
 | 段落欄位的字元數 | 10,000 個字元 |
@@ -78,6 +79,10 @@ Adobe Workfront Planning限制您可在執行個體中建立的物件數目。 �
 | <span class="preview">每個記錄型別的查閱欄位數目</span> | 40 |
 | <span class="preview">每個記錄型別的長文字查閱欄位數目</span> | 5 |
 | <span class="preview">單一長文字查閱欄位儲存格值中的字元數（在表格檢視中）</span> | 50,000字元 |
+| <span class="preview">全域記錄型別可匯入</span>的工作區數 | 100 |
+| <span class="preview">全域記錄型別可以有</span>個欄位 | 主要原始工作區中的<span class="preview">500 <br>所有其他次要工作區中的100個本機欄位</span> |
+
+
 
 *我們建議您不要有太多工作區，因為這些工作區可能會變得難以管理，而且您的工作流程可能太分散。
 

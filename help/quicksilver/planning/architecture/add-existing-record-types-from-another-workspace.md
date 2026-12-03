@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
+source-wordcount: '891'
 ht-degree: 1%
 ---
 # 從另一個工作區新增現有記錄型別
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 身為工作區管理員，您可以將存在於另一個工作區的記錄型別新增至您在Adobe Workfront Planning中管理的工作區。
 
@@ -167,36 +167,31 @@ And
 1. 按一下「**繼續**」。
 1. （視條件而定）在&#x200B;**選擇記錄型別**&#x200B;方塊中，按一下您要從現有工作區新增的記錄型別卡片，然後按一下&#x200B;**新增**。
 
-如果您使用預覽環境，您可以按一下以選取多個記錄型別，然後按一下&#x200B;**新增**。 清單中會顯示所有可用工作區中的所有全域記錄型別。
+   按一下以選取多個記錄型別，然後按一下[新增]。**&#x200B;** 清單中會顯示所有可用工作區中的所有全域記錄型別。
 
-記錄型別已新增至您選取的次要工作區，且次要工作區上的&#x200B;**全域記錄型別**&#x200B;圖示![全域記錄圖示](assets/global-icon-secondary-workspace.png)會顯示在記錄型別的卡片上。
-全域記錄型別圖示在顯示在次要工作區的記錄型別上時包括箭頭，以表示該記錄型別是從現有記錄型別新增的。
+   記錄型別已新增至您選取的次要工作區，且次要工作區上的&#x200B;**全域記錄型別**&#x200B;圖示![全域記錄圖示](assets/global-icon-secondary-workspace.png)會顯示在記錄型別的卡片上。
 
-會發生下列情況：
+   >[!TIP]
+   >
+   >全域記錄型別圖示在顯示在次要工作區的記錄型別上時包括箭頭，以表示該記錄型別是從現有記錄型別新增的。
 
-* 以下資訊也會從現有的全域記錄型別中新增：
 
-  * 所有原始欄位
-  * 所有記錄連線
-* 您無法從次要工作區檢視從記錄型別的原始工作區新增的記錄。
-* 您至少擁有該工作區的「檢視」許可權時，才能檢視從該工作區中記錄型別的原始工作區新增的記錄。
-* 唯讀&#x200B;**Workspace**&#x200B;欄位已新增至新記錄型別資料表檢視。 欄位會顯示建立每個記錄的工作區。
+   會發生下列情況：
 
-  >[!NOTE]
-  >
-  >您無法編輯新記錄型別的外觀、其他設定或原始欄位。 您只能從原始工作區編輯記錄型別及其所有原始欄位和設定。
-  >
+   * 以下資訊也會從現有的全域記錄型別中新增：
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * 所有原始欄位
+     * 所有記錄連線
+   * 您無法從次要工作區檢視從記錄型別的原始工作區新增的記錄。
+   * 您至少擁有該工作區的「檢視」許可權時，才能檢視從該工作區中記錄型別的原始工作區新增的記錄。
+   * 唯讀&#x200B;**Workspace**&#x200B;欄位已新增至表格檢視中兩個工作區的全域記錄型別。 欄位會顯示建立每個記錄的工作區。
+
+     >[!NOTE]
+     >
+     >在生產環境中，您無法編輯匯入的記錄型別外觀、其他設定或原始欄位。 您只能從原始工作區編輯記錄型別及其所有原始欄位和設定。
+     >
+     ><span class="preview">在[預覽]環境中，您無法編輯新記錄型別的外觀、其他設定或原始欄位，但可以新增更多欄位。 新欄位是次要工作區的本機欄位。</span>
+     >      
 
 1. （選擇性）將滑鼠停留在次要工作區上的全域記錄型別圖示![全域記錄圖示](assets/global-icon-secondary-workspace.png)上，即可檢視從中新增記錄型別的原始工作區的名稱。
 1. （可選）按一下，然後將新新增的記錄型別拖放至工作區內的任何區段。
@@ -209,13 +204,16 @@ And
 
    如需詳細資訊，請參閱文章[刪除記錄型別](/help/quicksilver/planning/architecture/delete-record-types.md)中的「刪除全域記錄型別」一節。
 
+1. <span class="preview">在表格檢視中，按一下右上角的&#x200B;**+**&#x200B;圖示以新增欄位。</span>
+
+   <span class="preview">您最多可以新增100個欄位至次要工作區。 本機欄位只能從自己的工作區中看到。</span>
+
+   <span class="preview">如需詳細資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)。</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;！ — 與Lilit確認是否可以新增自動化或請求表單至次要全域RT?? — 新增步驟以及這些文章的連結，如果/當是 — >
 
 
 

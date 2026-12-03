@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
+source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3776'
 ht-degree: 3%
 ---
 
@@ -249,6 +249,31 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 | 搜尋資源 | `planning_search_resources` | 依名稱跨工作區、記錄型別和檢視進行搜尋。 | 讀取 |
 | 搜尋共用資料 | `planning_search_sharing_data` | 依名稱尋找使用者、群組、團隊、角色和公司，以進行共用和許可權。 | 讀取 |
 | 搜尋使用者 | `planning_search_users` | 搜尋具有分頁支援的使用者。 | 讀取 |
+
+<div class="preview">
+
+### 計畫行事曆
+
+這些工具請參考「設定」中「日期與時間」區段的Planning區域假日和自訂活動。
+
+| 標題 | 工具名稱 | 作用 | 動作 |
+| ------- | ----------- | -------------- | -------- |
+| 行事曆清單 | planning_get_calendar_list | 傳回行事曆清單。 | 讀取 |
+| 尋找具有假日行事曆的國家/地區 | planning_get_holiday_countries | 傳回可用於假日行事曆的國家/地區。 | 讀取 |
+| 預覽假日 | planning_preview_holidays | 在新增至行事曆之前預覽假日。 | 讀取 |
+| 尋找假日 | planning_get_calendar_holidays | 傳回行事曆中的假日。 | 讀取 |
+| 尋找行事曆時間表 | planning_get_calendar_timeline | 傳回行事曆的時間表。 | 讀取 |
+| 搜尋行事曆事件 | planning_search_calendar_events | 搜尋行事曆中的事件。 | 讀取 |
+| 建立行事曆 | planning_create_calendar | 建立行事曆。 | 寫入 |
+| 更新行事曆 | planning_update_calendar | 更新行事曆。 | 寫入 |
+| 刪除行事曆 | planning_delete_calendar | 刪除行事曆。 | 寫入 |
+| 建立日曆事件 | planning_create_calendar_events | 建立一或多個行事曆事件。 | 寫入 |
+| 更新行事曆事件 | planning_update_calendar_event | 更新行事曆事件。 | 寫入 |
+| 刪除行事曆事件 | planning_delete_calendar_events | 刪除一或多個行事曆事件。 | 寫入 |
+
+</div>
+
+
 
 ## 工作流程工具
 

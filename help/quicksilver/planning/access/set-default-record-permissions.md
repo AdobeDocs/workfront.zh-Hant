@@ -17,18 +17,16 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '707'
-ht-degree: 3%
+source-wordcount: '973'
+ht-degree: 2%
 ---
 
 # 設定記錄的預設許可權
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>\
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
 
 {{planning-important-intro}}
 
@@ -104,6 +102,11 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## 設定工作區的預設記錄許可權
 
+>[!IMPORTANT]
+>
+><span class="preview">無法再為預覽環境中的工作區設定預設記錄許可權。</span>
+
+
 1. 前往工作區> **更多**&#x200B;功能表![更多功能表](assets/more-menu.png) > **設定** > **記錄型別**。
 
    ![Workspace記錄型別設定區域](assets/workspace-record-types-settings-area.png)
@@ -129,6 +132,10 @@ at GA, check that the Workfront plans article linked below has Planning info
 
 ## 設定記錄型別的預設記錄許可權
 
+根據您使用哪個環境來存取記錄，為記錄型別設定預設記錄許可權會有所不同。
+
+### 為生產環境中的記錄型別設定預設記錄許可權
+
 1. 移至記錄型別> **更多**&#x200B;功能表![更多功能表](assets/more-menu.png) > **設定** > **記錄設定**。
 
    ![記錄型別設定區域中的[記錄設定]索引標籤](assets/record-settings-tab-in-record-type-settings-area.png)
@@ -146,3 +153,27 @@ at GA, check that the Workfront plans article linked below has Planning info
    >* 您只能選取已有該記錄型別的「貢獻」或「管理」許可權的實體。
 
    變更會自動儲存。 儲存後，規則會立即生效，並自動套用至針對該記錄型別建立的所有記錄。
+
+
+<div class="preview">
+
+### 在預覽中設定記錄型別的預設記錄許可權
+
+1. 移至記錄型別> **更多**&#x200B;功能表![更多功能表](assets/more-menu.png) > **設定** > **記錄設定**。
+
+   ![記錄型別設定區域中的[記錄設定]索引標籤](assets/record-settings-tab-in-record-type-settings-area-with-only-invited-drop-down.png)
+1. Select **有權存取記錄型別的所有人都可以在[許可權]下拉式功能表中檢視**，讓每個人都可以檢視此記錄型別的所有記錄。
+1. （選擇性）從記錄型別中取消選取&#x200B;**繼承許可權**&#x200B;的&#x200B;**已關閉**&#x200B;設定。 取消選取時，沒有使用者會繼承記錄型別的許可權。
+
+   記錄建立者一律擁有管理其記錄的許可權。
+
+1. 從許可權下拉式功能表中，選取&#x200B;**只有受邀人員才能存取**，然後在&#x200B;**Select人員**&#x200B;欄位中新增使用者、群組、團隊、角色或公司。
+1. 調整您新增之每個實體的許可權。
+
+   >[!NOTE]
+   >
+   >記錄建立者永遠包括在內，且無法移除。
+
+   變更會自動儲存。 儲存後，規則會立即生效，並自動套用至針對該記錄型別建立的所有記錄。
+
+</div>

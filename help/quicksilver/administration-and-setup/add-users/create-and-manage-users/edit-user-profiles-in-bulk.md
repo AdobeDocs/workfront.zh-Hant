@@ -30,12 +30,15 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 8f0db359aea86d62fb75277fbad89deb80a8bea8
 workflow-type: tm+mt
-source-wordcount: '2612'
+source-wordcount: '2675'
 ht-degree: 1%
 ---
 # 大量編輯使用者設定檔
+
+<div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
+
 
 您可以大量編輯使用者帳戶。 當大量編輯使用者時，只有您特別選取的欄位會更新為所選的所有使用者提供相同的資訊。 您未選取的所有其他欄位，每位使用者都將維持不變，即使每位使用者各有不同。
 
@@ -80,7 +83,7 @@ ht-degree: 1%
 
 {{step-1-to-users}}
 
-1. 選取多個使用者，然後按一下&#x200B;**編輯**&#x200B;圖示![編輯圖示](assets/edit-icon.png)。
+1. Select有多個使用者，然後按一下&#x200B;**編輯**&#x200B;圖示![編輯圖示](assets/edit-icon.png)。
 
 1. 在&#x200B;**編輯使用者**&#x200B;方塊中，變更任何區段中的資訊，然後隨時按一下&#x200B;**儲存**。
 
@@ -98,7 +101,7 @@ ht-degree: 1%
 
 ### 通知
 
-選取應為使用者啟用的電子郵件通知。
+Select應該為使用者啟用的電子郵件通知。
 
 您可以選取即時和每日摘要通知。 對於您選取的所有使用者，所有每日摘要通知會在同一時間傳送。
 
@@ -108,7 +111,7 @@ ht-degree: 1%
 
 * **使用者處於作用中狀態**：啟用此選項可指出使用者處於作用中狀態。 作用中使用者使用Workfront授權。 停用欄位會停用使用者，並防止他們登入Workfront。
 
-* **存取層級**：選取要指派給這些使用者的存取層級。 您選取的所有使用者都將擁有相同的存取層級。
+* **存取層級**： Select要指派給這些使用者的存取層級。 您選取的所有使用者都將擁有相同的存取層級。
 
   將存取層級指派給使用者時，可以指派等於或低於您自己的存取層級的層級。 （例如，如果您的存取層級為「標準」，則無法指派「管理員」存取層級。）
 
@@ -141,7 +144,7 @@ ht-degree: 1%
 * **公司**：使用者的公司。 使用者只能與一個公司相關聯。 您必須先建立公司，然後才能與使用者建立關聯。 清單中只會顯示作用中的公司。 如需有關建立公司的資訊，請參閱[建立和編輯公司](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md)。
 * **主團隊**：指定使用者的主團隊。 使用者只能有一個主團隊。
 * **其他團隊**：使用者可以屬於多個團隊。
-* **目前主群組**：選取適當的群組以指派使用者。 這可讓使用者存取與群組共用的物件。 您也可以與主群組共用版面配置範本。
+* **目前主群組**： Select要指派使用者的適當群組。 這可讓使用者存取與群組共用的物件。 您也可以與主群組共用版面配置範本。
 
   這是必填欄位。 每個使用者都必須與主群組相關聯。 如果您未選取主群組，則會將您的主群組指派為主群組。
 
@@ -194,6 +197,8 @@ ht-degree: 1%
 
   如需有關設定具有管理使用者存取許可權的使用者的詳細資訊，請參閱[授予使用者存取許可權](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md)。
 
+  <div class="preview">如果使用者擁有依日期定義的工作角色，當您大量編輯使用者時，日期會保留。 若要依日期定義職務角色，請編輯使用者的設定檔。 如需詳細資訊，請參閱<a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">編輯使用者的設定檔</a>。</div>
+
 * （視條件而定）如果您選取一或多個&#x200B;**其他角色**，則會針對每個角色顯示&#x200B;**FTE可用性百分比**&#x200B;欄位。 指定將使用者排程的時間百分比分配給每個工作角色。 其他角色的FTE可用性百分比預設值為0%。
 
   如果「其他角色」具有0%的FTE可用性，除非將使用者指派給這些角色中的任務，否則它們不會顯示在「資源規劃工具」中。
@@ -222,8 +227,8 @@ ht-degree: 1%
   * 作為群組管理員，您可以檢視系統層級的時程表設定檔，以及與您管理的群組相關聯的時程表設定檔。
   * 作為具有標準或計畫授權並存取許可權以編輯使用者的使用者，您只能看到系統層級的時程表設定檔。 如需群組層級週期性時程表的詳細資訊，請參閱[建立、編輯和指派週期性時程表](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md)。
 
-* **預設小時型別**：為使用者選取預設小時型別。 這是使用者記錄時間時，預設使用的小時型別。
-* **可用時數型別**：選取使用者應該可用的時數型別。 這些小時型別在Workfront中任何使用者可記錄時間的位置都可見。 使用者只能看到在專案層級和使用者層級啟用的小時型別。 如需使用者可以使用哪些時數型別的詳細資訊，請參閱[定義時數型別和可用性](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)。
+* **預設時數型別**： Select為使用者的預設時數型別。 這是使用者記錄時間時，預設使用的小時型別。
+* **可用時數型別**： Select應該可供使用者使用的時數型別。 這些小時型別在Workfront中任何使用者可記錄時間的位置都可見。 使用者只能看到在專案層級和使用者層級啟用的小時型別。 如需使用者可以使用哪些時數型別的詳細資訊，請參閱[定義時數型別和可用性](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md)。
 * **FTE**：這是使用者的全職同等專案。 只有在系統層級的「資源管理偏好設定」設定為「預設排程」時，Workfront才會使用此數字，根據「預設排程」來計算使用者的可用性。
 
   FTE代表使用者可在工作上花費的時間量。 這包括管理費用，以及在專案工作上所花費的時間。 例如，在會議或培訓中花費的時間也會納入FTE。
@@ -279,6 +284,7 @@ ht-degree: 1%
 輸入您要傳送給使用者的註解，以及使用者設定檔的更新區域。
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -423,5 +429,6 @@ ht-degree: 1%
      </tr> 
     </tbody> 
    </table>
+
 -->
 

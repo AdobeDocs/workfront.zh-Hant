@@ -19,21 +19,21 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1436'
-ht-degree: 2%
+source-wordcount: '1654'
+ht-degree: 1%
 ---
 
 # 共用Workfront規劃欄位
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">此頁面上的資訊是指尚未普遍提供的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 您可以與其他人共用Workfront Planning記錄的欄位，以確保在使用Adobe Workfront Planning時共同作業。
 
@@ -130,6 +130,25 @@ ht-degree: 2%
 * 欄位的許可權變更不會觸發通知。
 * 對於全域記錄型別，欄位許可權會套用至所有次要工作區，且無法在本機調整。
 * 當有人將欄位新增到主工作區中的全域記錄型別時，這會建立一個私人檢視。  無法從次要全域記錄工作區存取此檢視。 您必須以新檢視在次要工作區中開啟全域記錄，其中新增的欄位（如果未限制許可權）會顯示為隱藏欄位。
+
+<div class="preview">
+
+* 您可以要求使用者先在其存取層級中存取財務資料，然後才能存取貨幣型別欄位。
+
+  以下清單列出使用者需要具備的「財務資料」存取權，以及將在欄位上取得哪些許可權：
+
+  * **不需要許可權**：他們不需要財務資料存取權即可存取欄位。
+  * **一般**：如果他們有&#x200B;**檢視一般財務**&#x200B;存取權，則可以檢視欄位；如果具有&#x200B;**編輯一般財務**，則可以編輯欄位值。
+  * **帳單**：如果他們有&#x200B;**檢視帳單費率**&#x200B;存取權，就可以檢視欄位；如果他們有&#x200B;**編輯帳單費率**，就可以編輯欄位值。
+  * **成本**：如果他們有&#x200B;**檢視成本費率**&#x200B;存取權，就可以檢視欄位；如果他們有&#x200B;**編輯成本費率**，就可以編輯欄位值。
+
+  >[!NOTE]
+  >
+  >只有貨幣型別欄位需要財務資料的許可權。 如需詳細資訊，請參閱[授予財務資料的存取權](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。
+
+  如需詳細資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)。
+
+  </div>
 
 
 <!--

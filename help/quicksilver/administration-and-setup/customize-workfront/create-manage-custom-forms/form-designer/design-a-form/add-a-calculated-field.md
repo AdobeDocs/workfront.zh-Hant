@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
+source-wordcount: '2841'
 ht-degree: 1%
 ---
 # 新增計算欄位至表單
@@ -64,6 +64,8 @@ ht-degree: 1%
 >[!NOTE]
 >
 >直接欄位的變更會自動觸發計算欄位值的更新。 （直接欄位是Workfront API Explorer中可用的欄位，或是附加到物件的自訂表單中的自訂欄位。） 對參考或公式的變更需要手動重新計算欄位值。
+
+<span class="preview">若要在多個自訂表單中重複使用運算式，您可以在計算中參考公式常數。 如需詳細資訊，請參閱[建立並使用公式常數](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## 存取權要求
 
@@ -106,8 +108,8 @@ ht-degree: 1%
 >變更計算運算式可能會導致物件上的欄位值過時。 為確保您一律檢視這些欄位中的最新計算，請執行下列任一項作業：
 >
 >* 在儲存您已在附加的自訂表單中編輯資料的物件後，按一下物件首頁面上的&#x200B;**更多**&#x200B;圖示![更多](assets/more-icon.png)，然後&#x200B;**重新計算自訂運算式**。
->* 選取大量編輯物件時的&#x200B;**重新計算自訂運算式**&#x200B;選項。
->* 在自訂表單上編輯計算的自訂欄位時，選取「更新先前的計算」選項。
+>* 大量編輯物件時，Select **重新計算自訂運算式**&#x200B;選項。
+>* 在自訂表單上編輯計算的自訂欄位時，Select更新先前的計算選項。
 
 若要重複使用現有的計算自訂欄位：
 
@@ -189,7 +191,7 @@ ht-degree: 1%
      </tr>
      <tr>
       <td>加入最愛</td>
-      <td><span class="preview">選取此選項，以在清單和報表中建立篩選器、檢視和群組時，以及在表單設計器的欄位資料庫頂端時，讓欄位顯示為建議的欄位。</span></td>
+      <td><span class="preview">Select此選項可讓欄位在清單和報表中建立篩選器、檢視和群組時，顯示為建議欄位，並在表單設計器的欄位資料庫頂端顯示。</span></td>
      </tr>
      <tr>
       <td>作用中</td>
@@ -331,6 +333,8 @@ ht-degree: 1%
       展開&#x200B;**欄位**&#x200B;下的物件名稱，檢視該物件可用的所有欄位。 清單限製為200個專案。 如果您知道欄位名稱，則可以搜尋它。
 
       您也可以開始在大型文字方塊中輸入運算式或欄位，然後在顯示時選取該運算式或欄位。 每個專案在欄位中顯示為「F」，在運算式中顯示為「E」。
+
+      <span class="preview">若要插入可重複使用的運算式，請在&#x200B;**公式常數**&#x200B;區段中選取公式常數。 如需詳細資訊，請參閱[建立並使用公式常數](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
       如果您鍵入左括弧，則會自動新增右括弧。
 

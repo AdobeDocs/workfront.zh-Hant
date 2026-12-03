@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
+source-wordcount: '2078'
 ht-degree: 0%
 ---
 # 跨工作區記錄型別總覽
@@ -153,13 +153,15 @@ ht-degree: 0%
 
 * 從原始工作區為全域記錄型別建立的欄位，會從新增記錄型別的所有工作區中顯示。
 
+  您最多可以在主要工作區中為記錄型別新增500個欄位。
+
   您只能從原始工作區編輯欄位設定。
 
   在原始工作區中建立的欄位設定在所有成員的次要工作區中是唯讀的，無論其在次要工作區上的許可權為何。
 
   次要工作區管理員無法修改原始工作區中設定的欄位設定。 只有原始工作區的工作區管理員可以修改原始工作區中的欄位設定。
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">在次要工作區中為全域記錄型別建立的欄位在主要工作區中不可見。</span>
 
 ### 關於次要工作區中全域記錄型別的考量事項
 
@@ -193,18 +195,17 @@ ht-degree: 0%
 
     新增至次要工作區中記錄型別的商業規則僅適用於此工作區中的記錄。
 
+  * 新增欄位
+
+    這些欄位只存在於次要工作區中，不會顯示在任何其他工作區中。
+
+    您最多可以新增100個本機欄位到次要工作區的記錄型別。
+
+    如果從次要工作區共用的檢視包含在這些工作區中建立的欄位，則您將無法在任何其他工作區中存取該檢視。
+
+    只有主要工作區中建立的欄位才會顯示在其他工作區中。
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 
