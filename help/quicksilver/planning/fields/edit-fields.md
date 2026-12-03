@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1061'
+source-wordcount: '1083'
 ht-degree: 1%
 ---
 # 編輯欄位設定
@@ -51,7 +51,11 @@ ht-degree: 1%
 
 您可以在Adobe Workfront Planning中編輯現有欄位的設定。
 
-如需有關建立Adobe Workfront Planning欄位的資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)。
+編輯欄位與建立欄位類似。 如需有關建立Adobe Workfront Planning欄位的資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)。
+
+>[!NOTE]
+>
+>建立並儲存欄位後，無法編輯欄位的一些相關資訊。
 
 本文說明如何編輯Workfront Planning欄位的設定。 如需有關編輯記錄欄位值的資訊，請參閱[編輯記錄](/help/quicksilver/planning/records/edit-records.md)。
 
@@ -187,7 +191,7 @@ Old:
   >不會通知其他使用者欄位設定已變更。
 
 * 您可以從連線的記錄中編輯現有的查閱欄位。
-* 除了依照本文中[編輯欄位設定](#edit-field-settings-1)一節所述編輯欄位外，當您在表格檢視中編輯記錄時，在更新欄位值時，還可以編輯單一或多重選取欄位的選擇。 如需詳細資訊，請參閱本文中在資料表檢視[&#128279;](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)區段中編輯記錄時，將新選擇新增至現有的選取欄位。
+* 除了依照本文中[編輯欄位設定](#edit-field-settings-1)一節所述編輯欄位外，當您在表格檢視中編輯記錄時，在更新欄位值時，還可以編輯單一或多重選取欄位的選擇。 如需詳細資訊，請參閱本文中在資料表檢視](#add-new-choices-to-an-existing-select-field-when-editing-records-in-the-table-view)區段中編輯記錄時，將[新選擇新增至現有的選取欄位。
 
 <!--at production - April 10, 2025 - remove the last bullet altogether-->
 
@@ -269,7 +273,7 @@ this is not yet true, but it might come later:
 
 1. 連按兩下欄位的儲存格，開始內嵌編輯欄位。
 
-1. 輸入您要新增的選擇名稱，然後按一下[新增選擇]。**&#x200B;**
+1. 輸入您要新增的選擇名稱，然後按一下[新增選擇]。****
 
    ![在表格檢視中的單一選取欄位中新增選項](assets/add-choice-in-table-view-for-single-select-field.png)
 

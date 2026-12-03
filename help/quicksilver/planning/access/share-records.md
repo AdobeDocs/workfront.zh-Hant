@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
-ht-degree: 2%
+source-wordcount: '2139'
+ht-degree: 1%
 ---
 <!--update metadata with real information at release-->
 
 # 共用記錄
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>\
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 {{planning-important-intro}}
 
@@ -151,18 +151,17 @@ maybe use the Share record types as example here and touch on the same points: h
 * 您無法與沒有工作區或記錄型別許可權的使用者共用記錄。
 
   如果您與不在工作區中的人員共用記錄，系統會自動將他們新增至工作區。
+* 當有人和使用者共用記錄的連結，而使用者未授予檢視記錄的許可權時，他們可以請求檢視記錄的許可權。 如果使用者是記錄所在工作區的成員，則請求會轉至記錄所有者。 如果使用者不是記錄所在工作區的成員，則其許可權請求會傳送給工作區管理員。
+* 使用者在記錄的許可權變更時（不僅是在首次與他們共用記錄時），會收到電子郵件和應用程式內通知。
 * 使用者對記錄的存取權取決於以下3個設定的組合：
 
   * 其許可權繼承自記錄型別和工作區
   * 在記錄共用方塊中個別新增許可權
-  * 工作區中的&#x200B;**每個人都可以檢視**&#x200B;設定。
+  * 工作區中的&#x200B;**每個人都可以檢視** （預設為選取）設定，讓工作區的每個人都可以檢視記錄
 
-    這可讓工作區中的每個人檢視記錄
+    或
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">只有受邀者才能存取&#x200B;**，這允許限制特定人員對記錄的存取。**&#x200B;使用者必須在工作區中才能受邀共用記錄。 </span>
 
 * 當您與使用者共用記錄時，預設會以與記錄型別相同的許可權新增使用者。
 
@@ -180,6 +179,14 @@ maybe use the Share record types as example here and touch on the same points: h
   例如，如果記錄與具有檢視許可權的使用者共用，並且其群組具有管理存取權，則他們會獲得該記錄的管理許可權。
 
 * 如果所連線記錄的公式欄位或查閱欄位是以您沒有許可權的記錄欄位為基礎的，您將看到正確的計算，其中哪些是您無法以其他方式存取的記錄因素。
+
+* 當使用者沒有記錄許可權時，也會發生以下情況：
+
+  * <span class="preview">如果記錄的許可權繼承已關閉，且設定&#x200B;**只有受邀者可以存取**&#x200B;已選取，而且使用者並未個別新增，則他們無存取權。</span>
+  * 在連線欄位中，受限制的記錄不會出現在選擇器中，並且只列出使用者可以檢視的記錄。
+  * 如果其他人已連線受限制的記錄，則使用者看不到該記錄。 按一下欄位會顯示一個圖示，內含已連線受限制專案的訊息。
+  * 使用受限制記錄的篩選器顯示「受限制記錄」而非其名稱。
+  * 依連線欄位分組會在群組標頭中顯示「受限記錄」。
 
   <!--
    Not possible: 
@@ -234,15 +241,10 @@ Lilit is checking on this, it is not working correctly
    >
    >您無法與新增至不同工作區的記錄共用許可權。 當您大量共用記錄時，必須在相同的工作區中建立所有記錄。
 
-1. （選擇性）預設會選取&#x200B;**工作區中的每個人都可以檢視**&#x200B;選項。  對工作區和記錄型別具有&#x200B;**檢視**&#x200B;或更高許可權的所有使用者都擁有對記錄的相同許可權。 您無法限制所有具有工作區存取許可權的使用者之許可權。
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. （選擇性和條件性）在生產環境中，預設會選取&#x200B;**工作區中的每個人都可以檢視**&#x200B;選項。  對工作區和記錄型別具有&#x200B;**檢視**&#x200B;或更高許可權的所有使用者都擁有對記錄的相同許可權。 您無法限制所有具有工作區存取許可權的使用者之許可權。
+1. <span class="preview"> （選擇性和條件性）在預覽環境中，展開&#x200B;**工作區中的每個人都可以檢視**&#x200B;下拉式功能表（預設為選取），並選取&#x200B;**只有受邀人員可以存取**，然後在&#x200B;**授予此記錄的存取權**&#x200B;方塊中新增人員、團隊、角色、群組或公司的名稱，並指定存取層級。 </span>
+   <span class="preview">根據預設，工作區中沒有人可以存取記錄，只有您在此指定的人員才能存取記錄。 </span>
+   <span class="preview">與共用記錄的使用者必須擁有工作區和記錄型別的許可權。</span>
 
 1. （可選）按一下「**繼承自**&#x200B;的許可權」選項下的使用者頭像，以檢視從工作區繼承許可權的使用者、團隊、群組、公司或工作角色。<!--logged bug to move "Permissions" to lowercase-->
 

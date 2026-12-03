@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
 workflow-type: tm+mt
-source-wordcount: '6105'
+source-wordcount: '6309'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=zh-Hant ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -249,9 +249,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    >[!TIP]
    >
-   >您無法在其次要工作區<!--in the Production environment-->中建立全域記錄型別的欄位。
+   >您無法在生產環境的次要工作區中，建立全域記錄型別的欄位。
    >
-   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+   ><span class="preview">您可以在預覽環境的次要工作區中，建立全域記錄型別的欄位。 次要工作區的本機欄位只會從該工作區中顯示。</span>
 
 
 1. 按一下記錄型別的卡片。
@@ -309,12 +309,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    >[!IMPORTANT]
    >
-   >儲存欄位後，您無法變更欄位的欄位型別。
-
-   <!--
-    Add this to the IMPORTANT above and make it a NOTE - should do directly to Prod:
-    * You can use any keyword that might be related to any of the field type names. For example, a search for "Budget" will display the Number or Currency field type.
-    -->
+   >* 儲存欄位後，您無法變更欄位的欄位型別。
+   >
+   >* 您可以使用可能與任何欄位型別名稱相關的任何關鍵字。 例如，搜尋「預算」會顯示「編號」或「幣別」欄位型別。
 
 1. 繼續新增每個欄位，如下節所述。
 1. （選擇性和條件式）新增欄位後，將滑鼠移至表格檢視欄標題中的欄位名稱上，然後按一下&#x200B;**更多**&#x200B;下拉式功能表，然後&#x200B;**編輯欄位**&#x200B;以編輯欄位。
@@ -605,6 +602,23 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
    * **貨幣**：您要在此欄位中顯示的貨幣型別。 這是一份國際標準化組織(ISO)的貨幣清單。
    * **精確度**：您要為欄位記錄的小數位數。 您最多可以顯示6個小數。
+
+   <div class="preview">
+
+   * **財務資料存取型別**： Select是使用者在檢視或編輯此欄位之前，必須擁有存取層級之Financial Data型別的選項。 從下列選項選取Select；
+
+     * **不需要許可權**：他們不需要財務資料存取權即可存取此欄位。
+     * **一般**：如果他們有&#x200B;**檢視一般財務**，則可以檢視欄位；如果他們有&#x200B;**編輯一般財務**，則可以編輯欄位值。
+     * **帳單**：如果他們有&#x200B;**檢視帳單費率**，則可以檢視欄位；如果他們有&#x200B;**編輯帳單費率**，則可以編輯欄位值。
+     * **成本**：如果他們有&#x200B;**檢視成本費率**，則可以檢視欄位；如果他們有&#x200B;**編輯成本費率**，則可以編輯欄位值。
+
+     >[!NOTE]
+     >
+     >只有貨幣型別欄位需要財務資料的許可權。 如需詳細資訊，請參閱[授予財務資料的存取權](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。
+
+
+   </div>
+
    * **允許負數**：如果您想要允許此欄位中的負貨幣值，請Select此選項。 預設會取消選取此選項。
    * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 
