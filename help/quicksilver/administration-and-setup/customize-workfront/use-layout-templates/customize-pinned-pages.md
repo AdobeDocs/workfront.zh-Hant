@@ -32,12 +32,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 7%
 ---
 # 使用版面配置範本自訂釘選頁面
+
+{{preview-fast-release-general}}
 
 在版面配置範本中，您可以在Adobe Workfront頂端釘選希望使用者始終可用的頁面。 這些可能是透過主功能表![主功能表圖示](assets/main-menu-icon-left-nav.png)存取的頁面，或是儀表板。
 
@@ -88,7 +90,7 @@ ht-degree: 7%
 
 1. 在出現的下拉式功能表中，執行下列任一項作業：
 
-   * 從下列區域選取：
+   * Select的功能涵蓋下列領域：
 
      * 行事曆
      * 儀表板
@@ -109,6 +111,11 @@ ht-degree: 7%
      * 使用者
      * 藍圖
      * 計畫
+     * <span class="preview">自訂應用程式</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">自訂應用程式必須個別建立，才能作為主功能表選項使用。 如需詳細資訊，請參閱[使用Adobe App Builder建立Workfront的自訂應用程式](/help/quicksilver/app-builder/app-builder.md)。</span>
 
      >[!IMPORTANT]
      >
@@ -120,18 +127,21 @@ ht-degree: 7%
      >
      >* 如需Workfront Planning的相關資訊，請參閱[開始使用Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md)。
 
-   * 按一下&#x200B;**新增儀表板**
-     * 在&#x200B;<!--**Quick link name**-->**自訂名稱**&#x200B;欄位中輸入描述性名稱
-     * 在&#x200B;**新增儀表板**&#x200B;欄位<!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->中選取儀表板
+   * 按一下&#x200B;**新增儀表板**。
+     * 在&#x200B;**快速連結名稱**&#x200B;欄位中輸入描述性名稱。
+     * Select控制面板型別，然後選擇控制面板。
      * 按一下&#x200B;**新增**。
 
 1. 重複上一步驟以釘選任何其他頁面。
 
-1. （選擇性）若要移動圖釘，請將滑鼠游標停留在圖釘上，並按一下圖釘名稱旁的[更多]功能表圖示![更多圖示](assets/more-icon.png)，然後按一下[左移] **或[4] [右移]**，將圖釘往選擇的方向移動，或按一下[6] [移動到前方] **，將圖釘移至最左邊的位置。**&#x200B;**&#x200B;**
+1. （可選）若要重新命名、重新排序和移除釘選頁面：
 
-1. （選擇性）若要重新命名圖釘，請將游標停留在圖釘上，然後按一下圖釘名稱旁的[更多]功能表圖示![[更多]圖示](assets/more-icon.png)，然後按一下[重新命名圖釘]&#x200B;**。**&#x200B;輸入新名稱，然後按一下[儲存]。**&#x200B;**
+   1. 按一下圖釘列中的[更多]功能表圖示![[更多]圖示](assets/more-icon.png)，並選取[管理]圖釘&#x200B;**。**
+   1. 在&#x200B;**管理釘選**&#x200B;方塊中，執行下列一或多個動作：
 
-1. （選擇性）若要刪除圖釘，請將滑鼠游標停留在圖釘上，然後按一下圖釘名稱旁的[更多]功能表圖示![[更多]圖示](assets/more-icon.png)，然後按一下[移除]圖釘&#x200B;**。**
+      * 按一下&#x200B;**編輯**&#x200B;圖示以重新命名釘選頁面。 輸入新名稱，然後按一下核取記號圖示以進行確認。
+      * 以您所需的顯示順序拖放釘選頁面。
+      * 按一下&#x200B;**刪除**&#x200B;圖示，從清單中移除釘選頁面。
 
 1. 繼續自訂版面範本。 您可以隨時按一下&#x200B;**套用**&#x200B;以儲存進度。
 
