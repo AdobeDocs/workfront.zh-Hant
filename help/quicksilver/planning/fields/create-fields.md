@@ -716,7 +716,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      >
      >如果公式的結果不符合所選的格式，則欄位將顯示錯誤訊息。
 
-1. 
+1. &#x200B;
    * 更新&#x200B;**欄位存取**&#x200B;欄位，以指示您希望其他使用者擁有此欄位的許可權。
 
 1. 按一下「**建立**」。
