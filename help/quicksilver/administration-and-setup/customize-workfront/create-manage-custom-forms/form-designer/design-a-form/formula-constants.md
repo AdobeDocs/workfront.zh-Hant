@@ -95,14 +95,14 @@ ht-degree: 3%
 >**範例：**&#x200B;下列公式常數會計算專案計劃開始日期與自訂發行日期之間的天數。
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">名稱</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">運算式</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">說明</td><td>計算計劃開始日期與發行日期之間的天數。</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">名稱</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">運算式</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">說明</td><td>計算計劃開始日期與發行日期之間的天數。</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >此運算式結合原生欄位(`plannedStartDate`)和自訂欄位(`releaseDate`)。
 
