@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '309'
+source-wordcount: '306'
 ht-degree: 2%
 ---
 # 複製記錄檢視
@@ -178,4 +178,4 @@ Old:
 
    ![檢視的其他功能表（含選項）](assets/more-menu-for-views-expanded-with-delete-option.png)
 
-   檢視重複，新檢視的名稱遵循下列模式： `Original view's name (Copy)`。 新的檢視標籤會顯示在所有檢視標籤的末尾。
+   檢視重複，新檢視的名稱遵循下列模式： `Original view's name (Copy)`。 新檢視會顯示在&#x200B;<span class="preview">**我的檢視**&#x200B;區段</span>中。

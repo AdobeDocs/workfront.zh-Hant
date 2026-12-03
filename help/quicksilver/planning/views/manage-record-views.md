@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
-ht-degree: 2%
+source-wordcount: '1653'
+ht-degree: 1%
 ---
 # 管理記錄檢視
 
-<!--
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >某些檢視元素並非對所有檢視都可用。
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* 依預設，記錄檢視會整理在以下區段中：
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **我的檢視**：您建立的檢視。
+  * **共用的檢視**：其他人與您共用的檢視。
+  * **系統檢視**：系統建立的檢視。 系統檢視僅適用於清單檢視。
 
-    You cannot rename of modify default view sections. 
+  您無法重新命名修改預設檢視區段。
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* 您可以為檢視建立自訂區段，並將您的檢視或與您共用的檢視移至自訂區段。 您無法將系統檢視移至自訂檢視。
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## 記錄檢視之間的相似之處和差異
 
@@ -284,6 +278,8 @@ Old:
 | 以全熒幕顯示 | ✓ | ✓ | ✓ |  |
 | 在檢視中建立記錄 | ✓ | ✓ | ✓ | ✓ |
 | 依其連線劃分記錄 |          | ✓ |    |  |
+| 複製或複製檢視 | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">檢視自訂部分</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## 建立或編輯檢視 {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Old:
    * 時間軸
    * 行事曆
 
-1. 選擇檢視型別，然後按一下[建立]。**&#x200B;** 新檢視已新增至下拉式功能表<!--<span class="preview">in the **My views** section</span>-->。
+1. 選擇檢視型別，然後按一下[建立]。**** 新檢視已新增至&#x200B;**我的檢視**&#x200B;區段</span>中的下拉式功能表<span class="preview">。
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">共用檢視列在&#x200B;**共用檢視**&#x200B;區段下。</span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Old:
 
    ![建立檢視方塊](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">（選擇性）從您建立或與您共用的檢視中，暫留在檢視名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多功能表](assets/more-menu.png) > **移至區段** >選擇區段以將檢視移至另一個區段</span>
+
+   <span class="preview">或</span>
+
+   <span class="preview">按一下&#x200B;**新增節**&#x200B;以建立節。</span>
+
+   <span class="preview"> **新區段**&#x200B;方塊開啟。</span>
+
+1. <span class="preview">（條件式）在&#x200B;**新增區段**&#x200B;方塊中，新增區段名稱，然後按一下&#x200B;**建立**。</span>
+
+   <span class="preview">![檢視的新區段方塊](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">您選取的檢視會放置在新的區段下。 您可以隨時在區段之間移動檢視。</span>
+
+   <span class="preview">您建立的區段只會顯示給您。 其他使用者可以建立自己的區段。</span>
+
+1. <span class="preview"> （選擇性）將游標暫留在區段名稱上，按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**重新命名**&#x200B;以重新命名區段。</span>
+
 1. （選擇性）若要編輯現有檢視，請按一下目前檢視名稱右側的下拉式功能表，然後在&#x200B;**搜尋**&#x200B;欄位中輸入檢視名稱，然後在鍵盤上按Enter鍵。
 
    >[!TIP]
@@ -382,7 +386,6 @@ Old:
    檢視會顯示為新標籤。 檢視會以建立或與您共用的時間順序顯示。
 1. （選擇性）按一下最後一個檢視旁的&#x200B;**更多**&#x200B;功能表![更多向下插入符號圖示檢視](assets/more-caret-down-icon-views.png)，以顯示所選記錄型別的所有檢視。
 
-   最後一個檢視標籤之後的&#x200B;**更多**&#x200B;功能表下會顯示其他檢視。 **更多**&#x200B;功能表旁的數字會顯示其他檢視的數目。
 1. （選擇性）若要在建立檢視後重新命名，請按一下檢視下拉式功能表，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png) > **重新命名**&#x200B;以更新檢視名稱
 
    或

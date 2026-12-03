@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 2%
 ---
 # 從表格檢視匯出記錄
@@ -172,10 +172,10 @@ Old:
 
 若要從表格檢視或記錄型別匯出資訊，請執行下列動作：
 
-1. 移至記錄型別頁面，然後按一下表格檢視標籤。
+1. 移至記錄型別頁面，然後按一下檢視下拉式功能表中的表格檢視。
 1. 執行下列其中一項：
 
-   * 暫留在表格檢視標簽名稱上，然後按一下檢視名稱右邊的&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**匯出**。
+   * 暫留在表格檢視的名稱上，然後按一下檢視名稱右邊的&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**匯出**。
 
    檢視表上的![更多功能表](assets/view-more-menu-with-duplicate-option.png)
 
@@ -183,7 +183,7 @@ Old:
 
    ![含有記錄型別和檢視共用選項的[共用]按鈕](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. 選取下列其中一種格式：
+1. Select為下列其中一種格式：
 
    * **Excel**
    * **CSV**

@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
+source-wordcount: '2953'
 ht-degree: 1%
 ---
 # 建立及提交請求
@@ -51,6 +51,10 @@ ht-degree: 1%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
 
 計畫工作在Adobe Workfront中以專案和任務表示。 不過，您可能會在一個環境中工作，在這種環境中，非計畫工作（以請求的形式）可以隨時進入。 Workfront透過使用請求佇列提供可容納這種環境型別的工作流程。
 
@@ -158,7 +162,7 @@ Workfront管理員必須建立「請求佇列」的下列元件：
 
 {{step1-to-requests}}
 
-1. （選擇性和條件性）選取畫面右上角的&#x200B;**切換至新體驗**&#x200B;設定。
+1. （選擇性和條件性）Select畫面右上角的&#x200B;**切換至新體驗**&#x200B;設定。
 
 1. （視條件而定）如果您正在使用舊版請求體驗，請按一下頁面右上角的&#x200B;**新請求**。
 
@@ -169,13 +173,17 @@ Workfront管理員必須建立「請求佇列」的下列元件：
 
    **新要求**&#x200B;方塊開啟。
 
-1. （視條件而定）如果您切換至新體驗，請選取其中一個Workfront要求佇列路徑或表單，或按一下搜尋列。
+1. （視條件而定）如果您切換至新體驗，請執行下列任一項作業：
 
-   當您按一下搜尋列時，會出現一個下拉式清單，首先顯示最近使用的佇列和表單。 從清單中選取一個佇列，或開始輸入佇列或表單，並在佇列或表單出現時選取它。
+   * Select其中一個Workfront請求佇列路徑或表單
+   * 按一下頁面頂端的對話方塊
+   * <span class="preview">在預覽環境中，按一下交談方塊中的&#x200B;**要求**。</span>
 
-   >[!TIP]
-   >
-   >此清單包含Workfront請求佇列和Workfront Planning請求表單
+     當您按一下對話方塊時，會顯示一個下拉式清單，首先顯示最近使用的佇列和表單。 從清單中選取Select ，或開始輸入並在佇列或表單出現時加以選取。
+
+     >[!TIP]
+     >
+     >此清單包含Workfront請求佇列和Workfront Planning請求表單。
 
 1. （視條件而定）如果您切換至新體驗，請選取主題群組和佇列主題，並繼續更新表單。
 
@@ -234,7 +242,7 @@ Workfront管理員必須建立「請求佇列」的下列元件：
 
 1. 在&#x200B;**新要求**&#x200B;表單中，執行下列其中一項作業：
 
-   * （視條件而定）從「請求型別」欄位下顯示的通知訊息中，選取可用的草稿。
+   * （視條件而定） Select是顯示在「請求型別」欄位下之通知訊息的可用草稿。
 
      只有在您之前儲存草稿而未提交時，才會顯示這個區域。
 

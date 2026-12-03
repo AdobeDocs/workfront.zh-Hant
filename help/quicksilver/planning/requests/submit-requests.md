@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # 提交Adobe Workfront Planning請求以建立記錄
@@ -185,8 +185,8 @@ Not sure how to change the request status, but dev also said: Changing the names
 
 {{step1-to-requests}}
 
-1. 開啟熒幕右上角的&#x200B;**使用新體驗**&#x200B;設定。
-開啟此設定後，Workfront的&#x200B;**要求**&#x200B;區域即可使用Workfront規劃要求表單。
+1. 開啟熒幕右上角的&#x200B;**使用新體驗**設定。
+開啟此設定後，Workfront的**要求**&#x200B;區域即可使用Workfront規劃要求表單。
 
    >[!TIP]
    >
@@ -197,8 +197,12 @@ Not sure how to change the request status, but dev also said: Changing the names
    >
    >* 您至少可以檢視一個工作區。
 
-1. 按一下&#x200B;**您要提交哪個請求？** 列以開啟請求表單清單。
-1. 從清單中選取請求表單，或開始輸入請求表單名稱，然後在其出現在清單中時選取它。
+1. 按一下&#x200B;**您要提交哪個請求？** 對話方塊以開啟請求表單清單
+
+   或
+
+   <span class="preview">在預覽環境中，按一下交談方塊內的&#x200B;**要求**。</span>
+1. 從清單中Select請求表單，或開始輸入請求表單名稱，然後當它出現在清單中時選取它。
 
    隨即開啟一個視窗，頂端會顯示請求表單名稱。
 
@@ -342,7 +346,7 @@ Removing this as this is covered at a higher level in the Use enhanced lists art
 {{step1-to-planning}}
 
 1. 按一下工作區的卡片，然後按一下您有權建立記錄的記錄型別的卡片。
-1. 在記錄型別頁面上的任何檢視中，按一下[新增記錄]，然後按一下[送出要求]。**&#x200B;**。
+1. 在記錄型別頁面上的任何檢視中，按一下[新增記錄]，然後按一下[送出要求]。****。
 
    >[!TIP]
    >

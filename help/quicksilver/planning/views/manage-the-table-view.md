@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
+source-wordcount: '4450'
 ht-degree: 2%
 ---
 # 管理表格檢視
@@ -236,7 +236,7 @@ Old:
 
 您可以在表格檢視中新增最多500個欄位（或欄）。
 
-1. 移至記錄型別頁面，然後按一下表格檢視標籤，或按一下&#x200B;**+檢視**&#x200B;以新增檢視，然後選擇&#x200B;**表格**。
+1. 移至記錄型別頁面，然後按一下檢視下拉式功能表中的表格檢視名稱，或新增檢視，然後選擇&#x200B;**表格**。
 
 1. 開始新增欄位（或欄），如文章[建立欄位](/help/quicksilver/planning/fields/create-fields.md)中所述。
 
@@ -328,7 +328,7 @@ Old:
 
 1. （視條件而定）根據您檢視的欄位型別，執行下列任一項作業；
 
-   * 若是數字、貨幣、百分比和公式欄位格式化為下列任何欄位型別，請展開欄<!--<span class="preview">or at the bottom of a grouping</span>-->底部的彙總器下拉式功能表，然後從下列選項中選取：
+   * 若是數字、貨幣、百分比和公式欄位格式化為下列任何欄位型別，請展開欄底部的彙總器下拉式功能表，然後從下列選項中選取：
 
      * **SUM**：顯示欄中所有儲存格的總計。
      * **MIN**：顯示欄中所有儲存格的最低值。
@@ -362,7 +362,8 @@ Old:
      * 上次修改者
      * 記錄 ID
    * 公式欄位和查詢欄位具有與其欄位格式相對應的彙總。
-   * 計算熒幕上載入的所有記錄（而非所有可用的記錄）時，<!--column-level <span class="preview">or group-level</span>-->彙總器會顯示結果。
+   * <span class="preview">在欄底部套用彙總後，彙總會套用整個欄值（在表格底部）和每個群組的底部（如果套用群組）。</span>
+   * 資料行層級<span class="preview">或群組層級</span>彙總器會在計算熒幕上載入的所有記錄（而非所有可用的記錄）時顯示結果。
 
 
 
@@ -399,7 +400,7 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 記錄型別最多可以有50,000筆記錄（或列）。 <span class="preview">預設只會顯示500列。 捲動頁面時載入更多。</span>
 <span class="preview">在表格右上角快速搜尋方塊左邊顯示的記錄總數。</span>
 
-1. 移至記錄型別頁面並選取資料表檢視，或按一下[檢視] **+新增檢視**，然後選擇[資料表] **&#x200B;**。
+1. 移至記錄型別頁面並選取資料表檢視，或按一下[檢視] **+新增檢視**，然後選擇[資料表] ****。
 
 1. 開始新增記錄（或列），如文章[建立記錄](/help/quicksilver/planning/records/create-records.md)中所述。
 
@@ -648,7 +649,7 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
 * 您可以在表格和時間軸檢視中套用群組。 表格檢視的分組與相同記錄型別之時間軸檢視中的群組是獨立的。
 * 您可以在檢視中套用3個群組層級。 記錄會依照您選取的群組順序進行分組。
-&lt;！—！—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** *使用API時，您最多可以套用4個層級的群組。  — 立即檢查此專案**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**—>
+&lt;！—！—*************** *使用API時，您最多可以套用4個層級的群組。  — 立即檢查此專案******************—>
 * 群組對於您選取的檢視而言是唯一的。 相同記錄型別的兩個表格檢視可以套用不同的群組。 檢視相同表格檢視的兩個使用者會看到目前套用的相同分組。
 * 您無法為表格檢視建立的分組命名。
 * 移除群組會將群組從存取與您相同記錄型別以及顯示與您相同檢視的任何人中移除。
@@ -675,13 +676,12 @@ FROM LISA: This is the old section. I commented it out vs deleting.
 
    此分組會自動套用至表格，且記錄會顯示在分組分隔行下方。
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   預設會顯示500筆記錄。 可能還有其他記錄屬於預設不會上傳的可見群組。 繼續捲動以上傳所有記錄。
 
-    </div>
-    -->
+   </div>
+
 
 1. （選擇性）按一下&#x200B;**新增條件**&#x200B;並重複上述步驟以新增最多3個群組。
 
