@@ -152,7 +152,7 @@ ht-degree: 1%
 
   >[!NOTE]
   >
-  >當您的組織使用Adobe統一體驗時，使用者的語言偏好設定會儲存在其Adobe設定檔中，而不使用電子郵件地區設定。 如需有關存取這些偏好設定的資訊，請參閱[Workfront的Adobe Unified Experience ](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/adobe-unified-experience.md)。
+  >當您的組織使用Adobe統一體驗時，使用者的語言偏好設定會儲存在其Adobe設定檔中，而不使用電子郵件地區設定。 如需有關存取這些偏好設定的資訊，請參閱[Workfront的Adobe Unified Experience &#x200B;](/help/quicksilver/workfront-basics/navigate-workfront/workfront-navigation/adobe-unified-experience.md)。
 
 * **接收來自此測試環境的電子郵件**：如果您要接收來自目前登入之環境的電子郵件通知，請核取此選項。
 
@@ -295,7 +295,7 @@ becky check me: Replaced the commented-out date effective job roles text with th
 
 按一下&#x200B;**依日期定義角色**，選取&#x200B;**主要角色**&#x200B;和&#x200B;**其他角色**，然後輸入每個角色的配置百分比。 這些角色可與現有角色（使用不同百分比）或新角色相同。 當這些角色生效時，請在&#x200B;**開始日期** Select。 這可以是未來的日期。
 
-尚未開始的角色會顯示在即將到來的區塊中，而已結束的角色則會顯示為已過期。 當最新的角色作用中時，您可以按一下[顯示先前的角色] ****，檢視先前的非作用中角色。 若要移除日期，請按一下[移除日期定義]。****
+尚未開始的角色會顯示在即將到來的區塊中，而已結束的角色則會顯示為已過期。 當最新的角色作用中時，您可以按一下[顯示先前的角色] **&#x200B;**，檢視先前的非作用中角色。 若要移除日期，請按一下[移除日期定義]。**&#x200B;**
 
 例如，使用者是一月至三月的資深Designer、四月至十二月的資深Designer，以及次年的藝術總監。 2月登入的時數會依初級Designer費率計算成本並收費，5月登入的時數則依高級Designer費率計算，即便使用者成為藝術總監亦然。 下一年的計畫工作使用藝術指導費率。
 
@@ -356,7 +356,7 @@ Workfront會在以下區域使用「生效日期」工作角色：
 * **資源集區**：將使用者與資源集區建立關聯。 如需詳細資訊，請參閱[將資源集區與使用者關聯](/help/quicksilver/resource-mgmt/resource-planning/resource-pools/associate-resource-pools-with-users.md)。
 * **成本費率**：使用者每小時的成本金額。
 
-  若要取得日期有效成本費率，請按一下[新增費率]。**** 輸入時間期間的成本費率值，並視需要指定「開始日期」與「結束日期」。 成本費率1不會有開始日期，而最後的成本費率不會有結束日期。
+  若要取得日期有效成本費率，請按一下[新增費率]。**&#x200B;** 輸入時間期間的成本費率值，並視需要指定「開始日期」與「結束日期」。 成本費率1不會有開始日期，而最後的成本費率不會有結束日期。
 
   <!--Some dates are added automatically. For example, if Cost Rate 1 does not have an end date, and you add Cost Rate 2 with a start date of May 1, 2023, an end date of April 30, 2023 is added to Cost Rate 1 so that no gaps exist.-->
 
@@ -366,7 +366,7 @@ Workfront會在以下區域使用「生效日期」工作角色：
 
 * **收費率**：使用者每小時的收費金額。
 
-  若要取得日期有效收費率，請按一下[新增費率]。**** 輸入時間期間的帳單費率值，並視需要指定「開始日期」與「結束日期」。 帳單費率1不會有開始日期，而最後的帳單費率不會有結束日期。
+  若要取得日期有效收費率，請按一下[新增費率]。**&#x200B;** 輸入時間期間的帳單費率值，並視需要指定「開始日期」與「結束日期」。 帳單費率1不會有開始日期，而最後的帳單費率不會有結束日期。
 
   <!--Some dates are added automatically. For example, if Billing Rate 1 does not have an end date, and you add a second with a start date of May 1, 2023, an end date of April 30, 2023 is added to Billing Rate 1 so that no gaps exist.-->
 
