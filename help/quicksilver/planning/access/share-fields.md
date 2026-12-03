@@ -19,10 +19,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
-ht-degree: 1%
+source-wordcount: '1551'
+ht-degree: 2%
 ---
 
 # 共用Workfront規劃欄位
@@ -135,12 +135,7 @@ ht-degree: 1%
 
 * 您可以要求使用者先在其存取層級中存取財務資料，然後才能存取貨幣型別欄位。
 
-  以下清單列出使用者需要具備的「財務資料」存取權，以及將在欄位上取得哪些許可權：
-
-  * **不需要許可權**：他們不需要財務資料存取權即可存取欄位。
-  * **一般**：如果他們有&#x200B;**檢視一般財務**&#x200B;存取權，則可以檢視欄位；如果具有&#x200B;**編輯一般財務**，則可以編輯欄位值。
-  * **帳單**：如果他們有&#x200B;**檢視帳單費率**&#x200B;存取權，就可以檢視欄位；如果他們有&#x200B;**編輯帳單費率**，就可以編輯欄位值。
-  * **成本**：如果他們有&#x200B;**檢視成本費率**&#x200B;存取權，就可以檢視欄位；如果他們有&#x200B;**編輯成本費率**，就可以編輯欄位值。
+  如需詳細資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)文章中的「貨幣」一節。
 
   >[!NOTE]
   >

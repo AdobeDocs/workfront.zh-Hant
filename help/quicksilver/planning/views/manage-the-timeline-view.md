@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 1%
@@ -227,7 +227,7 @@ Old:
    >在「設定」區域中設定自訂季度後，時間軸檢視會顯示自訂季度，而非傳統季度。
    >如需詳細資訊，請參閱[啟用自訂季度和周](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)。
 
-1. （視條件而定）如果您是Workfront管理員，請按一下&#x200B;**前往設定**&#x200B;設定您的季度。 如果沒有，請按一下[確定] **&#x200B;**，並要求Workfront管理員設定自訂季度。
+1. （視條件而定）如果您是Workfront管理員，請按一下&#x200B;**前往設定**&#x200B;設定您的季度。 如果沒有，請按一下[確定] ****，並要求Workfront管理員設定自訂季度。
 
    >[!TIP]
    >
@@ -689,8 +689,12 @@ Old:
 
 1. <span class="preview"> （條件式與選擇性）如果您是系統管理員，請按一下下列其中一項，移至[設定]區域並設定事件或假日行事曆：</span>
 
-   * <span class="preview">**編輯事件行事曆**</span>
-   * <span class="preview">**編輯假日行事曆**</span>
+   <div class="preview">
+
+   * **編輯事件行事曆**
+   * **編輯假日行事曆**
+
+   </div>
 
    如需詳細資訊，請參閱[設定Adobe Workfront計畫的自訂季度](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)。
 

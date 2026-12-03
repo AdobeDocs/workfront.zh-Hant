@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '2078'
 ht-degree: 0%
@@ -194,6 +194,10 @@ ht-degree: 0%
   * 建立和管理業務規則
 
     新增至次要工作區中記錄型別的商業規則僅適用於此工作區中的記錄。
+
+  </div>
+
+  <div class="preview">
 
   * 新增欄位
 

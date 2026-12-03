@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '543'
+source-wordcount: '550'
 ht-degree: 2%
 ---
 # 啟用Workfront專案的自訂季度
@@ -73,12 +73,12 @@ ht-degree: 2%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL Workflow Standard]或[!UICONTROL Workfront Plan]授權</p>
+   <td><p>[！UICONTROL Workflow Standard]或[！UICONTROL Workfront Plan]授權</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td>[!UICONTROL 系統管理員]</td> 
+   <td>[！UICONTROL系統管理員]</td> 
   </tr> 
  </tbody> 
 </table>
@@ -140,7 +140,7 @@ When we release fiscal weeks, replace the table above with this:
 
 1. 在生產環境中，按一下&#x200B;**[!UICONTROL 自訂季度]**。
 
-1. <span class="preview">（條件式）在預覽環境中，按一下&#x200B;**[!UICONTROL 日期和事件]**</span>
+1. <span class="preview">（條件式）在預覽環境中，按一下&#x200B;**[!UICONTROL 日期與事件]**。</span>
 
    <span class="preview">在&#x200B;**日期和事件**&#x200B;區段中開啟&#x200B;**自訂季度**&#x200B;頁面。</span>
 
@@ -157,7 +157,7 @@ When we release fiscal weeks, replace the table above with this:
    >
    > 如果貴公司已購買[!DNL Workfront Planning]，如果季度之間存在間隔或重疊，則您無法儲存自訂季度。
    >![自訂季度有重疊警告](assets/custom-quarters-with-overlap-warning.png)
-   >只有[!DNL Workfront]個客戶才允許季之間的間隔和重疊。
+   >只有沒有Planning套件的客戶才允許[!DNL Workfront]季之間的間隔和重疊。
 
 1. （選擇性和條件性）如果貴公司只購買了[!DNL Workfront]，而沒有購買[!DNL Workfront Planning]，請建立參考會計季的報表元素。
 

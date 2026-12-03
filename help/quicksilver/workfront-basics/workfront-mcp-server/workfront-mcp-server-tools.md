@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '3776'
+source-wordcount: '3755'
 ht-degree: 3%
 ---
 
@@ -115,7 +115,7 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 | 列出AEM連結的資料夾* | `approvals_list_aem_linked_folders` | 列出連結至Adobe Experience Manager的Workfront檔案資料夾。 | 讀取 |
 | 傳送檔案至AEM資料夾* | `approvals_send_documents_to_aem_folder` | 將一或多個Workfront檔案移動到AEM連結的資料夾。 | 寫入 |
 
-*您必須在Workfront執行個體中設定原生[!DNL Adobe Experience Manager]整合，才能使用這些工具。 如需詳細資訊，請參閱[&#x200B; Adobe Experience Manager Assets整合概述](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/aem-asset-integrations.md)。
+*您必須在Workfront執行個體中設定原生[!DNL Adobe Experience Manager]整合，才能使用這些工具。 如需詳細資訊，請參閱[ Adobe Experience Manager Assets整合概述](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/aem-asset-integrations.md)。
 
 
 *Adobe雲端儲存空間上的專案尚不支援將檔案傳送至AEM資料夾。 未來版本預計會提供支援。
@@ -252,24 +252,22 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 
 <div class="preview">
 
-### 計畫行事曆
-
-這些工具請參考「設定」中「日期與時間」區段的Planning區域假日和自訂活動。
+### Planning地區假日和自訂活動的日期和時間行事曆
 
 | 標題 | 工具名稱 | 作用 | 動作 |
 | ------- | ----------- | -------------- | -------- |
-| 行事曆清單 | planning_get_calendar_list | 傳回行事曆清單。 | 讀取 |
-| 尋找具有假日行事曆的國家/地區 | planning_get_holiday_countries | 傳回可用於假日行事曆的國家/地區。 | 讀取 |
-| 預覽假日 | planning_preview_holidays | 在新增至行事曆之前預覽假日。 | 讀取 |
-| 尋找假日 | planning_get_calendar_holidays | 傳回行事曆中的假日。 | 讀取 |
-| 尋找行事曆時間表 | planning_get_calendar_timeline | 傳回行事曆的時間表。 | 讀取 |
-| 搜尋行事曆事件 | planning_search_calendar_events | 搜尋行事曆中的事件。 | 讀取 |
-| 建立行事曆 | planning_create_calendar | 建立行事曆。 | 寫入 |
-| 更新行事曆 | planning_update_calendar | 更新行事曆。 | 寫入 |
-| 刪除行事曆 | planning_delete_calendar | 刪除行事曆。 | 寫入 |
-| 建立日曆事件 | planning_create_calendar_events | 建立一或多個行事曆事件。 | 寫入 |
-| 更新行事曆事件 | planning_update_calendar_event | 更新行事曆事件。 | 寫入 |
-| 刪除行事曆事件 | planning_delete_calendar_events | 刪除一或多個行事曆事件。 | 寫入 |
+| 行事曆清單 | `planning_get_calendar_list` | 傳回行事曆清單。 | 讀取 |
+| 尋找具有假日行事曆的國家/地區 | `planning_get_holiday_countries` | 傳回可用於假日行事曆的國家/地區。 | 讀取 |
+| 預覽假日 | `planning_preview_holidays` | 在新增至行事曆之前預覽假日。 | 讀取 |
+| 尋找假日 | `planning_get_calendar_holidays` | 傳回行事曆中的假日。 | 讀取 |
+| 尋找行事曆時間表 | `planning_get_calendar_timeline` | 傳回行事曆的時間表。 | 讀取 |
+| 搜尋行事曆事件 | `planning_search_calendar_events` | 搜尋行事曆中的事件。 | 讀取 |
+| 建立行事曆 | `planning_create_calendar` | 建立行事曆。 | 寫入 |
+| 更新行事曆 | `planning_update_calendar` | 更新行事曆。 | 寫入 |
+| 刪除行事曆 | `planning_delete_calendar` | 刪除行事曆。 | 寫入 |
+| 建立日曆事件 | `planning_create_calendar_events` | 建立一或多個行事曆事件。 | 寫入 |
+| 更新行事曆事件 | `planning_update_calendar_event` | 更新行事曆事件。 | 寫入 |
+| 刪除行事曆事件 | `planning_delete_calendar_events` | 刪除一或多個行事曆事件。 | 寫入 |
 
 </div>
 
