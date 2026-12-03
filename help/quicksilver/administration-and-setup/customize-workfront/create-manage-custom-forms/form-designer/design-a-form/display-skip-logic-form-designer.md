@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 0%
 ---
 # 新增邏輯規則至自訂表單和欄位
+
+{{preview-fast-release-general}}
 
 邏輯規則可讓您進一步自訂表單上的欄位。
 
@@ -133,8 +135,8 @@ ht-degree: 0%
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。 至少一個多選欄位（單選按鈕、下拉清單或核取方塊）必須放在將顯示的目標欄位之前。
-1. 選取目標欄位並按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**顯示**&#x200B;標籤。
+1. Select目標欄位並按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **顯示**&#x200B;標籤。
 1. 按一下&#x200B;**新增顯示規則**。
 
    ![顯示邏輯產生器](assets/simple-display-logic1.png)
@@ -191,11 +193,15 @@ ht-degree: 0%
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**顯示**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **顯示**&#x200B;標籤。
 1. 開啟&#x200B;**進階模式**。
 
    此選項可針對不支援簡單顯示邏輯模式的欄位型別自動開啟。
+
+   >[!NOTE]
+   >
+   ><span class="preview">如果基本顯示邏輯已套用至欄位，則開啟進階模式時，現有的基本邏輯會自動轉換為進階顯示邏輯公式。 您不需要重新建立邏輯。</span>
 
    顯示邏輯的![進階模式](assets/advanced-display-logic-blank-editor.png)
 
@@ -216,8 +222,8 @@ ht-degree: 0%
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。 略過邏輯的定義欄位必須是多選欄位（選項按鈕、下拉式清單或核取方塊）。
-1. 選取定義欄位，然後按一下畫面左下方的&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**略過**&#x200B;索引標籤。
+1. Select定義欄位，然後按一下畫面左下方的&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **跳過**&#x200B;索引標籤。
 1. 按一下&#x200B;**新增略過規則**。
 
    ![略過邏輯產生器](assets/skip-logic1.png)
@@ -227,7 +233,7 @@ ht-degree: 0%
    1. 定義欄位會顯示在產生器中。 這是您選取要套用略過邏輯的欄位。
    1. 第一個選項是選擇選取值。 只有已為該欄位定義的值才可使用。
    1. 第二個選項是&#x200B;**已選取**&#x200B;或&#x200B;**未選取**。 選擇&#x200B;**已選取**&#x200B;表示選取值時，會顯示目標欄位，並略過兩者之間的欄位。 選擇&#x200B;**未選取**&#x200B;表示在定義欄位中選取任何其他值時，會顯示目標欄位，並略過兩者之間的欄位。
-   1. 第三個選項是目標欄位，或跳至的位置。 選取欄位名稱或&#x200B;**表單**&#x200B;結尾。 您可能需要先按一下「空白」這個字，才能選取選項。
+   1. 第三個選項是目標欄位，或跳至的位置。 Select欄位名稱或&#x200B;**表單結尾**。 您可能需要先按一下「空白」這個字，才能選取選項。
 
       ![略過邏輯產生器](assets/skip-logic2.png)
 
@@ -268,8 +274,8 @@ IF({status} = 'PLN', ARRAY({description}, ','))
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**預設值**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **預設值**&#x200B;索引標籤。
 
    ![預設值邏輯產生器](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ IF({DE:Budget Field} < 0,
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**驗證**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **驗證**&#x200B;索引標籤。
 
    ![驗證邏輯產生器](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**格式化**&#x200B;索引標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **格式**&#x200B;索引標籤。
 
    ![正在格式化邏輯產生器](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**可編輯性**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **可編輯性**&#x200B;索引標籤。
 
    ![可編輯性邏輯產生器](assets/editability-blank-editor.png)
 

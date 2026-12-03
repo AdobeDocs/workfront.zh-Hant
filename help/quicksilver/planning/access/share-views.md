@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 1%
 ---
 # 共用檢視
@@ -259,7 +259,7 @@ Old:
 
 1. 按一下「**儲存**」。
 
-   您共用檢視的使用者會同時收到應用程式內和電子郵件通知，告知其擁有檢視的許可權。<!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   您共用檢視的使用者會同時收到應用程式內和電子郵件通知，告知其擁有檢視的許可權。<!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. 與他人共用複製的連結。 收到連結的使用者必須是作用中使用者，並登入Workfront，才能存取記錄型別頁面並在選取的檢視中顯示該頁面。
 
@@ -293,9 +293,9 @@ Old:
 
    這會開啟記錄型別頁面。
 
-1. 在檢視標籤中，執行下列任一項作業：
+1. 從檢視下拉式功能表中，執行下列任一項作業：
 
-   * 暫留在您要共用的檢視表名稱上，然後按一下檢視表名稱右邊的&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**共用**。
+   * 將滑鼠停留在您要共用的檢視表名稱上，然後按一下檢視表名稱右邊的&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**共用**。
 
    ![更多以共用選項展開的檢視功能表](assets/more-menu-for-views-expanded-with-share-option.png)
    * 按一下「**共用**」>「**共用目前的檢視**」
@@ -390,9 +390,9 @@ Old:
 {{step1-to-planning}}
 
 1. 開啟您要停止共用其檢視的工作區，然後按一下記錄型別卡片。 這會開啟記錄型別頁面。
-1. 在檢視標籤中，執行下列任一項作業：
+1. 從檢視下拉式功能表中，執行下列任一項作業：
 
-   * 暫留在您要共用的檢視表名稱上，然後按一下檢視表名稱右邊的&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**共用**。
+   * 將游標停留在您要共用的檢視名稱上，然後按一下檢視名稱右邊的&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下&#x200B;**共用**。
 
    * 按一下「**共用**」>「**共用目前的檢視**」
 

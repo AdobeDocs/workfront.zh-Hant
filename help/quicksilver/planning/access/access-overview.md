@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
+source-wordcount: '1272'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning存取權概觀
@@ -40,11 +40,11 @@ ht-degree: 1%
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 >[!IMPORTANT]
 >
@@ -128,11 +128,17 @@ ht-degree: 1%
    <tr>
    <td role="rowheader"><p>版面配置範本</p></td>
    <td> 
-   <p>Planning Standard使用者和管理員預設會啟用Planning區域。</p>
-   <p> 必須為具有Workflow Light或Planning Contributor授權的使用者指派一個版面配置範本，該範本包含以下區域的Planning選項：</p>
-   <ul><li>主要功能表</li>
-   <li>專案、投資組合和方案的左側面板</li>
-   </ul>   
+   <p>在生產環境中：</p>
+   <ul><li>Workflow Standard使用者和管理員預設會啟用Planning區域</li>
+   <li><p> 必須為具有工作流程輕度或貢獻者授權的使用者指派版面配置範本，該範本包含「主要」功能表及專案、投資組合和計畫左側面板中的「規劃」選項</li></ul>
+
+<div class="preview">
+
+<p>在預覽環境中：</p>
+   <ul><li>Planning Standard使用者和管理員預設會啟用Planning區域</li>
+   <li><p> 擁有Planning Light或Contributor授權的使用者必須獲指派一個版面配置範本，該範本包含「主要」功能表及專案、投資組合和計畫左側面板中的Planning選項</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -209,19 +215,43 @@ ht-degree: 1%
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-標準使用者和系統管理員預設會在下列區域中啟用Planning區域：
+存在下列情況：
 
-* 主要功能表
-* 專案、專案組合或方案的左側面板
+* 在生產環境中：
 
-如果您擁有任何其他Workfront授權，而且您需要為Workfront規劃工作貢獻內容，您的系統管理員必須將Planning區域新增給您。
+  * 擁有「工作流程標準」或「系統管理員」授權的使用者，預設會在下列區域中啟用「計畫」區域：
 
-管理員可以將Planning選項新增至下列區域，方法是修改並將您指定至配置圖範本：
+    * 主要功能表
+    * 專案、專案組合或方案的左側面板
 
-* 主功能表
-* 登陸頁面
-* 專案、投資組合和計畫的左側面板
-* 圖釘
+  * 對於所有其他Workflow授權使用者，您的Workfront管理員可以透過修改版面配置範本並將您指派給範本，將Planning選項新增到下列區域：
+
+    * 主功能表
+    * 登陸頁面
+    * 專案、投資組合和計畫的左側面板
+    * 圖釘
+
+<div class="preview">
+
+* 在預覽環境中，您的工作流程授權不會決定您對Planning的存取權。 下列使用者可能會有下列Planning存取權，視其Planning授權和指派的版面配置範本而定：
+
+  * 所有使用者對Planning的存取權皆由其指派的版面配置範本決定。 如果他們的Planning區域包含在指派的版面配置範本中，則無論其Planning授權為何，都將可存取Planning。
+  * 如果使用者未指派版面配置範本，則Workfront會根據其Planning授權決定誰可以存取Planning區域：
+
+    * 擁有Planning標準或系統管理員授權的使用者預設會在下列區域中啟用Planning區域：
+
+      * 主要功能表
+      * 專案、專案組合或方案的左側面板
+
+    * 依預設，所有其他獲得Planning授權的使用者沒有Planning存取權。 這些區域必須指派給包含下列區域存取權的版面配置範本：
+
+      * 主功能表
+      * 登陸頁面
+      * 專案、投資組合和計畫的左側面板
+      * 圖釘
+
+
+</div>
 
 若要從Workfront例項的使用者中新增或移除Workfront Planning區域：
 

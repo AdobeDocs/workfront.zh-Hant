@@ -6,12 +6,18 @@ description: 身為Adobe Workfront管理員，您可以從Adobe將預先建立�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: c95c5a71a2706d4ddbf3e53a579b348bd072a04e
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '377'
-ht-degree: 4%
+source-wordcount: '721'
+ht-degree: 2%
 ---
 # 設定預先建立的AI共同作業人員
+
+<!--
+becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
+-->
+
+<div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
 
 ## 概觀
 
@@ -48,15 +54,31 @@ ht-degree: 4%
 
 +++
 
+<!--
+becky check me: Updated the steps below for the new Add Collaborator page. Confirm that the Adobe Native cards and the Ready to use toggles are how an administrator turns on a prebuilt collaborator, and confirm the Ready to use list.
+-->
+
 ## 先決條件
 
 貴組織必須啟用Adobe CX Coworker。 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 
 ## 設定預先建立的AI共同作業人員
 
+### 在生產環境中
+
 您可以在設定工作代理時設定預先建立的AI共同作業人員。 在&#x200B;**選擇代理程式來源**&#x200B;區域中，選取&#x200B;**Adobe Native**，然後從下列清單中選取您要使用的預先建立Collaborator。
 
-如需完整步驟，請參閱[在Workfront中設定工作代理程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)。
+如需完整步驟，請參閱[在生產環境中設定工作代理程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)。
+
+### 在預覽環境中
+
+<div class="preview">
+
+您從&#x200B;**新增共同作業人員**&#x200B;頁面開啟預先建立的AI共同作業人員。 在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下您要設定的共同作業人員，例如&#x200B;**錄取協調員**&#x200B;或&#x200B;**CX Coworker**。 有些預先建立的共同作業人員會列在&#x200B;**準備使用**&#x200B;下，您可以透過切換將其開啟。
+
+如需[詳細資料]和[觸發器]區域的步驟，請參閱[在預覽環境中設定共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
+
+</div>
 
 設定Collaborator後，使用者可以將其指派給任務或問題。 如需詳細資訊，請參閱[使用工作代理](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)。
 
@@ -77,38 +99,47 @@ Intract Coordinator會檢查要求的詳細資料、自訂表單及附件，以�
 >建立規則時，您可以將「匯入協調器」指派給路由規則，但稍後無法再指派。
 
 <!--
-### Context Carrier {#context-carrier}
+becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
+1. The four collaborators and their descriptions. The descriptions come from the Add Collaborator page cards, combined with earlier source descriptions.
+2. The Requirement lines. They came from earlier sources (Context Carrier, Production Specialist, Version Comparer, Metadata Manager). Confirm they are still accurate.
+3. The Context Summarizer was called Context Carrier and Campaign Summarizer in earlier sources. Confirm that they are the same collaborator.
+4. The steps for turning on and using each collaborator are not documented yet (the previous "Steps to be added" placeholders were removed from the visible text). The only information is that you turn each one on with a toggle on the Add Collaborator page.
+5. Whether more Ready to use collaborators display below the screenshot, such as the Resource PTO Detector (still commented out below).
+-->
 
-The Context Carrier keeps brief information flowing downstream so that context doesn't get scattered. It helps campaign managers and project managers keep the project team current without writing reports.
+## 準備使用AI共同作業人員
 
-Requirements: A Workfront project and a Workfront Planning project must be connected to a Planning record. The Context Carrier must be triggered to run.
+<div class="preview">
 
-Steps to be added.
+以下AI共同作業人員已可供使用。 在&#x200B;**新增Collaborator**&#x200B;頁面的&#x200B;**準備使用**&#x200B;區域中，開啟您要使用Collaborator的切換按鈕。
 
-### Production Specialist {#production-specialist}
+### 內容摘要器 {#context-summarizer}
 
-The Production Specialist produces images in every size you need, so designers don't have to resize them manually.
+「內容摘要產生器」會摘要促銷活動，並將摘要以更新形式發佈至其連線的專案。 它可讓簡短的資訊順流而下，因此內容不會分散開來。 這可協助行銷活動經理和專案經理保持專案團隊的最新狀態，而不需撰寫報告。
 
-Requirement: Users must assign the Production Specialist to a task or issue.
+需求： Workfront專案和Workfront Planning專案必須連線至Planning記錄。 必須觸發內容摘要程式才能執行。
 
-Steps to be added.
+### 生產專家 {#production-specialist}
 
-### Version Comparer {#version-comparer}
+生產專員會以您所需的各種大小產生影像，因此設計人員不必手動調整大小。 它會以工作清單的大小建立調整大小的版本，並在上傳工作清單之前詢問。
 
-The Version Comparer compares versions of a document so project teams can move content faster instead of spotting differences by hand.
+需求：使用者必須將「生產專家」指派給任務或問題。
 
-Requirement: The document must have more than one version.
+### 版本比較器 {#version-comparer}
 
-Steps to be added.
+「版本比較器」會比較兩個版本的檔案，讓專案團隊可以更快速地移動內容，而不是親手發現差異。 它會以變更內容的簡短摘要進行評論。
 
-### Metadata Manager {#metadata-manager}
+需求：檔案必須有一個以上的版本。
 
-The Metadata Manager helps marketing teams find, tag, and label documents while work is in progress instead of later in the process.
+### 中繼資料管理員 {#metadata-manager}
 
-Requirement: The Metadata Manager is available when you upload a document. Users must trigger it from the toolbar.
+中繼資料管理員可在工作進行中時協助行銷團隊尋找、標籤和標籤檔案，而非稍後在程式中尋找、標籤和標籤檔案。 它會建議可搜尋的影像中繼資料，並在套用前進行詢問。
 
-Steps to be added.
+需求：上傳檔案時，可使用「中繼資料管理員」。 使用者必須從工具列觸發。
 
+</div>
+
+<!--
 ### Resource PTO Detector {#resource-pto-detector}
 
 The Resource PTO Detector helps project teams make sure delivery isn't affected by time off, by identifying tasks assigned to people who are out of office.
@@ -116,8 +147,4 @@ The Resource PTO Detector helps project teams make sure delivery isn't affected 
 Requirements: Tasks must be assigned, and PTO must be logged in Workfront.
 
 Steps to be added.
-
-### Campaign Summarizer {#campaign-summarizer}
-
-Description and steps to be added.
 -->

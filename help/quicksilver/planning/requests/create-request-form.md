@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
-ht-degree: 2%
+source-wordcount: '3468'
+ht-degree: 1%
 ---
 # 在Adobe Workfront Planning中建立和管理請求表單
 
@@ -171,6 +171,11 @@ ht-degree: 2%
    **建立請求表單**&#x200B;方塊開啟。
 
 1. 在&#x200B;**建立請求表單**&#x200B;方塊中，更新請求表單的名稱。 依預設，表單的名稱為&#x200B;**未命名表單**。<!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. （建議）按一下要求表單名稱旁的&#x200B;**更多**&#x200B;功能表，然後按一下&#x200B;**重新命名**&#x200B;以更新其名稱
+
+   或
+
+   <span class="preview">在預覽環境中，按一下要求表單上的表單名稱欄位以更新名稱。</span>
 1. （選用）為要求表單新增&#x200B;**描述**。
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
@@ -216,7 +221,7 @@ ht-degree: 2%
 
      * 按一下&#x200B;**排序選擇A-Z**&#x200B;以自動排序。
      * 拖放選擇或手動排序。
-     * 按一下「**設定**」圖示![設定圖示](assets/settings-icon.png)，然後依預設&#x200B;**選取**&#x200B;以指出預設選項，或按一下&#x200B;**隱藏選項**&#x200B;以隱藏選項。
+     * 按一下&#x200B;**設定**&#x200B;圖示![設定圖示](assets/settings-icon.png)，然後依預設&#x200B;**Select**，指出哪個選項是預設選項，或按一下&#x200B;**隱藏選項**&#x200B;以隱藏它。
 
    >[!TIP]
    >
@@ -227,7 +232,7 @@ ht-degree: 2%
    * **建立必要欄位**：選取時，該欄位必須具有值。 否則，無法提交表單。
    * **新增邏輯**：定義必須符合哪些條件才能顯示或隱藏欄位。 只有當欄位是單選和多選欄位或在其前面時，新增邏輯才可用。 並非所有欄位型別都可使用驗證和預設值規則。
 
-   從下列選項中選取：
+   從下列選項選取Select：
 
    * **顯示區**
    * **略過**
@@ -273,7 +278,7 @@ ht-degree: 2%
 
 完成選項可讓您設定在建立要求的物件時，或是建立物件完成時，是否將要求標籤為完成。 您可以根據指定的條件定義物件的完成時間。
 
-使用要求表單「設定」區域中的「許可權」區段，定義要求者<!--and non-requestors-->對使用表單建立的要求的預設許可權。
+使用要求表單「設定」區域中的「許可權」區段，定義要求者<span class="preview">和非要求者</span>對使用表單建立的要求的預設許可權。
 
 若要設定表單設定：
 
@@ -289,7 +294,7 @@ ht-degree: 2%
    如需新增核准的詳細資訊，請參閱[新增核准至要求表單](/help/quicksilver/planning/requests/add-approval-to-request-form.md)。
 
 1. 按一下左側面板上的&#x200B;**要求完成選項**。
-1. 從下列選項中選取：
+1. 從下列選項選取Select：
 
    * **建立要求的物件時，要求已完成**：建立記錄時，這會完成要求。
    * **當要求的物件完成時，要求完成**：當記錄標示為完成時，這會完成要求。
@@ -297,43 +302,51 @@ ht-degree: 2%
 1. （視條件而定）如果您已選取在要求的物件完成時將要求標示為完成的請求，請選取欄位以及指示物件完成時間的值。 例如，當建立的物件狀態設為「完成」時，您可以選取「狀態」欄位和值「完成」以完成請求。
 
 1. 按一下左側面板上的「**許可權**」，以設定使用者對於使用此表單提交的請求所擁有的預設許可權。 您在此處授與的許可權將對未來請求立即生效，並且不會影響現有請求。
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> 為使用此表單提交請求的使用者，針對提交至此表單的請求，選取許可權層級：
+1. <span class="preview">在&#x200B;**要求者存取**&#x200B;區段中，</span> Select為使用此表單提交要求的使用者，針對提交至此表單的要求，提供許可權等級：
 
    * **檢視**：所有要求者都可以註解並共用表單。
    * **Contribute**：所有要求者都可以評論、共用及編輯表單。
    * **管理**：所有要求者都可以評論、共用、編輯和刪除表單。 這是預設許可權。
 
-1. （選擇性） <!--<span class="preview">In the **Requestor access** section,</span>-->取消選取每個許可權層級的任何精細許可權，以防止要求者執行下列動作：
+1. （選擇性） <span class="preview">在&#x200B;**要求者存取**&#x200B;區段中，</span>取消選取每個許可權層級的任何精細許可權，以防止&#x200B;**提交此要求的任何人**&#x200B;執行下列動作：
 
    * 註解
    * 共用
    * 編輯。 無法供檢視。
    * 刪除。 不適用於Contribute和View。
 
+     >[!TIP]
+     >
+     >從請求頁面與那些使用者共用請求時，您在此處取消選取的精細許可權將變暗。
+
+1. <span class="preview">在&#x200B;**其他使用者的存取權**&#x200B;區段中，為&#x200B;**此工作區中的每個人**： </span>選取提交至此表單之要求的許可權層級
+
+   <div class="preview">
+
+   * **無存取權**：工作區中的使用者無法存取使用此表單提交的請求。
+   * **檢視**： Workspace使用者可以註解並共用表單。 這是預設許可權。
+   * **Contribute**： Workspace使用者可以評論、共用及編輯表單。
+   * **管理**： Workspace使用者可以評論、共用、編輯和刪除表單。
+
+   </div>
+
+1. <span class="preview">（選擇性）在可能的許可權清單中，取消選取每個許可權層級的任何精細許可權，以防止工作區使用者執行下列動作：</span>
+
+   <div class="preview">
+
+   * 註解
+   * 共用
+   * 編輯。 無法供檢視。
+   * 刪除。 不適用於Contribute和View。
+
+   </div>
+
+1. <span class="preview">在本區段下方提供的方塊中新增人員、群組、團隊和公司的角色，以指出未提交請求的使用者將具有指定的許可權。</span>
+
+1. <span class="preview">在&#x200B;**搜尋人員、群組、團隊、角色和公司**&#x200B;欄位中，開始新增實體並授予他們檢視、貢獻或管理許可權。</span>
    >[!TIP]
    >
-   >從請求頁面與那些使用者共用請求時，您在此處取消選取的精細許可權將變暗。
-
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
+   ><span class="preview">當您從請求頁面與這些使用者共用請求時，您在此取消選取的詳細許可權將會變暗。</span>
 
 1. <span class="preview">按一下&#x200B;**AI表單填寫**，在提交請求時使用&#x200B;**填寫表單**&#x200B;功能時設定自訂提示。</span>
 

@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 0%
 ---
 
@@ -127,6 +127,10 @@ although list views in Planning are very similar to Workfront enhanced lists, ke
 
 ## 管理清單檢視 {#manage-a-list-view}
 
+>[!NOTE]
+>
+>並非所有使用清單檢視顯示的區域都具有本節所述的所有元素。
+
 Workfront Planning清單檢視類似於Workfront的增強型清單。 增強型檢視的大部分元素也存在於清單檢視的Workfront Planning中。
 
 如需詳細資訊，請參閱[使用增強型清單](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)。
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >檢視會在整個系統中共用。 如果您為一個記錄型別建立「專案」檢視，則可以在顯示已連線專案的其他記錄型別上檢視它。
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">您可以建立檢視的自訂區段。 如需詳細資訊，請參閱[管理記錄檢視](/help/quicksilver/planning/views/manage-record-views.md)。</span>
 
-   1. 將滑鼠停留在現有檢視的名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)，然後按一下下列其中一項：
-      * **重新命名**，為檢視提供新名稱
-      * **共用**，與其他人共用檢視。 當有人與您共用檢視時，它會顯示在[檢視]下拉式功能表的&#x200B;**共用檢視**&#x200B;區域中。
-      * **刪除**，以刪除檢視。
-      * **使用偏好設定複製** <span class="preview"><!--or **Copy with my changes**</span>-->，以使用您所做的變更來複製檢視，而非複製與您共用的原始檢視。 這僅適用於「系統檢視」和「共用檢視」。
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. 將滑鼠停留在現有檢視的名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多功能表](assets/more-menu.png)，然後，視您存取的檢視型別而定，按一下下列其中一項：
+      * **重新命名**，為檢視提供新名稱。 這僅適用於&#x200B;**我的檢視**。
+      * **共用**，與其他人共用檢視。 當有人與您共用檢視時，它會顯示在[檢視]下拉式功能表的&#x200B;**共用檢視**&#x200B;區域中。 可用於&#x200B;**我的檢視**&#x200B;和&#x200B;**共用檢視**。
+      * **刪除**，以刪除檢視。 **系統檢視**&#x200B;無法使用。
+      * <span class="preview">**複製**，以複製檢視。</span>
+      * **使用偏好設定複製** <span class="preview">或&#x200B;**使用我的變更複製**</span>，以使用您所做的變更複製檢視，而非複製與您共用的原始檢視。 這僅適用於&#x200B;**系統檢視**&#x200B;和&#x200B;**共用檢視**。
+      * <span class="preview">移至區段以將檢視移至您建立的現有或新區段。 如需詳細資訊，請參閱[管理記錄檢視](/help/quicksilver/planning/views/manage-record-views.md)。</span>
+
+
 
       >[!NOTE]
       >

@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # 提交Adobe Workfront Planning請求以建立記錄
@@ -197,8 +197,12 @@ Not sure how to change the request status, but dev also said: Changing the names
    >
    >* 您至少可以檢視一個工作區。
 
-1. 按一下&#x200B;**您要提交哪個請求？** 列以開啟請求表單清單。
-1. 從清單中選取請求表單，或開始輸入請求表單名稱，然後在其出現在清單中時選取它。
+1. 按一下&#x200B;**您要提交哪個請求？** 對話方塊以開啟請求表單清單
+
+   或
+
+   <span class="preview">在預覽環境中，按一下交談方塊內的&#x200B;**要求**。</span>
+1. 從清單中Select請求表單，或開始輸入請求表單名稱，然後當它出現在清單中時選取它。
 
    隨即開啟一個視窗，頂端會顯示請求表單名稱。
 

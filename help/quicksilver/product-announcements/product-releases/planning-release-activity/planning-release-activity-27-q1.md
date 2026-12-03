@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bcd87200467aa7f62af4c4c54f692b174ab3e517
+source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
 workflow-type: tm+mt
-source-wordcount: '1848'
+source-wordcount: '4010'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 2027年第一季度發行活動
@@ -28,6 +28,330 @@ ht-degree: 0%
 本文介紹2027年第一季度發行的Workfront Planning功能。
 
 如需針對Adobe Workfront Planning發行之所有功能的清單，請參閱[Adobe Workfront Planning發行活動：文章索引](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+
+## 直接在表單產生器中編輯請求表單標題和說明
+
+>[!NOTE]
+>
+>預覽： 2026年12月2日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以直接在表單產生器中編輯請求表單的標題和說明，因此沒有單獨的「編輯」方塊可從表單標題的「更多」選單中開啟。
+
+如需詳細資訊，請參閱[在Adobe Workfront Planning中建立和管理要求表單](/help/quicksilver/planning/requests/create-request-form.md)。
+
+## 當核准的請求無法建立Planning記錄時，更清楚的回饋
+
+>[!NOTE]
+>
+>預覽： 2026年12月2日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+當已核准的請求因一對一連線料號已由其他記錄使用而無法建立其Planning記錄時，Workfront現在會通知請求者並說明原因。 造成衝突的Planning參考欄位會在請求上反白顯示，讓請求者可以編輯請求並選擇不同的選項。
+
+## 重新設計新請求體驗的請求登陸頁面
+
+>[!NOTE]
+>
+>預覽： 2026年12月2日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+當您使用新的請求體驗時，我們已對「請求」登陸頁面進行下列改良：
+
+* 重新設計頁首的外觀與風格
+* 用於尋找您的要求表單的搜尋方塊現在有&#x200B;**+要求**&#x200B;按鈕
+
+如需詳細資訊，請參閱[提交Adobe Workfront Planning要求以建立記錄](/help/quicksilver/planning/requests/submit-requests.md)。
+
+## GenStudio啟用中的原生品牌連線欄位
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月3日
+>每個人都要生產： 2026年12月3日
+>[!BADGE 不在排程]{type=Neutral}內
+
+>[!NOTE]
+>
+>此功能適用於具有Adobe GenStudio for Performance Marketing存取權的客戶。
+
+「啟用」記錄型別現在包含原生品牌連線欄位，取代舊版品牌欄位。 您現有的品牌值會自動移轉至新欄位，而舊版欄位則會從您的環境中移除。 您這端不需要執行任何動作。
+
+## 規劃行事曆和時間表事件現在可透過Workfront MCP伺服器使用
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以使用Workfront MCP伺服器中的Planning行事曆工具來建立和管理Workfront Planning行事曆、假日和自訂事件。 這些工具可從任何與MCP相容的AI使用者端運作，包括Claude、Copilot和其他AI配線。
+
+如需詳細資訊，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)。
+
+## 設定自訂事件和假日
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+當您的公司已購買Workfront Planning套件時，作為系統管理員，您現在可以在設定區域中設定共用事件行事曆。 其中包含地區國定假日、財政季度和自訂事件行事曆。 您可以從CSV或Excel檔案大量匯入自訂事件。 Workfront不會顯示假日和自訂活動。 它們只會在整個組織的Planning時間表與行事曆檢視中顯示。
+
+如需詳細資訊，請參閱[設定自訂季度、日期和事件](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)。
+
+## 新增詳細程度以記錄許可權並重新設計記錄型別的記錄設定區域
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以使用&#x200B;**只有受邀者才能在共用記錄時存取**&#x200B;選項，來限制擁有記錄許可權的使用者。 只有具有工作區許可權的使用者才能新增至記錄。
+
+在此增強功能之前，預設情況下，工作區中的每個人擁有所有記錄的檢視許可權。
+
+在這次更新中，我們也進行了以下更新：
+
+* 重新設計記錄型別的記錄設定區域，以授予記錄的預設許可權。
+* 已移除工作區的記錄型別區域，以授予記錄的預設許可權。
+
+如需詳細資訊，請參閱[共用記錄](/help/quicksilver/planning/access/share-records.md)和[設定記錄的預設許可權](/help/quicksilver/planning/access/set-default-record-permissions.md)。
+
+## 編輯Planning中財務欄位所需的財務資料
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以要求使用者擁有其存取層級中的財務資料存取權，以便能夠管理Workfront Planning中的財務欄位。
+
+在Workfront Planning中建立或編輯貨幣欄位時，有新的設定可讓您指定管理欄位所需的「財務資料」存取層級。 有一個選項不需要額外的存取權。
+
+>[!NOTE]
+>
+>此設定僅適用於貨幣欄位。
+
+如需詳細資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)。
+
+## 除了已提交請求的請求者以外，使用者的其他許可權
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+Workspace管理員現在可以定義請求者以外的使用者對已提交請求具有的存取權。
+
+透過編輯請求表單的許可權區域，您可以為其他使用者定義對使用表單提交的請求的其他存取許可權。
+
+您可以授與許可權給工作區使用者或系統中的任何其他使用者、群組、團隊、工作角色或公司。 在請求佇列中定義許可權後，提交請求時會自動授予許可權，且任何許可權變更只會套用至新請求。
+
+在此增強功能之前，您只能將許可權授與請求者。
+
+如需詳細資訊，請參閱[在Adobe Workfront Planning中建立和管理要求表單](/help/quicksilver/planning/requests/create-request-form.md)。
+
+## 當未指派自訂配置範本時，主功能表中的Planning可見性現在會遵循Planning授權
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+對於同時使用Workfront Planning和Workflow的組織，目前未指派版面配置範本的使用者，會根據其Planning授權，而不是其Workflow授權，在其主功能表中看到Planning。
+
+擁有Planning Standard授權的使用者請參閱Planning，而不論其工作流程授權型別為何，包括「工作流程光源」。 擁有Planning貢獻者授權或沒有Planning授權的使用者不會在主要功能表中看到Planning。 他們必須先具備包含Planning區域的版面配置範本，才能進行存取。
+
+擁有指派版面配置範本的使用者不受影響；其現有功能表設定仍會繼續套用。
+
+如需詳細資訊，請參閱[Adobe Workfront Planning存取總覽](/help/quicksilver/planning/access/access-overview.md)。
+
+## 「數字」和「單行」文字欄位的唯一值
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+現在當您建立欄位或編輯現有欄位時，可以將數字和單行文字欄位值設為唯一。 含有重複值的欄位會遭到標幟和拒絕，包括匯入、請求表單和使用Workfront MCP伺服器時。 會忽略空值。 在記錄的「詳細資訊」頁面中不會識別重複專案。
+
+如需詳細資訊，請參閱[建立欄位](/help/quicksilver/planning/fields/create-fields.md)。
+
+## 在次要工作區中建立全域記錄型別的欄位
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以為使用現有全域記錄型別建立的記錄型別新增欄位。 您可以從新增記錄型別的次要工作區中建立欄位。
+
+這些欄位對於次要工作區是獨一無二的，不會出現在集中式記錄型別存在的原始工作區中，或不會出現在同時使用該記錄型別的任何其他次要工作區中。
+
+>[!NOTE]
+>
+>如果從次要工作區共用的檢視包含在這些工作區中建立的欄位，則您將無法在任何其他工作區中存取該檢視。 只有主要工作區中建立的欄位才會顯示在其他工作區中。
+
+如需詳細資訊，請參閱[跨工作區記錄型別總覽](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)。
+
+## 現在每個工作區各計算全域記錄型別的欄位限制
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+全域記錄型別的欄位限制現在是根據記錄型別所屬的工作區來設定。
+
+此更新會實作下列限制：
+
+* 全域記錄型別的原始工作區中最多可以有500個欄位。
+* 全域記錄型別在次要工作區中最多可以有100個本機欄位。 全域記錄型別也會顯示其原始工作區的欄位。
+* 全域記錄型別可匯入至100個工作區。
+
+除了整體限制外，每種記錄型別還允許查閱欄位、長文字欄位和連線欄位的數量也有限制。 這些限制不會變更。
+
+如需詳細資訊，請參閱[跨工作區記錄型別總覽](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md)和[Adobe Workfront Planning物件限制總覽](/help/quicksilver/planning/general/limitations-overview.md)。
+
+## 增加一個記錄型別的記錄數
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+Planning現在支援的記錄型別最多可達100,000筆記錄，而且效能更佳。 Planning檢視現在會以增量方式載入資訊，因此即使是在含有大量記錄的記錄型別上，檢視仍會保持快速和回應。
+
+以下為單一記錄型別的新記錄限制，視您的Planning套件而定：
+
+* 針對Planning Select：25,000筆記錄
+* 針對Planning Prime：50,000筆記錄
+* 針對Planning Ultimate：100,000筆記錄
+
+在此增強功能之前，所有套件的限製為25,000筆記錄。
+
+如需詳細資訊，請參閱[Adobe Workfront Planning物件限制總覽](/help/quicksilver/planning/general/limitations-overview.md)。
+
+## 表格檢視中可用於分組的欄位彙總
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+表格檢視中的群組記錄現在會顯示每個群組的摘要列，以及可用的彙總器之每個欄的完整摘要。 分組和摘要會使用相同的彙總，巢狀分組則會取得其自己的摘要，其中包含所有子記錄。 當您篩選、搜尋、重新分組或編輯記錄時，彙總會自動更新。
+
+如需詳細資訊，請參閱[管理資料表檢視](/help/quicksilver/planning/views/manage-the-table-view.md)。
+
+## 表格檢視新的擴充RTF編輯器
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以將RTF儲存格展開至較大的編輯器，以讀取和編輯長段落欄位。 在儲存格編輯器中Select **展開編輯器**&#x200B;圖示，以開啟具有格式工具列和字元限制的檢視。 您必須儲存變更，才能將其套用至欄位。 您沒有編輯許可權之欄位的編輯器方塊會在唯讀檢視中開啟。
+
+如需詳細資訊，請參閱[編輯記錄](/help/quicksilver/planning/records/edit-records.md)。
+
+## 新增自訂區段以在Workfront Planning中組織檢視
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+為協助您更有效率地組織檢視，我們在Planning的檢視清單中新增了下列章節：
+
+* **我的檢視**&#x200B;顯示您自己建立的檢視。 我的檢視先前可用於清單檢視。 現在可用於所有記錄檢視。
+* **與您共用的檢視**。 共用檢視先前可用於清單檢視。 現在可用於所有記錄檢視。
+
+此外，您現在可以建立自訂區段，在其中移動您的檢視或與您共用的檢視。 無法移動系統檢視（僅適用於清單檢視）。
+
+如需詳細資訊，請參閱[管理記錄檢視](/help/quicksilver/planning/views/manage-record-views.md)。
+
+## 複製清單檢視的變更
+
+>[!NOTE]
+>
+>預覽： 2026年12月3日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+我們已對清單檢視中複製檢視的功能進行下列更新：
+
+* 新選項&#x200B;**複製**&#x200B;可讓您複製沒有編輯許可權的檢視。 這些可能包括系統檢視或與您共用的檢視。 「複製」選項一律會複製原始檢視設定，不包含您對檢視所做的任何變更。 複製的檢視會儲存在「我的檢視」中。
+* **使用偏好設定複製**&#x200B;的選項已重新命名為&#x200B;**使用我的變更複製**。 此選項僅適用於已變更的系統檢視，或與您共用的已變更的檢視。 複製的檢視會儲存在「我的檢視」中。
+* 您現在可以複製自己管理的檢視。 這在之前是不可能的。
+
+此功能可在Planning中記錄的已連線專案頁面上使用。
+
+如需詳細資訊，請參閱[在Adobe Workfront規劃中管理清單檢視](/help/quicksilver/planning/views/manage-the-list-view.md)。
+
+<!--
+
+## Filter date fields by relative dates in Planning list views
+
+>[!NOTE]
+>
+>Preview: December 3, 2026
+>Production fast release: December 17, 2026
+>Production for everyone: January 21, 2027
+
+You can now filter date fields by relative dates, such as "Is today," "Is yesterday," "Is tomorrow," "Is this month," "Is last month," and "Is next month" in Planning list views.
+
+These options display in a new "Relative dates" section of the filter condition dropdown, and the filter updates each time the view loads.
+
+Relative dates are available for filters in the list view in Planning.
+
+For information, see [Manage the list view in Adobe Workfront Planning](/help/quicksilver/planning/views/manage-the-list-view.md).
+
+-->
+
+## Workfront物件已連線記錄欄位的篩選器
+
+>[!NOTE]
+>
+>預覽： 2026年12月2日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以在Planning中將符合特定條件的Workfront物件型別新增為連線欄位時，篩選這些物件型別。
+
+編輯記錄時，只有符合篩選條件的Workfront物件才會顯示為已連線欄位中的選項。
+
+針對此功能，我們在連線以下Workfront物件型別時，在「新連線」索引標籤中新增了新的&#x200B;**記錄篩選規則**&#x200B;選項：專案、專案組合、計畫、群組、公司。 在此增強功能之前，篩選器僅在連線兩種記錄型別時可用。
+
+如需詳細資訊，請參閱[連線記錄型別](/help/quicksilver/planning/architecture/connect-record-types.md)。
+
+## 將工作區釘選至「我所在的工作區」頂端
+
+>[!NOTE]
+>
+>預覽： 2026年12月2日
+>生產快速發行： 2026年12月17日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以釘選最常使用的工作區，好讓這些工作區先出現在「我所在的工作區」頁面。 已釘選的工作區會依您釘選它們的順序顯示在頂端，而所有其他工作區則會依字母順序跟隨它們。 若要變更順序或重設順序，請取消釘選與重新釘選工作區。
+
+如需詳細資訊，請參閱[編輯工作區](/help/quicksilver/planning/architecture/edit-workspaces.md)。
 
 ## 新的Workfront範本：使用AEM工作流程建立專案並建立多個記錄
 
@@ -127,20 +451,6 @@ Workfront Planning現在包含創意空間，這是團隊可以擷取、組織�
 
 如需詳細資訊，請參閱[管理資料表檢視](/help/quicksilver/planning/views/manage-the-table-view.md)。
 
-<!--
-
-## Record-level permissions - restricted access to records
-
-PLACEHOLDER: The release note field on the Workfront task points to an anchor story that no longer exists, so there is no description yet. Add the description and help link before unhiding.
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
--->
-
 ## 當跨工作區連線關閉時，允許在次要工作區中連線全域記錄型別的記錄
 
 >[!NOTE]
@@ -170,54 +480,6 @@ PLACEHOLDER: The release note field on the Workfront task points to an anchor st
 記錄計數會顯示在快速搜尋方塊的左側，位於表格、時間軸或清單檢視的右上角。
 
 如需詳細資訊，請參閱[管理資料表檢視](/help/quicksilver/planning/views/manage-the-table-view.md)。
-
-<!--
-
-## Field aggregators available for groupings in the table view
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Grouped records in the table views now show a summary row for each grouping, plus a grand total for the full table. Groupings and the grand total use the same summary functions, and nested groupings get their own summaries that include all child records. Aggregators update automatically as you filter, search, regroup, or edit records.
-
-For information, see [Manage the table view](/help/quicksilver/planning/views/manage-the-table-view.md).
-
-## Add sections to organize Planning views
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now create sections in the Workfront Planning View dropdown menu to organize related views as your list grows. You can name each section when you create it, then move views from My Views and Shared with Me into your custom sections. System views stay fixed in the System section.
-
-For information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md).
-
--->
-
-<!--
-
-## Filters for Workfront objects connected record fields
-
->[!NOTE]
->
->Preview: October 29, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-You can now filter for certain Workfront object types that meet a filter criteria when you add them as a connected field in Planning.
-
-Only those Workfront objects that meet your filtering criteria will display as options in connected fields when editing a record.
-
-For this feature, we added a new Record filtering rules option in the New connection tab when connecting the following Workfront object types: projects, portfolios, programs, groups, companies. Prior to this enhancement, filters were available only when connecting two record types.
-
-For information, see [Connect record types](/help/quicksilver/planning/architecture/connect-record-types.md).
-
--->
 
 ## 查詢欄位數字限制
 
@@ -299,28 +561,6 @@ For more information, see [Configure business rules](/help/quicksilver/planning/
 * 在時間軸檢視中套用快速搜尋，且找到超過1000個專案時，您可以按一下時間軸底部的「載入更多」 ，以顯示更多符合搜尋的記錄。
 
 如需詳細資訊，請參閱[管理資料表檢視](/help/quicksilver/planning/views/manage-the-table-view.md)和[管理時間表檢視](/help/quicksilver/planning/views/manage-the-timeline-view.md)。
-
-<!--
-
-## Additional permissions for users other than requestors to submitted requests
-
->[!NOTE]
->
->Preview: October 28, 2026
->Production fast release: November 12, 2026
->Production for everyone: January 21, 2027
-
-Workspace managers can now define what access to submitted requests users other than requestors have.
-
-By editing the Permissions area of a request form, you can define additional access for other users to requests submitted using the form.
-
-You can grant permissions to workspace users or any other users, groups, teams, job roles or companies in the system. Once defined in the request queue, the permissions are granted automatically when the request is submitted, and any permission changes apply only to new requests.
-
-Prior to this enhancement, you could only grant permissions to requestors.
-
-For information, see [Create and manage a request form in Adobe Workfront Planning](/help/quicksilver/planning/requests/create-request-form.md).
-
--->
 
 ## 在時間表檢視中手動群組重新排序
 

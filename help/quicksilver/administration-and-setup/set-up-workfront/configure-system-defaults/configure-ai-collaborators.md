@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '1961'
-ht-degree: 1%
+source-wordcount: '2681'
+ht-degree: 2%
 ---
 # 設定AI共同作業人員
+
+<!--
+becky check me: Added the Preview notice below because this article now has highlighted content for the new Add Collaborator page. Confirm the Preview and release dates and remove the notice and the preview highlighting when the feature is GA.
+-->
+
+<div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
 
 AI共同作業人員是將AI代理程式帶入您的專案、任務和問題的方式。 您可以設定AI共同作業人員，然後將其指派為您想要的使用者。
 
@@ -46,6 +52,27 @@ AI共同作業人員使用的授權不會收費。 如果您的組織有200個Wo
 
   如需詳細資訊，請參閱[使用專案協調員共同作業人員](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md)。
 
+<!--
+becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
+1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
+2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
+3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
+4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
+-->
+
+<div class="preview">
+
+在預覽環境中，**新增Collaborator**&#x200B;頁面會取代選取的Collaborator型別（檢閱者、工作代理程式或專案協調器），後面接著在生產環境中使用的&#x200B;**繼續**。 頁面會將選項整理為下列區域：
+
+* **自訂共同作業人員**：從其他平台連線代理程式（**連線協力廠商代理程式**），或連線您內建在Adobe代理程式產生器中的代理程式（**連線自訂代理程式**）。
+* **Adobe原生共同作業人員**： Select提供的共同作業人員之一： **檢閱代理程式**、**專案協調員**、**錄取協調員**&#x200B;或&#x200B;**CX Coworker**。 每個卡片都會顯示共同作業人員所做的工作型別，例如「稽核」、「專案」或「任務/問題」。
+* **準備使用**：開啟預先建立的共同作業人員，例如Metadata Manager、Production Specialist、Version Comparer或Context Summarizer，並切換按鈕。
+
+如需預先建立的共同作業人員的說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)。
+
+</div>
+
 
 ## 存取權要求
 
@@ -57,7 +84,7 @@ AI共同作業人員使用的授權不會收費。 如果您的組織有200個Wo
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] 封裝</td> 
-   <td><p>選取、Prime或Ultimate</p></td> 
+   <td><p>Select、Prime或Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
@@ -114,9 +141,14 @@ AI檢閱者可設定為使用Workfront品牌或Adobe Brand Intelligence。
 
 1. 在左側導覽列中，按一下&#x200B;**AI共同作業人員**。
 1. 按一下畫面右上角的&#x200B;**新增共同作業人員**。
-1. 按一下&#x200B;**檢閱者**，然後按一下&#x200B;**繼續**。
+1. 在生產環境中，按一下&#x200B;**檢閱者**，然後按一下&#x200B;**繼續**。
+
+   或
+
+   <span class="preview">在預覽環境中，在&#x200B;**新增共同作業人員**&#x200B;頁面的&#x200B;**Adobe原生共同作業人員**&#x200B;下方，按一下&#x200B;**檢閱代理程式**。</span>
+
 1. 在「共同作業人員名稱」欄位中，輸入共同作業人員的名稱。 這是出現在任務可用受指派人清單中的名稱。
-1. 選取共同作業人員將使用品牌或Adobe Brand Intelligence進行稽核。
+1. Select共同作業人員是否將使用品牌或Adobe Brand Intelligence進行評論。
 1. （視條件而定）如果AI共同作業人員將使用品牌，請選取它將使用的品牌和品牌指引。
 1. 按一下「**儲存**」。
 
@@ -132,16 +164,17 @@ AI檢閱者可設定為使用Workfront品牌或Adobe Brand Intelligence。
 
 如需建立代理程式以作為工作代理程式時的最佳作法清單，請參閱[建立工作代理程式之代理程式的最佳作法](#best-practices-for-creating-an-agent-for-a-work-agent)。
 
-* [在Workfront中設定工作代理程式](#configure-a-work-agent-in-workfront)
+* [在生產環境中設定工作代理](#configure-a-work-agent-in-workfront)
+* [在預覽環境中設定共同作業人員](#configure-a-collaborator-in-the-preview-environment)
 * [為工作代理程式建立代理程式的最佳做法](#best-practices-for-creating-an-agent-for-a-work-agent)
 
-### 在Workfront中設定工作代理程式
+### 在生產環境中設定工作代理 {#configure-a-work-agent-in-workfront}
 
 {{step-1-to-setup}}
 
 1. 在左側導覽列中，按一下&#x200B;**AI共同作業人員**。
 1. 按一下畫面右上角的&#x200B;**新增共同作業人員**。
-1. 選取&#x200B;**工作代理程式**，然後按一下&#x200B;**繼續**。
+1. Select **工作代理程式**，然後按一下&#x200B;**繼續**。
 1. 在AI共同作業人員名稱欄位中，輸入共同作業人員的名稱。 這是出現在任務可用受指派人清單中的名稱。
 1. 在AI共同作業人員說明欄位中，輸入共同作業人員用途或所執行動作的說明。
 1. 在存取層級欄位中，選取此共同作業人員的存取層級。 此存取層級會控制共同作業人員可以執行的動作，就像存取層級會控制使用者可以執行的動作一樣。
@@ -174,10 +207,63 @@ AI檢閱者可設定為使用Workfront品牌或Adobe Brand Intelligence。
    * 傳送通知：代理程式會在更新流中加上註解，標籤要求工作、已指派代理程式或擁有專案的使用者。
    * 上傳文字型檔案
    * 將任務標記為完成
-   * 寫入工作列位：選取「代理程式」可以寫入的表單和欄位。
-   * 寫入專案欄位：選取代理程式可以寫入的表單和欄位。
+   * 寫入工作列位：Select代理程式可以寫入的表單和欄位。
+   * 寫入專案欄位：Select代理程式可寫入的表單和欄位。
 
 1. 按一下「**儲存**」。
+
+### 在預覽環境中設定共同作業人員 {#configure-a-collaborator-in-the-preview-environment}
+
+<div class="preview">
+
+{{step-1-to-setup}}
+
+1. 在左側導覽列中，按一下&#x200B;**AI共同作業人員**。
+1. 按一下畫面右上角的&#x200B;**新增共同作業人員**。
+1. 在&#x200B;**新增共同作業人員**&#x200B;頁面上，按一下您要設定的共同作業人員型別：
+
+   * 若要從Copilot Studio、Claude、OpenAI、IBM或Writer等平台連線代理程式，請在&#x200B;**自訂共同作業人員**&#x200B;底下，按一下&#x200B;**連線協力廠商代理程式**。
+   * 若要連線您在Adobe Agent Builder中建置的代理程式，請在&#x200B;**自訂共同作業人員**&#x200B;下按一下&#x200B;**連線自訂代理程式**。
+   * 若要使用Adobe提供的共同作業人員，請在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下&#x200B;**CX Coworker**&#x200B;或&#x200B;**接收協調器**。
+
+1. 在AI共同作業人員名稱欄位中，輸入共同作業人員的名稱。 這是出現在任務可用受指派人清單中的名稱。
+1. 在AI共同作業人員說明欄位中，輸入共同作業人員用途或所執行動作的說明。
+1. 在存取層級欄位中，選取此共同作業人員的存取層級。 此存取層級會控制共同作業人員可以執行的動作，就像存取層級會控制使用者可以執行的動作一樣。
+1. （選用）在「群組」欄位中，選取與共同作業人員相關聯的群組。
+
+   >[!NOTE]
+   >
+   >如果您是群組管理員，此欄位只會顯示您是管理員的群組。 群組管理員必須選取至少一個群組。
+
+1. （視條件而定）如果您已選取Adobe原生共同作業人員，就不需要提供外部平台認證。 如需Adobe原生共同作業人員的詳細資訊，包括說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)。
+
+   >[!NOTE]
+   >
+   >開啟預先建立的AI Collaborator後，大約需要30秒來布建。 進度環會一直顯示到共同作業程式就緒為止。
+
+1. （視條件而定）如果您選取&#x200B;**連線協力廠商代理程式**，請輸入代理程式平台的驗證詳細資料：
+
+   | 平台 | 必要的驗證 |
+   |---|---|
+   | Claude 管理的代理 | Anthropic API金鑰<br>代理程式識別碼<br>環境識別碼 |
+   | Copilot Studio | 網頁管道密鑰 |
+   | IBM Watsonx Orchestrate | 服務URL<br>API金鑰<br>代理程式識別碼 |
+   | OpenAI Agents | API金鑰<br>代理程式識別碼 |
+   | 作者教戰手冊 | API金鑰</br>教戰手冊ID |
+
+1. （視條件而定）如果您選取&#x200B;**連線協力廠商代理程式**&#x200B;或&#x200B;**連線自訂代理程式**，請按一下&#x200B;**測試連線**。 這可讓您知道連線設定是否正確。
+1. 在&#x200B;**觸發器**&#x200B;區域中，檢閱共同作業人員何時開始執行指派給它的任務或問題。 根據預設，共同作業人員會在指派時開始，且工作已準備好開始。 若要變更此專案，請按一下&#x200B;**編輯**&#x200B;圖示並選取觸發器。 如需詳細資訊，請按一下&#x200B;**這些觸發器的運作方式**。
+1. （條件式）如果您選取協力廠商或自訂代理程式，則在&#x200B;**共同作業人員完成其工作後，它可以**&#x200B;區域，切換您要共同作業人員採取的動作。
+
+   * 傳送通知：代理程式會在更新流中加上註解，標籤要求工作、已指派代理程式或擁有專案的使用者。
+   * 上傳文字型檔案
+   * 將任務標記為完成
+   * 寫入工作列位：Select代理程式可以寫入的表單和欄位。
+   * 寫入專案欄位：Select代理程式可寫入的表單和欄位。
+
+1. 按一下「**儲存**」。
+
+</div>
 
 如需工作代理程式的詳細資訊，包括如何將其指派給工作，請參閱[使用工作代理程式](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)。
 
@@ -223,11 +309,17 @@ AI檢閱者可設定為使用Workfront品牌或Adobe Brand Intelligence。
 
 專案協調員是開箱即用的共同作業人員，可監控專案狀態並幫助工作按計畫進行。 與「工作代理程式」不同，「專案協調器」不需要您設定外部代理程式。
 
+
 {{step-1-to-setup}}
 
 1. 在左側導覽列中，按一下&#x200B;**AI共同作業人員**。
 1. 按一下畫面右上角的&#x200B;**新增共同作業人員**。
-1. Select **專案協調員**，然後按一下&#x200B;**繼續**。
+1. 在生產環境中，選取&#x200B;**專案協調器**，然後按一下&#x200B;**繼續**。
+
+   或
+
+   <span class="preview">在預覽環境中，在&#x200B;**新增共同作業人員**&#x200B;頁面的&#x200B;**Adobe原生共同作業人員**&#x200B;下方，按一下&#x200B;**專案協調器**。</span>
+
 1. 在&#x200B;**AI共同作業人員名稱**&#x200B;欄位中，輸入專案協調員的名稱。 此名稱會顯示為您專案中的共同作業人員。
 1. （選擇性）在&#x200B;**AI Collaborator描述**&#x200B;欄位中，輸入專案協調器的功能或其用途的描述。
 1. 在&#x200B;**存取層級**&#x200B;欄位中，選取專案協調器的存取層級。 此存取層級會控制共同作業人員在專案上可以執行的動作，就像存取層級會控制使用者可以執行的動作一樣。
