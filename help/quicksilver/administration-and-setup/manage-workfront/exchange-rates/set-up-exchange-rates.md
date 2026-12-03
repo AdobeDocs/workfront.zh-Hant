@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
+source-wordcount: '1085'
 ht-degree: 3%
 ---
 # 設定匯率
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -96,7 +98,7 @@ ht-degree: 3%
 1. 按一下&#x200B;**新增**&#x200B;以新增貨幣及其匯率。
 1. （選用）若要變更基本（預設）貨幣，請執行下列任一項作業：
 
-   * 選取貨幣名稱旁的核取方塊，並在熒幕底部的動作列中選取&#x200B;**設定預設值**。
+   * Select貨幣名稱旁的核取方塊，並在熒幕底部的動作列中選取&#x200B;**設定預設**。
    * 將滑鼠停留在貨幣名稱上，然後按一下出現的&#x200B;**更多**&#x200B;功能表。 然後，選取&#x200B;**設定預設值**。
 
      新的預設貨幣已更新，圖示為![預設貨幣圖示](assets/default-icon.png)。
@@ -105,7 +107,13 @@ ht-degree: 3%
      >
      >預設貨幣一律顯示在清單的第一位，無論清單如何排序。
 
-1. （選擇性）若要刪除貨幣，請選取貨幣名稱旁的核取方塊，然後在畫面底部的動作列中選取&#x200B;**刪除**。 您無法刪除預設貨幣。
+1. <span class="preview"> （選擇性）若要停用貨幣以使用匯率，請選取貨幣名稱旁的核取方塊、選取畫面底部動作列中的&#x200B;**停用**，然後按一下確認方塊中的&#x200B;**停用**。 您無法停用預設貨幣。</span>
+
+   <span class="preview">停用貨幣而非刪除貨幣可讓您稍後再次啟用。 已停用的貨幣不會顯示在清單中，而且已停用的貨幣無法設定為專案上的預設貨幣。 如果專案在停用前已設定貨幣和匯率，則貨幣仍會保留在專案上。</span>
+
+   <span class="preview">已停用的貨幣會將&#x200B;**作用中**&#x200B;方塊顯示為未勾選。 若要重新啟用貨幣，請選取貨幣名稱旁的核取方塊，選取畫面底部動作列中的&#x200B;**啟動**，然後按一下確認方塊中的&#x200B;**啟動**。</span>
+
+1. （選擇性）若要刪除貨幣，請選取貨幣名稱旁的核取方塊，在畫面底部的動作列中選取&#x200B;**刪除**，然後在確認方塊中按一下&#x200B;**刪除**。 您無法刪除預設貨幣。
 
 ## 設定貨幣匯率的有效日期
 
@@ -122,7 +130,7 @@ ht-degree: 3%
 {{step-1-to-setup}}
 
 1. 按一下&#x200B;**專案偏好設定** > **匯率**。
-1. 在清單中選取貨幣，然後按一下動作列上的&#x200B;**管理日期**。
+1. Select為清單中的貨幣，然後按一下動作列上的&#x200B;**管理日期**。
 1. 在&#x200B;**（貨幣名稱）日期有效匯率**&#x200B;對話方塊中，選擇目前匯率的&#x200B;**結束日期**。
 
    或
