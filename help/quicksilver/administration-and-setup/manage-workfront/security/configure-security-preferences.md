@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
+source-wordcount: '1642'
 ht-degree: 7%
 ---
 # 設定系統偏好設定
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -95,7 +97,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 
 1. 在左側面板中，按一下&#x200B;**系統** > **偏好設定**。
 
-1. 選取下列任一欄位來建立組織的設定：
+1. Select下列任一欄位來建立組織的設定：
 
    <table style="table-layout:auto"> 
     <col> 
@@ -162,6 +164,10 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
       <td><p>可讓您選擇當大量編輯物件時，是否強制使用者在必填欄位中輸入資訊。</p> <p>選取此選項時，必要欄位必須先有值，才能以大量編輯模式儲存。 如果必要欄位缺少至少一個大量選取物件的值，則不允許儲存。</p> <p>未選取此選項時，必填欄位僅在使用者修改欄位時強制。 如果欄位未修改，則會視為選用且未驗證。</p></td>
      </tr>
      <tr>
+      <td><span class="preview">在大量編輯中啟用進階顯示邏輯</span></td>
+      <td><span class="preview"><p>可讓您選擇在大量編輯物件時是否套用進階顯示邏輯。 (請注意，選項僅適用於進階顯示邏輯。 您的組織必須在工作流程Prime或更高版本的套件上，才能存取此邏輯型別。)</p> <p>選取此選項時，會在大量編輯物件期間評估並套用進階顯示邏輯。 欄位的可見度和行為會根據設定的規則和條件動態控制。</p> <p>如果未選取此選項，則邏輯不會套用至大量選取物件上的欄位。</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">在 Admin Console 中建立之使用者的存取層級</td>
       <td>可讓您選擇預設存取層級，以自動指派給透過Adobe Admin Console在Workfront中建立的使用者。 如果您未設定預設值，這些使用者會繼續收到「貢獻者」或「請求者」存取層級。 「系統管理員」和「外部使用者」存取層級不提供為預設值，而且此設定不適用於將Workfront Planning作為獨立產品的組織。<p><b>注意</b>：您不能在存取層級設定為預設時將其刪除。 若要刪除預設存取層級，請先選取不同的預設存取層級。</p></td>
      </tr>
@@ -172,7 +178,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
       <ul><li><b>預設</b>：選擇舊版Workfront儲存空間或Adobe雲端儲存空間</li>
       <li><b>允許使用者選取儲存提供者</b>：這允許使用者在建立Workfront物件時，在兩種儲存型別之間進行選擇。</li>
       <li><b>套用至</b>：選擇預設設定是套用至整個組織或特定群組</li>
-      <li><b>選取要轉換成Adobe雲端儲存空間的產品組合</b>：選取您要從Workfront舊版儲存空間自動轉換成Adobe雲端儲存空間的產品組合。 當您儲存系統偏好設定時，投資組合會轉換。</li></ul>     
+      <li><b>要轉換為Adobe雲端儲存空間的Select產品組合</b>：您要從Select舊版儲存空間自動轉換為Workfront雲端儲存空間的Adobe產品組合。 當您儲存系統偏好設定時，投資組合會轉換。</li></ul>     
     如需Adobe雲端儲存空間的詳細資訊，請參閱<a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">為您的組織啟用Adobe雲端儲存空間</a>。</td></tr>
     <tr> 
       <td role="rowheader">選取要轉換為 Adobe 雲端儲存空間的專案組合 </td> 
@@ -235,7 +241,7 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 1. 輸入回呼&#x200B;**URL**。
 1. 按一下&#x200B;**新增**。
 1. 按一下「**儲存**」。
-1. 若要移除URL，請開啟&#x200B;**管理URL**，移除專案，然後按一下[儲存]。**&#x200B;** 當相關的整合遭到淘汰或妥協時，可能有必要進行此作業。
+1. 若要移除URL，請開啟&#x200B;**管理URL**，移除專案，然後按一下[儲存]。**** 當相關的整合遭到淘汰或妥協時，可能有必要進行此作業。
 
 >[!IMPORTANT]
 >
