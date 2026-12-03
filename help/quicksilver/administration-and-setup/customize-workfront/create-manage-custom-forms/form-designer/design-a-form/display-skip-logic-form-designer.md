@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 0%
 ---
 # 新增邏輯規則至自訂表單和欄位
+
+{{preview-fast-release-general}}
 
 邏輯規則可讓您進一步自訂表單上的欄位。
 
@@ -82,16 +84,16 @@ ht-degree: 0%
 | --- | --- |
 | ![目標欄位的顯示邏輯](assets/display-logic-bottom-right.png) | 欄位是套用顯示邏輯的目標欄位。 如果在表單上做了特定選擇，則會顯示此欄位。 |
 | ![顯示參考欄位的邏輯圖示](assets/display-logic-bottom-left.png) | 此欄位是顯示邏輯的參考欄位。 此欄位中的特定選取範圍或值會顯示目標欄位。 |
-| 目標欄位![&#128279;](assets/skip-logic-bottom-right.png)的略過邏輯 | 欄位是套用略過邏輯的目標欄位。 此欄位上的特定選取範圍或值會略過其他欄位，並直接移至參考欄位。 |
-| 參考欄位![&#128279;](assets/skip-logic-bottom-left.png)的略過邏輯圖示 | 此欄位是略過邏輯的參考欄位。 如果在目標欄位上做了特定選擇，則表單會前進到此欄位，並且之間的欄位會隱藏。 |
-| 目標欄位![&#128279;](assets/validation-logic-icon.png)的驗證邏輯 | 欄位是套用驗證邏輯的目標欄位。 參考欄位上的特定選取範圍或值會決定驗證是否失敗。 驗證邏輯的目標欄位和參考欄位可以相同。 |
-| 參考欄位![&#128279;](assets/validation-logic-reference-field.png)的驗證邏輯 | 欄位是驗證邏輯的參考欄位。 此欄位上的特定選取範圍或值會決定目標欄位上的驗證是否失敗。 驗證邏輯的目標欄位和參考欄位可以相同。 |
+| 目標欄位](assets/skip-logic-bottom-right.png)的![略過邏輯 | 欄位是套用略過邏輯的目標欄位。 此欄位上的特定選取範圍或值會略過其他欄位，並直接移至參考欄位。 |
+| 參考欄位](assets/skip-logic-bottom-left.png)的![略過邏輯圖示 | 此欄位是略過邏輯的參考欄位。 如果在目標欄位上做了特定選擇，則表單會前進到此欄位，並且之間的欄位會隱藏。 |
+| 目標欄位](assets/validation-logic-icon.png)的![驗證邏輯 | 欄位是套用驗證邏輯的目標欄位。 參考欄位上的特定選取範圍或值會決定驗證是否失敗。 驗證邏輯的目標欄位和參考欄位可以相同。 |
+| 參考欄位](assets/validation-logic-reference-field.png)的![驗證邏輯 | 欄位是驗證邏輯的參考欄位。 此欄位上的特定選取範圍或值會決定目標欄位上的驗證是否失敗。 驗證邏輯的目標欄位和參考欄位可以相同。 |
 | ![目標欄位的預設值邏輯](assets/default-value-logic-icon.png) | 欄位是套用預設值邏輯的目標欄位。 參考欄位上的特定選取範圍或值會決定預設值。 預設值邏輯的目標欄位和參考欄位可以相同。 |
 | ![參考欄位的預設值邏輯](assets/default-value-logic-reference-field.png) | 欄位是預設值邏輯的參考欄位。 此欄位上的特定選取範圍或值會決定目標欄位的預設值。 預設值邏輯的目標欄位和參考欄位可以相同。 |
 | ![目標欄位的格式化邏輯](assets/formatting-logic-icon.png) | 欄位是套用格式邏輯的目標欄位。 參考欄位上的特定選取範圍或值會決定格式。 目標欄位和參考欄位在格式邏輯上可以相同。 |
 | ![參考欄位的格式化邏輯](assets/formatting-logic-reference-field.png) | 欄位是格式邏輯的參考欄位。 此欄位上的特定選取範圍或值會決定目標欄位的格式。 目標欄位和參考欄位在格式邏輯上可以相同。 |
-| 目標欄位![&#128279;](assets/editability-logic-icon.png)的可編輯性邏輯 | 欄位是套用可編輯性邏輯的目標欄位。 當滿足定義的條件時，該欄位可以編輯或唯讀。 可編輯性邏輯的目標欄位和參考欄位可以相同。 |
-| 參考欄位![&#128279;](assets/editability-logic-reference-field.png)的可編輯性邏輯 | 此欄位是可編輯性邏輯的參考欄位。 當此欄位符合定義的條件時，邏輯會套用至目標欄位。 可編輯性邏輯的目標欄位和參考欄位可以相同。 |
+| 目標欄位](assets/editability-logic-icon.png)的![可編輯性邏輯 | 欄位是套用可編輯性邏輯的目標欄位。 當滿足定義的條件時，該欄位可以編輯或唯讀。 可編輯性邏輯的目標欄位和參考欄位可以相同。 |
+| 參考欄位](assets/editability-logic-reference-field.png)的![可編輯性邏輯 | 此欄位是可編輯性邏輯的參考欄位。 當此欄位符合定義的條件時，邏輯會套用至目標欄位。 可編輯性邏輯的目標欄位和參考欄位可以相同。 |
 
 ![邏輯圖示](assets/custom-form-logic-icon-samples.png)
 
@@ -133,8 +135,8 @@ ht-degree: 0%
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。 至少一個多選欄位（單選按鈕、下拉清單或核取方塊）必須放在將顯示的目標欄位之前。
-1. 選取目標欄位並按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**顯示**&#x200B;標籤。
+1. Select目標欄位並按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **顯示**&#x200B;標籤。
 1. 按一下&#x200B;**新增顯示規則**。
 
    ![顯示邏輯產生器](assets/simple-display-logic1.png)
@@ -144,7 +146,7 @@ ht-degree: 0%
    1. 第一個選項是選擇定義欄位。 此欄位具有顯示目標的選取值。 它必須是多選欄位。
    1. 第二個選項是選擇選取值。 只有已為該欄位定義的值才可使用。
    1. 第三個選項是&#x200B;**已選取**&#x200B;或&#x200B;**未選取**。 選擇&#x200B;**已選取**&#x200B;表示選取值時，會顯示目標欄位。 選擇&#x200B;**未選取**&#x200B;表示在定義欄位中選取任何其他值時，會顯示目標欄位。
-   1. 若要將&#x200B;**And**&#x200B;規則新增至邏輯陳述式，請按一下您剛建立之規則下方的[新增規則]。 **&#x200B;**&#x200B;依照相同的提示來建置規則。 必須符合所有的And規則，目標欄位才會顯示。
+   1. 若要將&#x200B;**And**&#x200B;規則新增至邏輯陳述式，請按一下您剛建立之規則下方的[新增規則]。 ****&#x200B;依照相同的提示來建置規則。 必須符合所有的And規則，目標欄位才會顯示。
 
       ![顯示邏輯產生器](assets/simple-display-logic2.png)
 
@@ -174,7 +176,7 @@ ht-degree: 0%
 
 請注意，`123abc`代表資源管理員的角色ID。
 
-針對角色![&#128279;](assets/advanced-display-on-form1.png)顯示的表單區段
+針對角色](assets/advanced-display-on-form1.png)顯示的![表單區段
 
 具有不同角色ID的相同條件會套用至「專案財務KPI」區段，以定義只有「財務建議程式」角色才能檢視區段。
 
@@ -191,11 +193,15 @@ ht-degree: 0%
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**顯示**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **顯示**&#x200B;標籤。
 1. 開啟&#x200B;**進階模式**。
 
    此選項可針對不支援簡單顯示邏輯模式的欄位型別自動開啟。
+
+   >[!NOTE]
+   >
+   ><span class="preview">如果基本顯示邏輯已套用至欄位，則開啟進階模式時，現有的基本邏輯會自動轉換為進階顯示邏輯公式。 您不需要重新建立邏輯。</span>
 
    顯示邏輯的![進階模式](assets/advanced-display-logic-blank-editor.png)
 
@@ -216,8 +222,8 @@ ht-degree: 0%
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。 略過邏輯的定義欄位必須是多選欄位（選項按鈕、下拉式清單或核取方塊）。
-1. 選取定義欄位，然後按一下畫面左下方的&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**略過**&#x200B;索引標籤。
+1. Select定義欄位，然後按一下畫面左下方的&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **跳過**&#x200B;索引標籤。
 1. 按一下&#x200B;**新增略過規則**。
 
    ![略過邏輯產生器](assets/skip-logic1.png)
@@ -227,7 +233,7 @@ ht-degree: 0%
    1. 定義欄位會顯示在產生器中。 這是您選取要套用略過邏輯的欄位。
    1. 第一個選項是選擇選取值。 只有已為該欄位定義的值才可使用。
    1. 第二個選項是&#x200B;**已選取**&#x200B;或&#x200B;**未選取**。 選擇&#x200B;**已選取**&#x200B;表示選取值時，會顯示目標欄位，並略過兩者之間的欄位。 選擇&#x200B;**未選取**&#x200B;表示在定義欄位中選取任何其他值時，會顯示目標欄位，並略過兩者之間的欄位。
-   1. 第三個選項是目標欄位，或跳至的位置。 選取欄位名稱或&#x200B;**表單**&#x200B;結尾。 您可能需要先按一下「空白」這個字，才能選取選項。
+   1. 第三個選項是目標欄位，或跳至的位置。 Select欄位名稱或&#x200B;**表單結尾**。 您可能需要先按一下「空白」這個字，才能選取選項。
 
       ![略過邏輯產生器](assets/skip-logic2.png)
 
@@ -268,8 +274,8 @@ IF({status} = 'PLN', ARRAY({description}, ','))
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**預設值**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **預設值**&#x200B;索引標籤。
 
    ![預設值邏輯產生器](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ IF({DE:Budget Field} < 0,
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**驗證**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **驗證**&#x200B;索引標籤。
 
    ![驗證邏輯產生器](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**格式化**&#x200B;索引標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **格式**&#x200B;索引標籤。
 
    ![正在格式化邏輯產生器](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. 按一下&#x200B;**自訂Forms**。
 1. 建立新的自訂表單或開啟現有的表單。 如需詳細資訊，請參閱[建立自訂表格](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。
 1. 視需要新增欄位至表單。
-1. 選取要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
-1. 選取邏輯產生器上的&#x200B;**可編輯性**&#x200B;標籤。
+1. Select要套用邏輯的欄位，然後按一下&#x200B;**新增邏輯**。
+1. 在邏輯產生器上Select **可編輯性**&#x200B;索引標籤。
 
    ![可編輯性邏輯產生器](assets/editability-blank-editor.png)
 
