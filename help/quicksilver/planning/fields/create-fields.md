@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
+source-wordcount: '6105'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=zh-Hant ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名稱**：欄位名稱，它將顯示在資料表或記錄的詳細資訊頁面中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有關欄位的額外資訊。 當您將滑鼠懸停在表格中的欄位欄標題上，或當您按一下記錄詳細資訊頁面中欄位名稱旁的資訊圖示時，會顯示欄位說明。
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**讓此欄位的值對於所有記錄都是唯一的**：如果您希望此型別的所有記錄的欄位值都是唯一的，請啟用此設定。 例如，如果此欄位儲存唯一的文字識別碼，如序列代碼，則每個記錄的代碼必須是唯一的。 如果在全域記錄型別的次要記錄空間中匯入欄位，則欄位限制也會套用至次要工作區。 不過，只有屬於相同工作區的記錄才會限制值。 當您建立或編輯記錄時，任何重複的值都會反白顯示警告。 警告會套用至所有記錄，無論您如何建立或編輯記錄（透過手動匯入、使用請求表單或使用Workfront MCP伺服器）。</span>
+
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 1. 按一下「**建立**」。
 
    新的單行欄位會新增為記錄型別的欄，其值可以與記錄相關聯。
@@ -369,6 +369,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 在&#x200B;**新欄位**&#x200B;索引標籤中新增下列資訊：
    * **名稱**：欄位名稱，它將顯示在資料表或記錄的詳細資訊頁面中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 1. 按一下「**建立**」。
 
    新的段落欄位會新增為記錄型別的欄，其值可以與記錄相關聯。
@@ -425,6 +426,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    > ![顯示值切換](assets/show-values-toggle-and-choices-with-values.png)
 
 1. （選用）在API呼叫和其他整合中使用選擇值。
+1. 更新&#x200B;**欄位存取**&#x200B;欄位，以指示您希望其他使用者擁有此欄位的許可權。
 
 ### 單選 {#single-select}
 
@@ -475,6 +477,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    > ![顯示值切換](assets/show-values-toggle-and-choices-with-values.png)
 
 1. （選用）在API呼叫和其他整合中使用選擇值。
+1. 更新&#x200B;**欄位存取權**&#x200B;以指示您希望其他使用者對此欄位擁有的許可權。
 
 ### 日期 {#date}
 
@@ -501,6 +504,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      * **24hr**：例如： 18:00
      * **12hr**：例如：下午6:00
      * **向所有使用者顯示相同的時區**，然後選取&#x200B;**時區**：如果您想要為所有檢視欄位的人顯示相同的時戳，而不論其使用者的時區為何，請選取Select。 選取的時區會新增至此欄位的欄標題。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 
 1. 按一下「**建立**」。
 
@@ -525,11 +529,12 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**讓此欄位的值對於所有記錄都是唯一的**：如果您希望此型別的所有記錄的欄位值都是唯一的，請啟用此設定。 例如，如果此欄位儲存唯一的編號識別碼，如序號，則每個記錄的編號必須是唯一的。 如果在全域記錄型別的次要記錄空間中匯入欄位，則欄位限制也會套用至次要工作區。 不過，只有屬於相同工作區的記錄才會限制值。 當您建立或編輯記錄時，任何重複的值都會反白顯示警告。 警告會套用至所有記錄，無論您如何建立或編輯記錄（透過手動匯入、使用請求表單或使用Workfront MCP伺服器）。</span>
+
    * **精確度**：您要為欄位記錄的小數位數。 您最多可以顯示6個小數位數。
    * **允許負數**：如果您要在此欄位中允許負數，請Select此選項。 預設會取消選取此選項。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 
    >[!NOTE]
    >
@@ -569,6 +574,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      * **數字**：百分比值顯示為後面跟著百分比符號的數字。
      * **列**：百分比值會在百分比數字旁顯示成列。 長條的填色顏色表示百分比值。 這是預設選取範圍。
      * **圓形**：百分比值在百分比數字旁邊顯示為圓形的外框。 圓形外框的填色顏色表示百分比值。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 
    >[!NOTE]
    >
@@ -600,6 +606,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **貨幣**：您要在此欄位中顯示的貨幣型別。 這是一份國際標準化組織(ISO)的貨幣清單。
    * **精確度**：您要為欄位記錄的小數位數。 您最多可以顯示6個小數。
    * **允許負數**：如果您想要允許此欄位中的負貨幣值，請Select此選項。 預設會取消選取此選項。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
 1. 在&#x200B;**新欄位**&#x200B;索引標籤中新增下列資訊：
    * **名稱**：欄位名稱，它將顯示在資料表或記錄頁面中。<!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **描述**：有關欄位的額外資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 1. 按一下「**建立**」。
 
    新的核取方塊欄位會新增為記錄型別的欄，其值可以與記錄相關聯。
@@ -639,6 +647,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    * **名稱**：輸入新欄位的名稱。
    * **描述**：新增有關新欄位的資訊。 當您將滑鼠游標停留在表格中的欄位欄位上，或當您在記錄的詳細資訊頁面中按一下欄位名稱旁的資訊圖示時，會顯示欄位說明。
    * **公式**：開始輸入至少一個字元以存取運算式，然後在運算式顯示在清單中時選取它。
+   * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
 
 1. 按一下選取的運算式以顯示定義並檢視其格式。
 
@@ -733,6 +742,8 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
    >[!TIP]
    >
    >停用在此設定中選取為預設使用者的使用者時，會保留使用者的名稱作為預設值。 它不會從欄位值中移除已停用的使用者，並且沒有指示其他人該使用者已停用。
+
+1. 更新&#x200B;**欄位存取**&#x200B;欄位，以指示您希望其他使用者擁有此欄位的許可權。
 
 1. 按一下「**建立**」。
 

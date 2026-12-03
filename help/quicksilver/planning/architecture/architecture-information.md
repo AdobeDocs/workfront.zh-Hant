@@ -21,10 +21,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '243'
-ht-degree: 9%
+source-wordcount: '250'
+ht-degree: 8%
 ---
 # 架構：文章索引
 
@@ -58,10 +58,11 @@ ht-degree: 9%
 * [設定記錄型別的設定區域](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [階層與階層連結概觀](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [建立工作區階層](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [管理相依連線](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [設定記錄型別商業規則](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [管理相依連線](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [設定記錄型別商業規則](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [設定Adobe Workfront Planning的自訂季度](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>
