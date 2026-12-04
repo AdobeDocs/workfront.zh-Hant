@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
+source-wordcount: '520'
 ht-degree: 3%
 ---
 # 在預覽Sandbox環境中傳送報告
@@ -88,22 +88,13 @@ ht-degree: 3%
 
 ## 在預覽環境中排程報表
 
-* [在預覽環境中排程報表](#schedule-reports-in-the-preview-environment)
-
-### 在預覽環境中排程報表
-
-是否在[預覽]環境中產生傳遞的報表，取決於&#x200B;**是否啟用從此測試環境接收電子郵件**。
-
-如需有關啟用來自沙箱環境的電子郵件的資訊，請參閱[啟用來自預覽沙箱環境的電子郵件傳遞](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md)。
-
-![接收來自沙箱選項的電子郵件](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 在「預覽」環境中排程傳送的報告與在「生產」環境中排程報告相同。 如需排程報表傳送的相關資訊，請參閱[報表傳送概述](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)。
 
-當您在預覽環境中排程報表以進行傳送時，會出現下列情況：
+>[!IMPORTANT]
+>
+>當您在預覽環境中排程要傳送的報告時，系統不會向接收報告的使用者傳送電子郵件，並且不會產生任何檔案，即使啟用從此測試環境接收電子郵件設定亦然。
 
-* 當&#x200B;**從此測試環境接收電子郵件**&#x200B;對接收報告的使用者停用時，排程傳送報告時不會產生任何檔案。
-* 當針對接收報告的使用者啟用&#x200B;**接收來自此測試環境的電子郵件**&#x200B;時，排程傳送報告時產生的檔案會新增到使用者的[檔案]索引標籤中。
 
 ## 在自訂重新整理沙箱環境中排程報表
 
