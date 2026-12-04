@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 4%
+source-wordcount: '651'
+ht-degree: 3%
 ---
 # 為檔案建立校訂
 
@@ -88,7 +88,8 @@ If a proof fails to generate after following the steps described in the followin
 
    >[!TIP]
    >
-   >您可以在使用者設定檔中啟用上傳檔案時自動產生校樣&#x200B;**設定**，以自動化此程式。 如需詳細資訊，請參閱[設定我的設定](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md) 。
+   >您可以在使用者設定檔中啟用上傳檔案時自動產生校樣&#x200B;**設定**，以自動化此程式。 如需詳細資訊，請參閱[設定我的設定](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md)。 <br>
+   >如果檔案已上傳至與Adobe Experience Manager Assets連結的資料夾，此設定就沒有作用。 如需詳細資訊，請參閱[校訂Experience Manager Assets或Assets Essentials的連結資產](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md)。
 
 1. 在出現的&#x200B;**新校訂**&#x200B;頁面中，您可以
 
@@ -99,7 +100,7 @@ If a proof fails to generate after following the steps described in the followin
 
 1. 前往您要建立現有校訂新版本的專案、任務或問題。
 1. 按一下「**檔案**」標籤。
-1. 選取您要新增新版本的檔案。
+1. Select您要新增新版本的檔案。
 1. 按一下&#x200B;**新增** > **版本** > **校訂**。
 1. 在出現的&#x200B;**新校訂版本**&#x200B;頁面中，您可以
 
