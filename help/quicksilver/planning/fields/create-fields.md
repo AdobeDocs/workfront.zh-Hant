@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
@@ -612,12 +612,12 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      * **帳單**：如果他們有&#x200B;**檢視帳單費率**，則可以檢視欄位；如果他們有&#x200B;**編輯帳單費率**，則可以編輯欄位值。
      * **成本**：如果他們有&#x200B;**檢視成本費率**，則可以檢視欄位；如果他們有&#x200B;**編輯成本費率**，則可以編輯欄位值。
 
-     >[!NOTE]
-     >
-     >只有貨幣型別欄位需要財務資料的許可權。 如需詳細資訊，請參閱[授予財務資料的存取權](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">只有貨幣型別欄位需要財務資料的許可權。 如需詳細資訊，請參閱[授予財務資料的存取權](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md)。</span>
+
 
    * **允許負數**：如果您想要允許此欄位中的負貨幣值，請Select此選項。 預設會取消選取此選項。
    * **欄位存取**：表示您希望其他使用者擁有此欄位的許可權。
@@ -715,6 +715,9 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      >[!WARNING]
      >
      >如果公式的結果不符合所選的格式，則欄位將顯示錯誤訊息。
+
+1. &#x200B;
+   * 更新&#x200B;**欄位存取**&#x200B;欄位，以指示您希望其他使用者擁有此欄位的許可權。
 
 1. 按一下「**建立**」。
 

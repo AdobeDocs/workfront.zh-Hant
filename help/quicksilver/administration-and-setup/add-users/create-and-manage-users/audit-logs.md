@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # 稽核記錄概觀
@@ -80,6 +80,7 @@ ht-degree: 3%
 
 ## 稽核記錄型別和觸發它們的動作
 
+* [所有記錄類型](#all-log-types)
 * [存取層級](#access-level)
 * [企業設定檔](#business-profiles)
 * [業務規則](#business-rules)
@@ -98,6 +99,20 @@ ht-degree: 3%
 * [任務和問題偏好設定](#tasks-issues-preferences)
 * [使用者](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### 所有記錄類型
+
+稽核記錄會記錄下列專案：
+
+* 成功的登入
+* 明確登出
+* Workfront處理的登入失敗事件，包括在Adobe Admin Console上線後從其驗證服務接收的事件。
+
+涵蓋範圍取決於驗證流程。 這些記錄檔並非Adobe IMS或外部身分提供者驗證嘗試失敗的完整記錄，而且不一定記錄每個工作階段到期或終止的時間。
+
+專案不會將瀏覽器與行動活動區分開來，也不一定代表全新的互動式登入。
+
+當Workfront管理員使用登入身份時，產生的登入稽核專案在「使用者名稱」欄位中顯示「系統」，而不是個別使用者的名稱。 系統歸因也用於其他系統內容事件，其本身不會識別「登入身份」動作。
 
 ### 存取層級 {#access-level}
 
@@ -277,21 +292,29 @@ Business Rules僅適用於已購買Ultimate Workfront套件的客戶。 如需�
 
 如需設定工作角色的詳細資訊，請參閱[建立和管理工作角色](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)。
 
-### 登入嘗試 {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-當使用者執行下列其中一個動作時，系統會產生「登入嘗試」稽核記錄專案：
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* 在Workfront中登入、登出或登入嘗試失敗（在瀏覽器和行動應用程式中）
-* 在任何Workfront整合中（例如適用於Slack的Workfront），登入、登出或登入嘗試失敗
-* 登入或登出Workfront API
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-Workfront管理員使用「登入身份」功能時，不會記錄登入嘗試記錄檔。
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### 優先順序 {#priority}
 

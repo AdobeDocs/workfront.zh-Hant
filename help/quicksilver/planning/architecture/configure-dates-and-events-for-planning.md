@@ -5,9 +5,9 @@ feature: Workfront Planning
 role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1376'
+source-wordcount: '1495'
 ht-degree: 2%
 ---
 <!--add to TOC-->
@@ -133,13 +133,17 @@ ht-degree: 2%
 
 1. （選擇性和條件性）若要在Workfront Planning中檢視自訂季度和周，請移至記錄型別頁面並開啟時間軸檢視。 檢視會顯示新的自訂季度和周。
 
+   >[!TIP]
+   >
+   >如果您已設定這些引數，您可能需要重新整理頁面。
+
+
    如需詳細資訊，請參閱[管理時間表檢視](/help/quicksilver/planning/views/manage-the-timeline-view.md)。
 
    >[!IMPORTANT]
    >
    > 如果季度之間存在間隔或重疊，則無法儲存自訂季度。
-   >![自訂季度有重疊警告](assets/custom-quarters-with-overlap-warning-red-outline.png)
-   >只有[!DNL Workfront]個客戶才允許季之間的間隔和重疊。
+   >![含有重疊警告的自訂季度](assets/custom-quarters-with-overlap-warning-red-outline.png)
 
    <!--
     1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
@@ -174,6 +178,8 @@ ht-degree: 2%
 #### 設定自訂季度
 
 1. 開始設定&#x200B;**日期與事件** （如上所述），然後按一下&#x200B;**自訂季度**。
+
+   ![Planning的自訂季度](assets/custom-quarters-in-setup-dates-and-times-for-planning.png)
 
 1. 輸入自訂季度的名稱。 例如，「2021年第一財政年度」。
 1. 自訂季度的Select開始和結束日期。
@@ -221,11 +227,14 @@ ht-degree: 2%
 
    ![設定中的地區假日](assets/regional-holidays-in-setup.png)
 
-1. 開始在&#x200B;**未選取行事曆**&#x200B;搜尋方塊中輸入國家/地區名稱，然後按一下+圖示以將其新增至[選取的行事曆]清單。
+1. 在&#x200B;**未選取行事曆**&#x200B;搜尋方塊中開始輸入國家/地區名稱，然後按一下+圖示以將其新增至&#x200B;**已選取行事曆**&#x200B;清單，或選取個別假日以新增至行事曆。
 
-   在右側的行事曆預覽中，您開始看到與該行事曆相關聯的假日。
+   在右側的行事曆預覽中，您開始看到與所選行事曆或假日相關聯的假日。
 
    Workfront會設定可用的行事曆，且無法加以編輯。
+1. （可選）展開其中一個選取的日曆，並取消選取您不想包含的假日。
+
+   行事曆會自動儲存。
 
 1. 前往&#x200B;**主功能表** > **規劃** >工作區>記錄型別>時間表檢視，以檢視時間表檢視頂端的&#x200B;**假日和事件**&#x200B;區段。 您必須選取以將此區段顯示在檢視的&#x200B;**設定**&#x200B;中。
 
@@ -246,8 +255,13 @@ ht-degree: 2%
      >自訂事件行事曆預設為可用，但管理員可能會重新命名。
    * 從&#x200B;**下拉式功能表**，選取其他行事曆，或按一下&#x200B;**新增活動行事曆**&#x200B;以建立行事曆。 新增&#x200B;**名稱**，然後按一下&#x200B;**建立**。
    * 按一下「**上傳檔案**」新增包含您事件的CSV、Excel或iCalendar (.ics)檔案。
+   * 連按兩下行事曆中的某天以開啟&#x200B;**新活動**&#x200B;方塊並新增自訂活動，選擇&#x200B;**名稱**、**活動行事曆**、**色彩**、**開始日期**&#x200B;以及&#x200B;**結束日期**&#x200B;以儲存它。
 
    在右側的行事曆預覽中，您會開始看見所選行事曆中的事件。
+
+   行事曆會自動儲存。
+1. （選擇性）若要從行事曆移除事件，請將游標移至行事曆左邊清單中的事件名稱上，然後按一下&#x200B;**更多** > **刪除**。 事件會立即從行事曆中移除，且無法復原。
+
 1. 前往&#x200B;**主功能表** > **規劃** >工作區>記錄型別>時間表檢視，以檢視時間表檢視頂端的&#x200B;**假日和事件**&#x200B;區段。 您必須選取以將此區段顯示在檢視的&#x200B;**設定**&#x200B;中。
 
    如需詳細資訊，請參閱[管理時間表檢視](/help/quicksilver/planning/views/manage-the-timeline-view.md)。

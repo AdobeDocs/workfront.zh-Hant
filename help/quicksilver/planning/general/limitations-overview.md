@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 3%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -80,7 +80,7 @@ Adobe Workfront Planning限制您可在執行個體中建立的物件數目。 �
 | <span class="preview">每個記錄型別的長文字查閱欄位數目</span> | 5 |
 | <span class="preview">單一長文字查閱欄位儲存格值中的字元數（在表格檢視中）</span> | 50,000字元 |
 | <span class="preview">全域記錄型別可匯入</span>的工作區數 | 100 |
-| <span class="preview">全域記錄型別可以有</span>個欄位 | 主要原始工作區中的<span class="preview">500 <br>所有其他次要工作區中的100個本機欄位</span> |
+| <span class="preview">全域記錄型別可以有</span>個欄位 | 主要原始工作區中的<span class="preview">500 <br>次要工作區中的100個本機欄位</span> |
 
 
 
