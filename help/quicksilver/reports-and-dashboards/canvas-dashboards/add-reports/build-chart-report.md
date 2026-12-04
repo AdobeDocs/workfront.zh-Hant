@@ -202,7 +202,7 @@ ht-degree: 4%
 
 1. <span class="preview">（選擇性）若要依特定時段將日期欄位分組，請按一下&#x200B;**依**&#x200B;分組，然後選取所要的選項。</span>
 
-   如需詳細資訊，請參閱[在[畫布儀表板中的群組報告資料](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)中，設定圖表和KPI報告中的深入分析群組](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)。
+   如需詳細資訊，請參閱[&#128279;](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)在[畫布儀表板中的群組報告資料](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)中，設定圖表和KPI報告中的深入分析群組。
 
 1. 按一下&#x200B;**儲存**&#x200B;以建立報告並將其新增到儀表板。
 
