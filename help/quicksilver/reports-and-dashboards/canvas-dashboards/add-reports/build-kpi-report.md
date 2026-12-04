@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
+source-wordcount: '1425'
 ht-degree: 6%
 ---
 # 在畫布控制面板中建立KPI報告
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -117,7 +119,7 @@ ht-degree: 6%
 
    1. 在左側面板中，按一下&#x200B;**建置KPI** ![建置KPI圖示](assets/build-kpi-icon.png)圖示。
 
-   1. 按一下&#x200B;**選取欄位**，然後指定您要新增至報告的欄位。
+   1. 按一下&#x200B;**Select欄位**，然後指定您要新增至報告的欄位。
 
    1. 在&#x200B;**彙總型別**&#x200B;下拉式清單中，選取資料如何彙總以產生KPI輸出。 此欄位中的選項會依上個步驟中選取的欄位型別而有所不同。
 
@@ -132,6 +134,12 @@ ht-degree: 6%
    1. （選擇性）若要更新任何現有的欄設定，請在&#x200B;**目前的欄**&#x200B;區段中選取要更新的欄，然後更新所需的資訊（例如標籤、連結狀態和格式規則）。
 
    1. 按一下&#x200B;**新增欄**，然後選取您要在表格中顯示為欄的欄位。 對要新增的每個欄重複此程式。
+
+   1. <span class="preview">設定預設排序選項：</span>
+
+      1. <span class="preview">若要啟用資料行的排序，請在&#x200B;**資料行**&#x200B;索引標籤中按一下&#x200B;**排序** ![排序圖示](assets/add-sort-icon.png)圖示。</span>
+      1. <span class="preview">若要設定升序或降序為預設值，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**升序** ![升序圖示](assets/ascending-icon.png)或&#x200B;**降序** ![降序圖示](assets/descending-icon.png)排序圖示。 資料表預覽會更新以反映新的排序順序。</span>
+      1. <span class="preview">若要移除依欄排序的功能，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**刪除** ![遞增圖示](assets/delete.png)。 資料表預覽會更新以反映新的排序順序。</span>
 
 1. 在左側面板中，按一下&#x200B;**向下分析群組設定** ![向下分析群組圖示](assets/drilldown-group-icon.png)圖示，然後新增向下分析表格的群組。
 
@@ -166,11 +174,11 @@ ht-degree: 6%
 
    1. 在左側面板中，按一下&#x200B;**建置KPI** ![建置KPI圖示](assets/build-kpi-icon.png)。
 
-   1. 按一下&#x200B;**選取欄位**。
+   1. 按一下&#x200B;**Select欄位**。
 
    1. 尋找並選取&#x200B;**檔案核准**&#x200B;資料夾。
 
-   1. 選取&#x200B;**狀態**。
+   1. Select **狀態**。
 
    1. 在&#x200B;**彙總型別**&#x200B;下拉式清單中，選取&#x200B;**計數**。
 
@@ -178,7 +186,7 @@ ht-degree: 6%
 
    1. 在左側面板中，按一下&#x200B;**篩選器** ![篩選器圖示](assets/filter-icon.png)圖示。
 
-   1. 選取&#x200B;**編輯篩選器**。
+   1. Select **編輯篩選器**。
 
    1. 按一下&#x200B;**新增條件**。
 

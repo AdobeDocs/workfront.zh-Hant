@@ -5,12 +5,14 @@ title: 在畫布儀表板中建立樞紐分析表
 description: 您可以將樞紐分析表新增至畫布控制面板，以表格格式檢視資料的彙總總數。
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
-ht-degree: 6%
+source-wordcount: '1588'
+ht-degree: 5%
 ---
 # 在畫布儀表板中建立樞紐分析表
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -136,6 +138,12 @@ ht-degree: 6%
 
    1. 按一下&#x200B;**新增欄**，然後選取您要在向下追溯表格中顯示為欄的欄位。 對要新增的每個欄重複此程式。
 
+   1. <span class="preview">設定預設排序選項：</span>
+
+      1. <span class="preview">若要啟用資料行的排序，請在&#x200B;**資料行**&#x200B;索引標籤中按一下&#x200B;**排序** ![排序圖示](assets/add-sort-icon.png)圖示。</span>
+      1. <span class="preview">若要設定升序或降序為預設值，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**升序** ![升序圖示](assets/ascending-icon.png)或&#x200B;**降序** ![降序圖示](assets/descending-icon.png)排序圖示。 資料表預覽會更新以反映新的排序順序。</span>
+      1. <span class="preview">若要移除依欄排序的功能，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**刪除** ![遞增圖示](assets/delete.png)。 資料表預覽會更新以反映新的排序順序。</span>
+
 1. 按一下&#x200B;**儲存**&#x200B;以建立報告並將其新增到儀表板。
 
 ## 建立樞紐分析表報表範例
@@ -176,9 +184,9 @@ ht-degree: 6%
 1. 請依照下列步驟設定&#x200B;**篩選器**&#x200B;區段：
 
    1. 在左側面板中，按一下&#x200B;**篩選器** ![篩選器圖示](assets/filter-icon.png)圖示。
-   1. 選取&#x200B;**編輯篩選器**，然後選取&#x200B;**新增條件**。
+   1. Select **編輯篩選器**，然後&#x200B;**新增條件**。
    1. 按一下空白條件篩選，然後按一下&#x200B;**挑選欄位**。
-   1. 選取&#x200B;**狀態**。
+   1. Select **狀態**。
    1. 將運運算元變更為&#x200B;**等於**，然後選擇&#x200B;*進行中*。
 
 1. 請依照下列步驟設定&#x200B;**向下鑽研資料行設定**&#x200B;區段：

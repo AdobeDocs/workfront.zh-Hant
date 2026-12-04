@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 8%
+source-wordcount: '1290'
+ht-degree: 7%
 ---
 # 在畫布儀表板中建立表格報告
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -113,13 +115,18 @@ ht-degree: 8%
 
 1. 請依照下列步驟設定&#x200B;**組建資料表**&#x200B;區段：
 
-   1. 在左側面板中，按一下&#x200B;**表格欄** ![建置表格圖示](assets/drilldown-column.png)圖示。
+1. 在左側面板中，按一下&#x200B;**表格欄** ![建置表格圖示](assets/drilldown-column.png)圖示。
 
-   1. 按一下&#x200B;**新增欄**，然後選取您要在表格中顯示為欄的欄位。 欄會顯示在右側的預覽區段中。
+   1. 新增或移除欄：
 
+      1. 按一下&#x200B;**新增欄**，然後選取您要在表格中顯示為欄的欄位。 欄會顯示在右側的預覽區段中。
+      1. 對要新增的每個欄重複上述步驟。
 
+   1. <span class="preview">設定預設排序選項：</span>
 
-   1. 對要新增的每個欄重複上述步驟。
+      1. <span class="preview">若要啟用資料行的排序，請在&#x200B;**資料行**&#x200B;索引標籤中按一下&#x200B;**排序** ![排序圖示](assets/add-sort-icon.png)圖示。</span>
+      1. <span class="preview">若要設定升序或降序為預設值，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**升序** ![升序圖示](assets/ascending-icon.png)或&#x200B;**降序** ![降序圖示](assets/descending-icon.png)排序圖示。 資料表預覽會更新以反映新的排序順序。</span>
+      1. <span class="preview">若要移除依欄排序的功能，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**刪除** ![遞增圖示](assets/delete.png)。 資料表預覽會更新以反映新的排序順序。</span>
 
 1. 在左側面板中，按一下&#x200B;**篩選** ![篩選圖示](assets/filter-icon.png)圖示，然後設定條件以決定要顯示哪些資料。
 
@@ -200,7 +207,7 @@ ht-degree: 8%
    1. 在左側面板中，按一下&#x200B;**篩選器** ![篩選器索引標籤圖示](assets/filter-tab.png)圖示。
    1. 按一下&#x200B;**編輯篩選器**，然後按&#x200B;**新增條件**。
    1. 按一下空白條件篩選，然後按一下&#x200B;**挑選欄位**。
-   1. 選取&#x200B;**狀態**。
+   1. Select **狀態**。
    1. 將運運算元變更為&#x200B;**等於**，然後在文字方塊中輸入&#x200B;_擱置核准_。
       ![擱置核准資料表篩選範例](assets/pending-approval-table-filter.png)
    1. （選擇性）新增其他篩選器，如下方&#x200B;**選擇性篩選器**&#x200B;一節所述。
