@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
+source-wordcount: '493'
 ht-degree: 3%
 ---
 # 在畫布控制面板中將報表資料分組
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ ht-degree: 3%
 
 1. 按一下&#x200B;**新增群組**，然後選取您要作為群組依據的欄位。 該分組會顯示在右側的預覽中。
 
+1. <span class="preview">（選擇性）若要依特定時段將日期欄位分組，請按一下&#x200B;**依**&#x200B;分組，然後選取所要的選項。</span>
+
 1. （選用）重複以上步驟以新增更多群組。
 
 ## 在圖表和KPI報告中設定向下鑽研群組
@@ -97,6 +101,8 @@ ht-degree: 3%
 1. 在&#x200B;**設定**&#x200B;對話方塊中，按一下左側面板中的&#x200B;**向下鑽研群組設定**&#x200B;圖示。
 
 1. 按一下&#x200B;**新增群組**，然後選取您要將深入分析表格群組依據的欄位。
+
+1. <span class="preview">（選擇性）若要依特定時段將日期欄位分組，請按一下&#x200B;**依**&#x200B;分組，然後選取所要的選項。</span>
 
 ## 在樞紐分析表中設定區段
 

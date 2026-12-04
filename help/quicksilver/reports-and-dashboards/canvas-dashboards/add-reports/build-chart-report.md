@@ -23,12 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
+source-wordcount: '1957'
 ht-degree: 4%
 ---
 # 在畫布儀表板中建立圖表報告
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -139,7 +141,7 @@ ht-degree: 4%
 1. （選用）切換&#x200B;**隱藏座標軸**&#x200B;開啟。
 1. （選擇性）輸入&#x200B;**參考線值**&#x200B;以在圖表上設定目標或臨界值。
 1. 從下拉式功能表中選擇&#x200B;**行型別**。
-1. 選取第二個區段下的&#x200B;**更新欄位**&#x200B;按鈕，然後尋找並選取您要顯示在圖表中的第二個欄位。
+1. Select第二區段下的&#x200B;**更新欄位**&#x200B;按鈕，然後尋找並選取您要顯示在圖表中的第二個欄位。
 
 
 ### 圓形圖
@@ -188,13 +190,21 @@ ht-degree: 4%
 
 1. 按一下&#x200B;**新增欄**，然後選取您要在表格中顯示為欄的欄位。 對要新增的每個欄重複此程式。
 
+1. <span class="preview">設定預設排序選項：</span>
+
+   1. <span class="preview">若要啟用資料行的排序，請在&#x200B;**資料行**&#x200B;索引標籤中按一下&#x200B;**排序** ![排序圖示](assets/add-sort-icon.png)圖示。</span>
+   1. <span class="preview">若要設定升序或降序為預設值，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**升序** ![升序圖示](assets/ascending-icon.png)或&#x200B;**降序** ![降序圖示](assets/descending-icon.png)排序圖示。 資料表預覽會更新以反映新的排序順序。</span>
+   1. <span class="preview">若要移除依欄排序的功能，請按一下頁面頂端附近的&#x200B;**排序**&#x200B;索引標籤，然後按一下您想要的欄旁的&#x200B;**刪除** ![遞增圖示](assets/delete.png)。 資料表預覽會更新以反映新的排序順序。</span>
+
 ### 向下鑽研群組設定
 
-在左側面板中，按一下&#x200B;**向下分析群組設定** ![群組設定](assets/drilldown-group-icon.png)圖示，然後新增向下分析表格的群組。
+1. 在左側面板中，按一下&#x200B;**向下分析群組設定** ![群組設定](assets/drilldown-group-icon.png)圖示，然後新增向下分析表格的群組。
 
-如需詳細資訊，請參閱[&#128279;](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)在[畫布儀表板中的群組報告資料](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)中，設定圖表和KPI報告中的深入分析群組。
+1. <span class="preview">（選擇性）若要依特定時段將日期欄位分組，請按一下&#x200B;**依**&#x200B;分組，然後選取所要的選項。</span>
 
-按一下&#x200B;**儲存**&#x200B;以建立報告並將其新增到儀表板。
+   如需詳細資訊，請參閱[在[畫布儀表板中的群組報告資料](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md)中，設定圖表和KPI報告中的深入分析群組](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports)。
+
+1. 按一下&#x200B;**儲存**&#x200B;以建立報告並將其新增到儀表板。
 
 ## 建立圖表報告範例
 
@@ -226,11 +236,11 @@ ht-degree: 4%
 
    1. 在&#x200B;**資料行型別**&#x200B;下拉式清單中，選取&#x200B;**簡單**。
 
-   1. 選取&#x200B;**底部(X)軸**&#x200B;區段下的&#x200B;**更新欄位**&#x200B;按鈕，然後尋找並選取&#x200B;**任務** > **專案** > **所有者** > **名稱**&#x200B;欄位。
+   1. Select **底部(X)軸**&#x200B;區段下的&#x200B;**更新欄位**&#x200B;按鈕，然後尋找並選取&#x200B;**任務** > **專案** > **所有者** > **名稱**&#x200B;欄位。
 
       ![更新欄位](assets/bottom-x-axis.png)
 
-   1. 按一下&#x200B;**左(Y)軸**&#x200B;區段下的&#x200B;**選取欄位**&#x200B;按鈕，然後找出並選取&#x200B;**任務** > **名稱**&#x200B;欄位。
+   1. 按一下&#x200B;**左(Y)軸**&#x200B;區段下的&#x200B;**Select欄位**&#x200B;按鈕，然後找出並選取&#x200B;**任務** > **名稱**&#x200B;欄位。
 
    1. 在&#x200B;**彙總型別**&#x200B;下拉式清單中，選取&#x200B;**計數**。
 
@@ -240,19 +250,19 @@ ht-degree: 4%
 
    1. 在左側面板中，按一下&#x200B;**篩選器**&#x200B;圖示。
 
-   1. 選取&#x200B;**編輯篩選器**。
+   1. Select **編輯篩選器**。
 
    1. 按一下&#x200B;**新增條件**。
 
    1. 按一下空的條件區域，然後選取&#x200B;**挑選欄位**。
 
-   1. 選取&#x200B;**完成百分比**&#x200B;欄位。
+   1. Select **完成百分比**&#x200B;欄位。
 
    1. 在&#x200B;**運運算元**&#x200B;下拉式清單中，選取&#x200B;**小於**，然後在求值器欄位中輸入&#x200B;*100*。
 
    1. 按一下&#x200B;**新增條件**，然後按一下&#x200B;**挑選欄位**。
 
-   1. 選取&#x200B;**計畫完成日期**&#x200B;欄位。
+   1. 在&#x200B;**計畫完成日期**&#x200B;欄位Select。
 
    1. 在&#x200B;**運運算元**&#x200B;下拉式清單中，選取&#x200B;**小於**。
 
