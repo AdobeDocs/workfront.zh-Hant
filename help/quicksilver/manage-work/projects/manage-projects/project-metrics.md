@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
+source-wordcount: '1248'
 ht-degree: 2%
-
 ---
-
 # 瞭解專案量度
 
 專案量度以圖表格式提供您專案執行方式的一般檢視。
@@ -123,7 +121,9 @@ Old:
 * 誰擁有指派給他們的未完成工作專案
 * 逾期或接近計畫完成日期的任務或問題詳細資訊
 
-您也可以深入研究每個圖表，以更密切地檢視特定類別中的任務或問題。
+已完成、未完成及逾期的工作、工作橫條圖、環形圖、受指派人橫條圖，以及按一下清單時便會開啟。
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 若要深入瞭解檢視這些工作或問題，請參閱[檢視量度詳細資料](#view-metrics-details)。
 
@@ -143,11 +143,12 @@ this was deprecated:
 
 這些KPI可劃分為下列類別：
 
-| 已完成的任務 | **已完成的工作**&#x200B;顯示處於完成狀態的任務數目。 此數字也包含具有自訂狀態（等同於完成）的任務。 |
+| KPI類別 | 定義 |
 |---|---|
+| 已完成的任務 | **已完成的工作**&#x200B;顯示處於完成狀態的任務數目。 此數字也包含具有自訂狀態（等同於完成）的任務。 |
 | 未完成的任務 | **未完成任務**&#x200B;顯示未處於「完成」或「已關閉」狀態，或等同於「完成」狀態的任務數。 |
 | 逾期任務 | **逾期任務**&#x200B;顯示超過計畫完成日期且未處於「完成」或「已關閉」狀態，或等同於「完成」或「已關閉」狀態的任務數。 |
-| 任務總數 | **任務總數**&#x200B;顯示專案中的任務總數。 |
+| 任務總數 | **總任務**&#x200B;顯示專案中無子任務的任務數。 父系任務不會計算在內。<!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -179,10 +180,11 @@ this was deprecated:
 
 ![按完成狀態排列的任務或問題](assets/tasks-issues-by-complete-status-350x250.png)
 
-在圖表上方的下拉式功能表中，可以選取：
+在圖表上方的下拉式功能表中，您可以選取下列物件：
 
-| 所有任務 | 選取&#x200B;**任務**&#x200B;會顯示專案中的任務總數，以及已完成和未完成任務之間的比率。 |
+| 物件 | 說明 |
 |---|---|
+| 所有任務 | 選取&#x200B;**任務**&#x200B;會顯示專案中無子任務<!--old: shows you the total number of tasks in the project-->的任務數量，以及已完成和未完成任務之間的比率。 父系任務不會計算在內。 |
 | 所有問題 | 選取&#x200B;**個問題**&#x200B;會顯示專案中的問題總數，以及已完成和未完成問題之間的比率。 |
 
 >[!TIP]
@@ -235,11 +237,11 @@ this was deprecated:
 
       或
 
-      選取特定數字，以在特定頁面上顯示任務或問題。
+      Select指定數字，用於顯示特定頁面上的任務或問題。
 
       ![分頁](assets/pagination-300x152.png)
 
-   1. 選取一個任務或問題以檢視更多詳細資料。
+   1. Select任務或問題以檢視更多詳細資訊。
 
       任務或問題會在新標籤中開啟。
 
