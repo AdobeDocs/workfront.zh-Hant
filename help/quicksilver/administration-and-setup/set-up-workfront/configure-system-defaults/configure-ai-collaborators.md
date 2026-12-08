@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2681'
+source-wordcount: '2674'
 ht-degree: 2%
 ---
 # 設定AI共同作業人員
@@ -110,7 +110,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 
 * 貴組織必須已簽署一份Adobe Gen AI合約。
 
-  如需詳細資訊，請參閱Workfront的AI助理一文中的[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+  如需詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * 您必須先在Workfront中設定品牌，才能將其用於AI檢閱者。
 
   如需指示，請參閱[為AI檢閱者建立和管理品牌](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md)。

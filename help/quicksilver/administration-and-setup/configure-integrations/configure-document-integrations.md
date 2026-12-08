@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '1184'
 ht-degree: 4%
@@ -137,7 +137,7 @@ ht-degree: 4%
 
 1. （選擇性）若要將檔案儲存在檔案服務應用程式中，而不是儲存在[!DNL Workfront]中，請選取&#x200B;**[!UICONTROL 防止使用者將檔案儲存在[!DNL Workfront]]。**
 
-1. 選取要啟用的整合。
+1. Select您已啟用整合功能。
 1. 按一下「**[!UICONTROL 儲存]**」。
 
 如果您正在設定與[!DNL Workfront DAM]的整合，您可以啟用[!DNL Workfront]以包含中繼資料與檔案。 如需對應中繼資料的詳細資訊，請參閱[設定中繼資料對應](../../administration-and-setup/configure-integrations/set-up-metadata-mapping.md)。
@@ -255,8 +255,8 @@ ht-degree: 4%
 
 1. 按一下&#x200B;**[!UICONTROL 檔案]** > **[!UICONTROL 中繼資料對應]**。
 
-1. 在&#x200B;**[!UICONTROL 選取要對應的Source欄位]**&#x200B;欄位中，開始輸入您要對應到[!DNL Workfront DAM]的Workfront欄位名稱，然後在清單中看到它時選取它。
-1. 在&#x200B;**[!UICONTROL 選取對應目標欄位]**&#x200B;中，選取要以所選[!DNL Workfront]欄位中的資訊填入的[!DNL Workfront DAM]欄位。
+1. 在對應欄位&#x200B;**的** Select Source欄位中，開始輸入您要對應到[!DNL Workfront DAM]的Workfront欄位名稱，然後在清單中看到它時選取它。
+1. 在對應專案的&#x200B;**[!UICONTROL Select目標欄位]**&#x200B;中，選取要以所選[!DNL Workfront]欄位中的資訊填入的[!DNL Workfront DAM]欄位。
 
    >[!NOTE]
    >

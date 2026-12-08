@@ -10,16 +10,12 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4ce90527f9255cab318f64d6a489d0e81822bf4b
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '552'
+source-wordcount: '518'
 ht-degree: 3%
 ---
 # 在Workfront中使用CX Enterprise Coworker
-
->[!IMPORTANT]
->
->CX Enterprise Coworker目前不適用於保健、金融或某些具有敏感資料的其他行業的組織。 AI助理可供這些組織使用。 如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
 
 您可以在Workfront中存取CX Enterprise Coworker。
 
@@ -80,7 +76,7 @@ ht-degree: 3%
      * 參考物件
    * **計畫模式**：要求同事聊天室提出逐步計畫，並在它生效之前暫停您的核准。 將其關閉，讓「同事聊天」直接執行。
    * **成績單檢視**：控制顯示多少同事聊天室內部活動：正常、焦點或詳細資訊。
-   * **麥克風**：使用語音輸入聽寫您的訊息。 再次選取以停止錄製。
+   * **麥克風**：使用語音輸入聽寫您的訊息。 Select再次停止錄製。
    * **傳送**：傳送訊息。 當同事聊天正在回應時，這會變成您可以用來中斷的「停止」控制項。
 
    如需這些動作的詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[聊天輸入方塊](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box)。

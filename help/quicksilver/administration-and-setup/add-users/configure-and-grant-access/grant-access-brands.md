@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 4%
 ---
 # 授予品牌許可權的存取權
@@ -64,7 +64,7 @@ ht-degree: 4%
 * 您的組織必須有GenStudio Foundation。
   * Workfront中的AI檢閱者提供GenStudio Foundation中可用於資產檢閱和核准工作流程的功能。 您不需要直接存取GenStudio Foundation即可完成工作。 您透過AI Reviewer存取GenStudio Foundation功能須遵守Workfront合約的條款。
 * Adobe必須有已簽署的Adobe Gen AI合約檔案。
-如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## &#x200B;1. 在Admin Console中設定品牌許可權
 
@@ -82,7 +82,7 @@ ht-degree: 4%
 1. 按一下&#x200B;**指派的產品設定檔**&#x200B;索引標籤。
 1. 按一下&#x200B;**指派設定檔**。
 1. 在快顯視窗中，從產品清單中選取&#x200B;**Adobe GenStudio**，然後按一下&#x200B;**套用**。
-1. 選取&#x200B;**Adobe GenStudio Foundation編輯器**&#x200B;設定檔。
+1. Select **Adobe GenStudio Foundation編輯器**&#x200B;設定檔。
 1. 按一下「**套用**」。
 1. 按一下「**儲存**」。
 
@@ -97,9 +97,9 @@ ht-degree: 4%
 若要新增使用者：
 
 1. 移至&#x200B;**Admin Console** > **使用者** > **使用者群組**。
-1. 選取您的使用者群組。
+1. Select您的使用者群組。
 1. 依使用者名稱或電子郵件地址新增使用者。
-1. 從現有使用者的建議相符項中選取。
+1. 現有使用者的建議相符專案中的Select 。
 
 ### 步驟4：建立品牌專案
 
@@ -123,7 +123,7 @@ ht-degree: 4%
 將使用者群組新增至Brands專案，讓使用者能夠存取和管理資產。
 
 1. 在&#x200B;**邀請加入專案**&#x200B;快顯視窗中，新增您建立的使用者群組。
-1. 選取&#x200B;**可以編輯**&#x200B;許可權。
+1. Select **可以編輯**&#x200B;許可權。
 1. 按一下&#x200B;**邀請**。
 
 ### 結果

@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
+source-wordcount: '577'
 ht-degree: 5%
 ---
 # 建立和管理版面配置範本
@@ -105,11 +105,11 @@ ht-degree: 5%
    若要編輯版面配置範本：
 
    * 按一下要修改的版面配置範本的名稱，或
-   * <span class="preview">選取清單中配置範本旁的核取方塊，然後按一下熒幕底部動作列中的&#x200B;**編輯**。</span>
+   * <span class="preview">Select清單中配置範本旁的核取方塊，然後按一下熒幕底部動作列中的&#x200B;**編輯**。</span>
 
      如需有關增強型清單的動作列和其他功能的資訊，請參閱[使用增強型清單](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)。
 
-1. 如果您正在建立新的版面配置範本，請輸入&#x200B;**版面配置範本名稱**&#x200B;和（選擇性）它的&#x200B;**描述**。
+1. 如果您正在建立配置範本，請輸入&#x200B;**配置範本名稱**&#x200B;和（選擇性）它的&#x200B;**描述**。
 
 1. 自訂使用者介面的區域，如下列文章所述：
 
@@ -123,6 +123,10 @@ ht-degree: 5%
    * [使用版面配置範本自訂登入頁面](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [使用版面配置範本自訂篩選器、檢視和群組](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [使用版面配置範本自訂使用者介面術語](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. （選擇性）按一下「匯出」(Export)，將版面配置範本清單匯出至下列格式的檔案：
+
+   * CSV
+   * XLSX
 
 1. 繼續測試您的版面配置範本，並提供給使用者使用，如下文所述：
 

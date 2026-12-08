@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 2%
 ---
 # 使用由AI支援的表單填寫功能，使用提示或檔案填寫請求
@@ -87,7 +87,7 @@ AI表單填寫可協助您根據輸入的提示自動填寫請求欄位。 它�
 * 您的組織必須有Select、Prime、Ultimate Workfront或Workflow套件
 * Adobe必須已簽署檔案Adobe Gen AI合約
 
-  如需簽署合約的詳細資訊，請參閱AI助理總覽一文中的[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * AI助理必須在您組織的系統設定中啟用。 這項工作由Workfront管理員管理。
 
   如需有關在系統設定中啟用AI助理的詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
@@ -157,7 +157,7 @@ AI表單填寫可根據文字（例如電子郵件）建議欄位值。 您貼�
 
    或
 
-   在頁面頂端選取「**全部接受**」或「**全部拒絕**」以接受或拒絕所有建議。
+   Select **全部接受**&#x200B;或頁面頂端的&#x200B;**全部拒絕**&#x200B;以接受或拒絕所有建議。
 
    >[!NOTE]
    >
@@ -295,7 +295,7 @@ Workfront欄位型別會影響指定欄位是否可自動填入。
 <li>日期欄位</li>
 <li>核取方塊</li>
 <li>選項按鈕</li>
-<li>單選與多選下拉式清單</li>
+<li>單一和多重Select下拉式清單</li>
 <li>外部查詢</li>
 <li>內部查詢</li>
 <li>參考</li>
@@ -345,7 +345,7 @@ Workfront欄位型別會影響指定欄位是否可自動填入。
 
    或
 
-   在頁面頂端選取「**全部接受**」或「**全部拒絕**」以接受或拒絕所有建議。
+   Select **全部接受**&#x200B;或頁面頂端的&#x200B;**全部拒絕**&#x200B;以接受或拒絕所有建議。
 
    >[!NOTE]
    >
@@ -381,7 +381,7 @@ Workfront欄位型別會影響指定欄位是否可自動填入。
 
    或
 
-   在頁面頂端選取「**全部接受**」或「**全部拒絕**」以接受或拒絕所有建議。
+   Select **全部接受**&#x200B;或頁面頂端的&#x200B;**全部拒絕**&#x200B;以接受或拒絕所有建議。
 
    >[!NOTE]
    >

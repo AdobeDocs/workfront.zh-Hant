@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '958'
+source-wordcount: '954'
 ht-degree: 3%
 ---
 # 開始使用Workfront AI Reviewer
@@ -53,7 +53,7 @@ AI檢閱者是AI共同作業人員 — 一種AI代理程式，可新增至您的
 * 您的組織必須有GenStudio Foundation。
   * Workfront中的AI檢閱者提供GenStudio Foundation中可用於資產檢閱和核准工作流程的功能。 您不需要直接存取GenStudio Foundation即可完成工作。 您透過AI Reviewer存取GenStudio Foundation功能須遵守Workfront合約的條款。
 * Adobe必須有已簽署的Adobe Gen AI合約檔案。
-如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * AI檢閱者不適用於沙箱環境。
 
 

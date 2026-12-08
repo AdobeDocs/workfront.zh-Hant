@@ -26,19 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
+source-wordcount: '2393'
 ht-degree: 1%
-
 ---
-
 # 在[!DNL Scenario Planner]中建立和編輯計畫
 
-<span class="preview">此頁面上的資訊是指尚未普遍提供的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
-
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 當排定貴公司較高層級策略的優先順序時，您可使用[!DNL Workfront Scenario Planner]來建立計畫。 如需計畫的詳細資訊，請參閱 [!DNL Scenario Planner]&#x200B;[&#128279;](../scenario-planner/plans-overview.md)中的計畫總覽。
 
@@ -147,7 +146,7 @@ Old:
 
 您建立的現有計劃清單會顯示在[!DNL Workfront Scenario Planner]中。
 
-1. （選擇性）按一下清單頂端的&#x200B;**[!UICONTROL 篩選器]**&#x200B;圖示![篩選器圖示](assets/filter-icon-34x37.png)、<span class="preview">或&#x200B;**表格**&#x200B;圖示![表格圖示](assets/table-icon.png)</span>，然後從下列專案選取：
+1. （選擇性）從&#x200B;**表格**&#x200B;圖示![表格圖示](assets/table-icon.png)下拉式功能表中，選取下列專案：
 
    | 篩選器 | 說明 |
    |---|---|
@@ -184,7 +183,7 @@ Old:
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><span>FTE （[!UICONTROL 全時相當的]）或[!UICONTROL 小時]</span> </td> 
-      <td> <p><span>選取下列其中一個選項，以指示您要如何估計此計畫的工作角色資訊：</span> </p> 
+      <td> <p><span>Select下列其中一個選項，可指示您要如何估計此計畫的工作角色資訊：</span> </p> 
        <ul> 
       <li> <p><span><strong>FTE</strong>。 這是預設</span> </p> 
       <p><b>重要</b></p>  
@@ -196,7 +195,7 @@ Old:
    </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL 開始日期]</td> 
-      <td> <p>選取您要計劃開始的月份和年份。 您只能在此欄位中選取月份。 [!DNL Workfront]假設計畫的開始日期是所選月份的第一天，而結束日期是月份結束期間的最後一天。 </p> </td> 
+      <td> <p>您想要計劃開始的月份和年份Select。 您只能在此欄位中選取月份。 [!DNL Workfront]假設計畫的開始日期是所選月份的第一天，而結束日期是月份結束期間的最後一天。 </p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL 持續時間]</td> 

@@ -25,16 +25,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '872'
-ht-degree: 4%
+source-wordcount: '694'
+ht-degree: 5%
 ---
 # Workfront中的AI助理
 
 >[!IMPORTANT]
 >
->從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 
 Workfront的AI助理可在自然語言對話中提供應用程式內資訊和建議，協助您完成工作。 AI助理可以透過以下方式為您提供更流暢的工作體驗
 
@@ -52,7 +52,7 @@ Workfront的AI助理可在自然語言對話中提供應用程式內資訊和建
  <tbody> 
   <tr> 
    <td role="rowheader">Adobe Workfront 封裝</td> 
-   <td> <p>選取或更高 </p> </td> 
+   <td> <p>Select或更新版本 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Adobe Workfront授權</td> 
@@ -69,10 +69,10 @@ Workfront的AI助理可在自然語言對話中提供應用程式內資訊和建
 
 若要為您的組織啟用AI助理，必須套用下列&#x200B;**所有**：
 
-* 貴組織必須有Select、Prime或Ultimate Workfront計畫
+* 您的組織必須有Select、Prime或Ultimate Workfront計畫
 * Adobe必須已簽署檔案Adobe Gen AI合約
 
-  如需簽署合約的詳細資訊，請參閱本文中的[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## AI助理的考量事項
 
@@ -144,24 +144,7 @@ AI助理目前提供下列功能：
 
 如果您的組織沒有已簽署的Adobe Gen AI檔案合約，則無法為您的組織啟用AI Assistant。
 
-如果使用者嘗試在Adobe Gen AI合約尚未簽署時使用AI助理，他們會看到一則訊息：
-
-* 使用者：使用者會收到未為其組織啟用AI助理的通知，得知他們可以聯絡Workfront管理員，為其組織請求該服務。
-* 管理員：管理員會收到沒有已簽署Adobe Gen AI合約的通知，並可要求傳送合約副本以供簽署。
-
-若要請求Adobe Gen AI合約：
-
-1. 身為Workfront管理員，請按一下AI助理圖示![AI助理圖示](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png)。
-1. 開始在AI助理面板中輸入。
-1. 當Adobe Gen AI合約訊息出現時，請按一下&#x200B;**檢閱合約**。
-1. 輸入貴組織將簽署Adobe Gen AI合約之個人的名稱和電子郵件地址。
-
-   合約將傳送給此人簽署。 簽署並傳回協定後，Adobe會稽核協定，然後為您的組織啟用AI助理。
-
-   >[!NOTE]
-   >
-   >* 請在簽署及傳回合約後1-3個工作天，讓Adobe檢閱及啟用AI助理。
-   >* 如果您在組織執行個體啟用後，沒有看到AI助理可用選項，請聯絡Workfront客戶支援。
+如需有關使用者和管理員看到的訊息以及如何請求合約的資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## 在AI助理中建立提示的提示
 

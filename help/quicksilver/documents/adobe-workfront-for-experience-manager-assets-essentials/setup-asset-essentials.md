@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '683'
+source-wordcount: '689'
 ht-degree: 3%
 ---
 # 設定 Experience Manager Assets Essentials 整合
@@ -97,8 +97,11 @@ ht-degree: 3%
 
 {{step-1-to-setup}}
 
-1. 在左側面板中選取&#x200B;**檔案** ![檔案圖示](assets/document-icon.png)，然後選取&#x200B;**Experience Manager Assets**。
-1. 選取&#x200B;**新增Experience Manager整合**。
+1. Select **檔案** ![檔案圖示](assets/document-icon.png)位於左側面板，然後選取&#x200B;**Experience Manager Assets**。
+1. 按一下&#x200B;**新增Experience Manager整合**。
+
+**Experience Manager Assets**&#x200B;方塊開啟。
+
 1. 指定下列專案：
 
    <table>

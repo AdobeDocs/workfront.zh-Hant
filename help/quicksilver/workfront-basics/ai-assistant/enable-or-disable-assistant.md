@@ -22,16 +22,16 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a05d8d51a3a2595d0c2a75aa9f992e4f14b091fe
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '356'
 ht-degree: 5%
 ---
 # 啟用或停用AI助理
 
 >[!IMPORTANT]
 >
->從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
 
 身為Workfront管理員，您可以控制組織中哪些使用者已啟用AI助理。 這項作業可透過存取層級來管理。
 
@@ -71,14 +71,14 @@ ht-degree: 5%
 
 {{step-1-to-setup}}
 
-1. 在左側導覽中選取&#x200B;**系統**，然後選取&#x200B;**偏好設定**。
+1. 在左側導覽中選取Select **系統**，然後選取&#x200B;**偏好設定**。
 1. 向下捲動至&#x200B;**AI偏好設定**&#x200B;區段。
 1. 開啟&#x200B;**啟用AI**&#x200B;切換開關。
 
 >[!IMPORTANT]
 >
 >在使用AI Assistant之前，您必須與Adobe就檔案問題簽署了Gen AI合約。
->如需Gen AI合約的詳細資訊，請參閱Workfront的AI助理一文中的[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+>如需Gen AI合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## 啟用或停用存取層級的AI助理
 
@@ -86,8 +86,8 @@ ht-degree: 5%
 
 {{step-1-to-setup}}
 
-1. 在左側導覽中選取&#x200B;**存取層級**。
-1. 選取所需的存取層級，然後按一下清單上方的&#x200B;**編輯** ![編輯圖示](assets/edit-icon.png)圖示。
+1. Select **存取層級**&#x200B;位於左側導覽區。
+1. Select所需的存取層級，然後按一下清單上方的&#x200B;**編輯** ![編輯圖示](assets/edit-icon.png)圖示。
 1. 在&#x200B;**編輯存取層級**&#x200B;方塊的&#x200B;**設定其他限制……**&#x200B;區域中，取消勾選&#x200B;**停用Workfront AI小幫手**&#x200B;核取方塊。
 1. 按一下「**儲存**」。
 1. 針對您想要為其啟用AI助理的每個存取層級，重複步驟3至5。
