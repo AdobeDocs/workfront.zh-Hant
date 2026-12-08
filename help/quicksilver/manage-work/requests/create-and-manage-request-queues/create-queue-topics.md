@@ -35,10 +35,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
-ht-degree: 3%
+source-wordcount: '1012'
+ht-degree: 4%
 ---
 # 建立佇列主題
 
@@ -135,7 +135,7 @@ drafted - replace table with P&P:
    如需有關建立主題群組的資訊，請參閱[建立主題群組](../../../manage-work/requests/create-and-manage-request-queues/create-topic-groups.md)。
 
 1. 按一下左側面板中的&#x200B;**佇列主題**。
-1. 按一下&#x200B;**新增佇列主題**。
+1. 按一下&#x200B;**新佇列主題**。
 1. 在&#x200B;**新佇列主題**&#x200B;表單上，輸入下列內容：
 
    <table style="table-layout:auto"> 
@@ -156,7 +156,7 @@ drafted - replace table with P&P:
      </tr> 
      <tr> 
       <td role="rowheader"><strong>自訂表單</strong> </td> 
-      <td>選取您要與佇列主題關聯的任何自訂表單。 您必須先建立問題的自訂表單，然後才能將其與佇列主題相關聯。 如需建立自訂表單的相關資訊，請參閱<a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">建立自訂表單</a>。</td> 
+      <td>Select任何您想與佇列主題相關聯的自訂表單。 您必須先建立問題的自訂表單，然後才能將其與佇列主題相關聯。 如需建立自訂表單的相關資訊，請參閱<a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">建立自訂表單</a>。</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>預設核准</strong></td> 
@@ -182,7 +182,7 @@ drafted - replace table with P&P:
       <td role="rowheader"><strong>要求型別</strong> </td> 
       <td> <p>選擇此佇列主題儲存的請求型別。 可見的選項是在專案的<strong>佇列詳細資料</strong>索引標籤上設定的。 這是必填欄位。 </p> 
        <p><b>附註</b>：</p>
-      <p>只有在「佇列詳細資訊」和「佇列主題」頁面中同時選取「請求型別」時，「型別」才會顯示為「請求」區域的選取專案。 如需有關設定專案佇列詳細資料區域的資訊，請參閱<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">建立請求佇列</a>。 </p> <p>從下列型別中選取：</p> 
+      <p>只有在「佇列詳細資訊」和「佇列主題」頁面中同時選取「請求型別」時，「型別」才會顯示為「請求」區域的選取專案。 如需有關設定專案佇列詳細資料區域的資訊，請參閱<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">建立請求佇列</a>。 </p> <p>來自下列型別的Select：</p> 
        <ul> 
         <li>錯誤報告</li> 
         <li>變更順序</li> 
@@ -197,6 +197,10 @@ drafted - replace table with P&P:
 
 1. 按一下「**儲存**」。\
    佇列主題現在可供使用，並在選取請求佇列和主題群組後，顯示在Workfront的請求區域中。
+1. （選擇性）按一下佇列主題清單上的&#x200B;**匯出**，即可將清單匯出至下列其中一個檔案：
+
+   * CSV
+   * XLSX
 
 ## 編輯佇列主題
 
@@ -204,7 +208,7 @@ drafted - replace table with P&P:
 
 1. 移至包含您要編輯之佇列主題的專案或範本。
 1. 按一下左側面板中的&#x200B;**佇列主題**。
-1. 選取您要編輯的佇列主題旁的核取方塊，然後按一下畫面底部藍色動作列中的&#x200B;**編輯**。
+1. Select您要編輯的佇列主題旁的核取方塊，然後按一下畫面底部藍色動作列中的&#x200B;**編輯**。
 
 如需有關可用編輯選項的資訊，請參閱本文中的[建立佇列主題](#create-a-queue-topic)。
 

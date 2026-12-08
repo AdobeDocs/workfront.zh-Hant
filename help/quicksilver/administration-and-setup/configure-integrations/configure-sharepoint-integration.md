@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fff5e72b80bf72d3da5648dcce2109c518beb741
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1811'
+source-wordcount: '1936'
 ht-degree: 1%
 ---
 # 設定[!DNL SharePoint]整合
@@ -132,7 +132,7 @@ ht-degree: 1%
 
 1. 按一下&#x200B;**傳送至**&#x200B;圖示![傳送至](assets/send-to-icon.png)並選取SharePoint (Graph API)。
 1. （選擇性）在搜尋列中搜尋您要傳送檔案的網站或資料夾。
-1. 從清單中選取網站或資料夾。
+1. 從清單中Select網站或資料夾。
 
    * 網站標示有![網站圖示](assets/site-icon.png)。
 
@@ -142,12 +142,31 @@ ht-degree: 1%
 
 1. 按一下「**儲存**」。
 
+## 新增SharePoint整合
+
+1. 按一下Workfront左上角的&#x200B;**[!UICONTROL 主功能表]**&#x200B;圖示![主功能表](/help/_includes/assets/main-menu-icon-left-nav.png)，然後按一下&#x200B;**[!UICONTROL 設定]** ![設定圖示](/help/_includes/assets/gear-icon-setup.png)。
+1. 在左側導覽中選取Select **[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL [!DNL SharePoint]整合]**。
+1. 按一下&#x200B;**新增SharePoint整合**。
+
+SharePoint整合方塊隨即開啟。
+
+1. 更新下列欄位：
+
+* **名稱**：為您的SharePoint整合提供名稱。
+* **SharePoint主機執行個體**：新增不含通訊協定的SharePoint主機執行個體。 例如 `mycompany.sharepoint.com`。
+* **Azure存取網域**：您註冊Office 365網站時所建立的`*.onmicrosoft.com`網域。
+* 網站集合驗證：用於驗證且所有使用者都擁有管理許可權的網站集合。 例如 `/sites/attaskAuthenticate`。
+* **SharePoint使用者端ID**：在SharePoint註冊Workfront時收到的SharePoint使用者端ID。
+* **SharePoint使用者端密碼**：在SharePoint註冊Workfront時收到SharePoint使用者端密碼。
+
+1. 按一下「**確認**」。
+
 ## 檢視和管理SharePoint整合
 
 若要檢視及管理您組織的[!DNL SharePoint]整合：
 
 1. 按一下Workfront左上角的&#x200B;**[!UICONTROL 主功能表]**&#x200B;圖示![主功能表](/help/_includes/assets/main-menu-icon-left-nav.png)，然後按一下&#x200B;**[!UICONTROL 設定]** ![設定圖示](/help/_includes/assets/gear-icon-setup.png)。
-1. 在左側導覽中選取&#x200B;**[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL [!DNL SharePoint]整合]**。
+1. 在左側導覽中選取Select **[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL [!DNL SharePoint]整合]**。
 
    貴組織的[!DNL SharePoint]整合清單隨即顯示。
 
@@ -210,11 +229,11 @@ ht-degree: 1%
 > * 新的[!DNL SharePoint]整合已標籤為「[!UICONTROL [!DNL SharePoint] (Graph API)]」。
 
 1. 按一下Workfront左上角的&#x200B;**[!UICONTROL 主功能表]**&#x200B;圖示![主功能表](/help/_includes/assets/main-menu-icon-left-nav.png)，然後按一下&#x200B;**[!UICONTROL 設定]** ![設定圖示](/help/_includes/assets/gear-icon-setup.png)。
-1. 在左側導覽中選取&#x200B;**[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL 雲端提供者]**。
-1. 請確定&#x200B;**[!DNL SharePoint]**&#x200B;選項和&#x200B;**[!UICONTROL [!DNL SharePoint] (Graph API)]**&#x200B;選項皆已啟用。
+1. 在左側導覽中選取Select **[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL 雲端提供者]**。
+1. 請確定&#x200B;**[!DNL SharePoint]**&#x200B;選項和&#x200B;**[!UICONTROL [!DNL SharePoint](Graph API)]**&#x200B;選項皆已啟用。
 1. 按一下「**[!UICONTROL 儲存]**」。
-1. 在左側導覽中選取&#x200B;**[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL [!DNL SharePoint]整合]**。
-1. 選取清單左側的核取記號，以取得所有現有的整合，然後選取&#x200B;**[!UICONTROL 停用]**。
+1. 在左側導覽中選取Select **[!UICONTROL 檔案]**，然後選取&#x200B;**[!UICONTROL [!DNL SharePoint]整合]**。
+1. Select在清單左邊勾選所有現有整合，然後選取&#x200B;**[!UICONTROL 停用]**。
 
 
 
@@ -471,19 +490,19 @@ For instructions, see [Link an external document to [!DNL Workfront]](../../docu
  <col> 
  <tbody> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL 設計]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL設計]</p> </td> 
    <td> <p>可以檢視、新增、更新、刪除、核准和自訂</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL 編輯]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL編輯]</p> </td> 
    <td> <p>可以新增、編輯和刪除清單；可以檢視、新增、更新和刪除清單專案和檔案</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL Contribute]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL Contribute]</p> </td> 
    <td> <p>可以檢視、新增、更新及刪除清單專案和檔案</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>[!UICONTROL 檢視]</p> </td> 
+   <td role="rowheader"> <p>[！UICONTROL檢視]</p> </td> 
    <td> <p>可以檢視頁面、清單專案和檔案（具有伺服器端檔案處理常式的檔案型別可以在瀏覽器中檢視，但不能下載）</p> </td> 
   </tr> 
  </tbody> 

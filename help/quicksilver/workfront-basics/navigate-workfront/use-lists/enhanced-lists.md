@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '4290'
+source-wordcount: '4276'
 ht-degree: 1%
 ---
 # 使用增強型清單
@@ -99,8 +99,9 @@ Adobe Workfront的部分割槽域提供增強型清單。 這些清單使用表�
 | 面板管理員檢視 | 面板>管理員檢視 |
 | Adobe雲端儲存空間上的檔案 | 專案，任務，問題，投資組合，方案，範本，範本任務>檔案 |
 | 案例計畫<!--and initiatives-->的清單 | 主要功能表>案例 |
-| 目標和進度指標清單 | <ul><li>主要功能表>目標</li><li>主要功能表>目標>進度指示器</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
@@ -345,7 +346,7 @@ Last, under Scenario Planner
 
    按一下&#x200B;**新檢視**&#x200B;以建立檢視。
 
-1. （視條件而定）若要新增檢視，請輸入檢視的名稱，然後按一下[建立]。**&#x200B;**
+1. （視條件而定）若要新增檢視，請輸入檢視的名稱，然後按一下[建立]。****
 1. （選用）隱藏、顯示或重新排列欄。 如需詳細資訊，請參閱[自訂增強型清單中的欄](#customize-columns-in-an-enhanced-list)。
 1. （選用）篩選清單。 如需詳細資訊，請參閱[篩選增強型清單](#filter-items-in-an-enhanced-list)中的專案。
 1. （選用）將清單中的專案分組。 如需詳細資訊，請參閱本文章的[增強型清單](#group-items-in-an-enhanced-list)中的群組專案。

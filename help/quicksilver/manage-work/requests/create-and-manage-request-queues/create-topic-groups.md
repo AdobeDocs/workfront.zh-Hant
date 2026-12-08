@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '514'
 ht-degree: 4%
 ---
 # 建立主題群組
@@ -100,6 +100,8 @@ ht-degree: 4%
 1. 按一下左側面板中的&#x200B;**主題群組**。
 1. 按一下&#x200B;**新增主題群組**。
 
+   **新主題群組**&#x200B;方塊開啟。
+
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
 1. 指定下列資訊：
@@ -112,4 +114,9 @@ ht-degree: 4%
    這會在您的請求佇列中建立新的主題群組。 您現在可以從「請求佇列」下的第一個下拉式功能表中選取其他類別。\
    如需有關提交請求的詳細資訊，請參閱[建立並提交Adobe Workfront請求](../../../manage-work/requests/create-requests/create-submit-requests.md)。
 
-1. 若要編輯現有的主題群組，請選取「主題群組」清單中「主題群組」旁的核取方塊，按一下畫面底部動作列中的&#x200B;**編輯**，然後在開啟的視窗中編輯詳細資訊。 按一下[儲存]儲存變更。**&#x200B;**
+1. 若要編輯現有的主題群組，請選取「主題群組」清單中「主題群組」旁的核取方塊，按一下畫面底部動作列中的&#x200B;**編輯**，然後在開啟的視窗中編輯詳細資訊。 按一下[儲存]儲存變更。****
+
+1. （選擇性）按一下主題群組清單右上角的&#x200B;**匯出**，將清單匯出為下列型別的檔案：
+
+   * CSV
+   * XLSX

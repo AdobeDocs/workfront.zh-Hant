@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1032'
+source-wordcount: '1036'
 ht-degree: 8%
 ---
 # 設定系統更新
@@ -73,13 +73,13 @@ ht-degree: 8%
   </tr> 
   <tr> 
    <td role="rowheader">[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p>
-   <p>[!UICONTROL 計畫]</p>
+   <td><p>[！UICONTROL標準]</p>
+   <p>[！UICONTROL計畫]</p>
    </td> 
   </tr>  
   <tr> 
    <td role="rowheader">存取層級設定</td> 
-   <td><p>[!UICONTROL 系統管理員]</p></td>
+   <td><p>[！UICONTROL系統管理員]</p></td>
   </tr> 
  </tbody> 
 </table>
@@ -135,17 +135,17 @@ Old:
 {{step-1-to-setup}}
 
 1. 在左側的面板中，按一下&#x200B;**[!UICONTROL 介面]**，然後按&#x200B;**[!UICONTROL 更新摘要]**。
-1. （選擇性）在&#x200B;**追蹤的欄位**&#x200B;索引標籤中，根據您要在更新摘要中追蹤的欄位型別，按一下下列其中一個子索引標籤：
+1. （選擇性）在&#x200B;**追蹤的欄位**&#x200B;標籤中，根據您要在更新摘要中追蹤的欄位型別，從下拉式選單的下列選項中選取：
 
+   * **所有欄位**：顯示內建和自訂欄位的清單。
    * **內建欄位**：顯示內建欄位清單。
    * **自訂欄位**：顯示自訂欄位清單。 您必須先建立自訂欄位，清單才能顯示這些欄位。
-   * **所有欄位**：顯示內建和自訂欄位的清單。
 
 1. 按一下&#x200B;**[!UICONTROL 新增欄位]**，然後從下拉式清單中選取您要追蹤的物件。
 
    手動選取欄位並非適用於具有「更新」區域的所有物件。
 
-   從欄位中選取下列物件：
+   下列物件的欄位中的Select：
 
    * 專案
    * 任務
@@ -161,8 +161,8 @@ Old:
    >
    >如果[!DNL Workfront]已在追蹤欄位，您無法從清單中再次新增該欄位。
 
-1. 新增所有您要[!DNL Workfront]追蹤的欄位後，請按一下[新增]。**&#x200B;**
-您新增的內建欄位會顯示在&#x200B;**[!UICONTROL 內建欄位]**&#x200B;子標籤下，而自訂欄位會顯示在&#x200B;**[!UICONTROL 自訂欄位]**&#x200B;子標籤下。
+1. 新增所有您要[!DNL Workfront]追蹤的欄位後，請按一下[新增]。****
+您新增的內建欄位會顯示在**[!UICONTROL 內建欄位]**&#x200B;子標籤下，而自訂欄位會顯示在&#x200B;**[!UICONTROL 自訂欄位]**子標籤下。
 **[!UICONTROL 所有欄位]**&#x200B;子標籤會顯示[!DNL Workfront]追蹤的內建和自訂欄位。
 
 ### 移除您不想要追蹤的欄位 {#remove-fields-you-don-t-want-tracked}
@@ -175,7 +175,7 @@ Old:
 
 1. 在&#x200B;**[!UICONTROL 追蹤的欄位]**&#x200B;標籤上，選取&#x200B;**[!UICONTROL 所有欄位]**&#x200B;子標籤。 目前追蹤的內建和自訂欄位都會顯示。
 
-1. 選取您要停止追蹤的欄位，然後按一下&#x200B;**[!UICONTROL 移除]**&#x200B;圖示![移除圖示](assets/remove-icon.png)。
+1. Select您要停止追蹤的欄位，然後按一下&#x200B;**[!UICONTROL 移除]**&#x200B;圖示![移除圖示](assets/remove-icon.png)。
 
 1. 在出現的&#x200B;**[!UICONTROL 移除欄位]**&#x200B;方塊中，按一下&#x200B;**[!UICONTROL 是，移除它]**&#x200B;以進行確認。
 
@@ -266,7 +266,7 @@ Old:
 
 1. 按一下&#x200B;**[!UICONTROL 動作]**&#x200B;標籤。
 
-1. 選取動作的核取方塊以啟用動作，或取消選取動作以停用動作。
+1. Select動作的核取方塊可啟用該動作，或取消選取該動作可將其停用。
 1. 按一下「**[!UICONTROL 儲存]**」。
 
    <span class="preview">已從預覽環境中移除&#x200B;**儲存**&#x200B;按鈕，且變更會自動儲存。</span>

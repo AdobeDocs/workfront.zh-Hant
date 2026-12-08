@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 4%
@@ -104,17 +104,17 @@ ht-degree: 4%
 
 1. 在&#x200B;**任務**&#x200B;欄位中，輸入您要指定做為前置任務的一個或多個任務的名稱，然後在它們出現在下拉式清單中時選取它們。
 
-1. 選取&#x200B;**相依性型別**。
+1. Select a **相依性型別**。
 
    如需詳細資訊，請參閱[任務相依性型別的概觀](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md)。
 
 1. 輸入&#x200B;**延遲**&#x200B;量。
 
-   如需詳細資訊，請參閱{&#x200B;0}延遲型別概觀[&#128279;](../../../manage-work/tasks/use-prdcssrs/lag-types.md)。
+   如需詳細資訊，請參閱{&#x200B;0}延遲型別概觀](../../../manage-work/tasks/use-prdcssrs/lag-types.md)。[
 
    ![新增前置任務對話方塊](assets/add-predecessor-dialog-box.png)
 
-1. 如果要強制兩個任務之間的前置任務關係，請選取&#x200B;**強制**&#x200B;核取方塊。
+1. 如果要強制兩個任務之間的前置任務關係，請Select **強制**&#x200B;核取方塊。
 
    如需詳細資訊，請參閱[強制執行前置任務](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md)。
 

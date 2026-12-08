@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 4%
+source-wordcount: '558'
+ht-degree: 5%
 ---
 # 編輯和建立風險類型
 
@@ -40,9 +40,11 @@ ht-degree: 4%
 
 <!--remove preview and production references-->
 
-<span class="preview">此頁面上的資訊是指尚未普遍提供的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案建立關聯，以在核准任何工作之前識別潛在障礙。
 
@@ -66,12 +68,12 @@ Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案�
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p>
-       <p>[!UICONTROL 計畫]</p></td>
+   <td><p>[！UICONTROL標準]</p>
+       <p>[！UICONTROL計畫]</p></td>
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td>[!UICONTROL 系統管理員]</td> 
+   <td>[！UICONTROL系統管理員]</td> 
   </tr> 
  </tbody> 
 </table>
@@ -105,8 +107,8 @@ Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案�
 {{step-1-to-setup}}
 
 1. 按一下&#x200B;**[!UICONTROL 風險型別]**。
-1. 選取您要編輯的風險型別。
-1. 按一下&#x200B;**[!UICONTROL 編輯]**&#x200B;圖示。
+1. Select您要編輯的風險型別。
+1. 按一下清單底部藍色列上的&#x200B;**[!UICONTROL 編輯]**&#x200B;圖示。
 
    [!UICONTROL **編輯風險型別**]&#x200B;方塊開啟。
 
@@ -124,32 +126,37 @@ Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案�
 
 1. （選擇性）若要刪除風險型別，請在清單中選取它，然後按一下&#x200B;[!UICONTROL **刪除**]&#x200B;圖示，再按一下&#x200B;[!UICONTROL **是，刪除**]。 風險型別已刪除，且無法復原。
 
-1. （選擇性）若要匯出風險型別清單，請按一下&#x200B;[!UICONTROL **匯出**]&#x200B;圖示。 您可以匯出為下列檔案型別：
+1. （選擇性）若要匯出風險型別清單，請按一下[匯出]。[!UICONTROL ****] 您可以匯出為下列檔案型別：
 
-   <!--* In the Production environment:-->
+* Excel (xlsx)
+* CSV
 
-   * PDF
-   * Excel
-   * Excel (xlsx)
-   * 頁籤分隔檔
-   * CSV
-
-   <!--
-    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+  <!--
+      * PDF
+      * Excel
+      * Tab Delimited
     -->
 
-   >[!TIP]
-   >
-   >   在生產環境中，您可以先選取有限的風險型別，然後匯出成較小的清單。
-   >
-   > <span class="preview">此功能已從預覽環境中移除。</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+
+  <!--
+    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
+    -->
+
+<!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### 建立風險型別 {#create-risk-types}
 
@@ -163,13 +170,11 @@ Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案�
 
    或
 
-   按一下風險型別清單左下角的&#x200B;[!UICONTROL **新增更多風險型別**]，以內嵌新增風險型別。
-
-   **新風險型別**&#x200B;方塊開啟。
+   按一下風險型別清單底部的&#x200B;[!UICONTROL **新列**]，以內嵌新增風險型別。
 
    ![新風險型別方塊](assets/new-risk-type-box.png)
 
-1. 為風險型別新增&#x200B;**[!UICONTROL Name]** （必要）和&#x200B;**[!UICONTROL Description]** （選用）。
+1. （視條件而定）如果您開啟&#x200B;**新風險型別**&#x200B;方塊，請為風險型別新增&#x200B;**[!UICONTROL 名稱]** （必要）和&#x200B;**[!UICONTROL 描述]** （選用）。
 
    **[!UICONTROL Name]**&#x200B;和&#x200B;**[!UICONTROL Description]**&#x200B;欄位有50個字元的字元限制。
 

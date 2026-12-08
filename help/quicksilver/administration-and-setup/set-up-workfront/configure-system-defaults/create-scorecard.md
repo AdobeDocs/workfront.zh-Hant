@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
+source-wordcount: '868'
 ht-degree: 2%
 ---
 # 建立計分卡
@@ -104,21 +104,21 @@ ht-degree: 2%
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">[!UICONTROL Question]</td> 
+      <td role="rowheader">[！UICONTROL Question]</td> 
       <td>輸入您要納入計分卡中的問題。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 點]</td> 
+      <td role="rowheader">[！UICONTROL點]</td> 
       <td>輸入此問題的最大可能分數。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 負點]</td> 
-      <td>選取此選項以指出[!DNL Workfront]應該從總可能點數中減去。 負分無法新增到計分卡的最大可能點數。</td> 
+      <td role="rowheader">[！UICONTROL負點]</td> 
+      <td>Select此選項表示[!DNL Workfront]應該從總可能點數中減去。 負分無法新增到計分卡的最大可能點數。</td> 
      </tr> 
      <tr> 
-      <td role="rowheader">[!UICONTROL 顯示型別]</td> 
-      <td>如果您想要在計分卡中顯示數值欄位，讓使用者可指定介於0到100之間的任何值，請選取<strong>[!UICONTROL Value(0-100)]</strong>。<p>或者，選取<strong>[!UICONTROL 下拉式清單]</strong>或<strong>[!UICONTROL 選項按鈕]</strong>，以建立使用者可使用該控制項指定的答案。 按一下<strong>[!UICONTROL 新增答案]</strong>，然後輸入此答案的<strong>[!UICONTROL 值]</strong> （以百分點為單位），以備回應完成。 如果您選擇100%，則會完全達到分配給此問題的點數。 如果您要指出此答案只包含分配給此問題的總點數的一部分，請選取較低的百分比值。 例如，如果您的問題值是10點，而您想要此答案攜帶其中5點，請為您的值選擇50%。</p>
-      <p>如果您要指出此答案為預設答案，請選取<strong>[!UICONTROL 預設值]</strong>。</strong></p>
+      <td role="rowheader">[！UICONTROL顯示型別]</td> 
+      <td>如果您想要在計分卡中顯示數值欄位，而使用者可在其中指定任何介於0到100之間的值，則Select <strong>[！UICONTROL Value(0-100)]</strong>。<p>或者，選取<strong>[！UICONTROL下拉式清單]</strong>或<strong>[！UICONTROL選項按鈕]</strong>，以建立使用者可使用該控制項指定的答案。 按一下<strong>[！UICONTROL新增答案]</strong>，然後輸入此答案的<strong>[！UICONTROL值]</strong> （以百分點為單位），以備回應完成。 如果您選擇100%，則會完全達到分配給此問題的點數。 如果您要指出此答案只包含分配給此問題的總點數的一部分，請選取較低的百分比值。 例如，如果您的問題值是10點，而您想要此答案攜帶其中5點，請為您的值選擇50%。</p>
+      <p>如果您要指出此答案為預設答案，則Select <strong>[！UICONTROL預設值]</strong>。</strong></p>
      </tr> 
     </tbody> 
    </table>
@@ -145,7 +145,7 @@ ht-degree: 2%
 {{step-1-to-setup}}
 
 1. 按一下左側面板中的&#x200B;**[!UICONTROL 計分卡]**。
-1. 在清單中選取計分卡，然後按一下計分卡清單<span class="preview">頂端的&#x200B;**複製**&#x200B;或清單</span>底部的&#x200B;**複製** ![複製計分卡圖示](assets/copy-scorecard-icon.png)。
+1. 在清單中Select計分卡，然後按一下計分卡清單<span class="preview">頂端的&#x200B;**複製**&#x200B;或清單底部的&#x200B;**複製** ![複製計分卡圖示](assets/copy-scorecard-icon.png)</span>。
 
    **複製**&#x200B;計分卡方塊開啟。
 
@@ -164,6 +164,7 @@ ht-degree: 2%
 1. 按一下「**儲存**」。
 
    這會建立新的計分卡，其資訊與原始計分卡相同。 專案經理現在可以將它附加至其專案業務案例中。
+1. （可選）按一下[匯出&#x200B;****]，然後選擇[2}CSV **]或[4}XLSX**]，將計分卡清單匯出至逗號分隔或Excel檔案。****
 
 ## 將計分卡套用至專案
 
