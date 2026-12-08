@@ -68,12 +68,12 @@ Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案�
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[！UICONTROL標準]</p>
-       <p>[！UICONTROL計畫]</p></td>
+   <td><p>[!UICONTROL 標準]</p>
+       <p>[!UICONTROL 計畫]</p></td>
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td>[！UICONTROL系統管理員]</td> 
+   <td>[!UICONTROL 系統管理員]</td> 
   </tr> 
  </tbody> 
 </table>
@@ -126,7 +126,7 @@ Adobe Workfront有許多預設風險型別，您可以在計畫階段與專案�
 
 1. （選擇性）若要刪除風險型別，請在清單中選取它，然後按一下&#x200B;[!UICONTROL **刪除**]&#x200B;圖示，再按一下&#x200B;[!UICONTROL **是，刪除**]。 風險型別已刪除，且無法復原。
 
-1. （選擇性）若要匯出風險型別清單，請按一下[匯出]。[!UICONTROL ****] 您可以匯出為下列檔案型別：
+1. （選擇性）若要匯出風險型別清單，請按一下[匯出]。[!UICONTROL **&#x200B;**] 您可以匯出為下列檔案型別：
 
 * Excel (xlsx)
 * CSV
