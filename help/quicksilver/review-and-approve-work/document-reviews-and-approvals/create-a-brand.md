@@ -31,9 +31,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '627'
+source-wordcount: '623'
 ht-degree: 3%
 ---
 # 為AI檢閱者建立和管理品牌
@@ -79,7 +79,7 @@ AI稽核者在稽核程式期間使用品牌指南來評估內容。 您可以�
 * 您的組織必須有GenStudio Foundation。
   * Workfront中的AI檢閱者提供GenStudio Foundation中可用於資產檢閱和核准工作流程的功能。 您不需要直接存取GenStudio Foundation即可完成工作。 您透過AI Reviewer存取GenStudio Foundation功能須遵守Workfront合約的條款。
 * Adobe必須有已簽署的Adobe Gen AI合約檔案。
-如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement)。
+如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 
 ## 先決條件
@@ -94,10 +94,10 @@ AI稽核者在稽核程式期間使用品牌指南來評估內容。 您可以�
 1. 在左側面板中，移至&#x200B;**檢閱和核准** > **品牌**。
 1. 按一下熒幕右上角的&#x200B;**新增品牌**。
 1. 為品牌命名。
-1. 按一下&#x200B;**上傳PDF**&#x200B;以上傳品牌檔案。
+1. 按一下&#x200B;**上傳PDF**以上傳品牌檔案。
    ![上傳品牌PDF](assets/upload-PDF.png)
 1. 按一下「**繼續**」。
-1. 上傳一或多個包含品牌准則的PDF檔案，然後按一下[新增品牌]。**&#x200B;**
+1. 上傳一或多個包含品牌准則的PDF檔案，然後按一下[新增品牌]。****
 1. 上傳檔案後，請檢閱擷取的品牌元素，以確保其符合您的品牌方針。
 
    >[!IMPORTANT]
@@ -151,7 +151,7 @@ AI稽核者在稽核程式期間使用品牌指南來評估內容。 您可以�
 
 ## 撰寫品牌指引的最佳作法
 
-在撰寫准則之前，請檢閱[&#x200B; AI檢閱者評估的內容](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md#what-ai-reviewer-evaluates)中的影像和品牌語音准則型別。 這些評估區域以外的准則將不會評分。
+在撰寫准則之前，請檢閱[ AI檢閱者評估的內容](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/wf-ai-reviewer.md#what-ai-reviewer-evaluates)中的影像和品牌語音准則型別。 這些評估區域以外的准則將不會評分。
 
 *  撰寫描述可測量標準的品牌指導方針。 AI檢閱者會逐字面上的評估內容，因此客觀規則會產生比主觀規則更一致的分數。
 
