@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
+source-wordcount: '1781'
 ht-degree: 2%
-
 ---
-
 # 複製和複製任務
 
 您可以將一個專案中的任務複製到另一個專案，也可以複製同一專案中的任務。
@@ -119,13 +117,13 @@ Old:
 * 將任務從一個專案複製到另一個專案時，可能會重新計算任務日期。 重新計算將考慮新專案使用的排程和專案的「排程起始日期」資訊。
 * 自訂表單會與任務一起複製。 只有在複製任務時您選擇複製自訂資料時，自訂欄位中的資訊才會傳輸到複製的任務。
 * 在復製程式進行期間，您可以選取將某些與工作相關的專案複製到複製的工作。 但是，依預設，下列物件不會轉移到複製的任務：
-   * 問題
-   * 記錄時數
-   * 使用者註解<!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * 問題
+  * 記錄時數
+  * 使用者註解<!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * 依預設，下列專案會移至複製的工作：
 
-   * 里程碑會傳輸到複製的任務並從原始任務中移除。
-   * 子任務會轉移至新任務。
+  * 里程碑會傳輸到複製的任務並從原始任務中移除。
+  * 子任務會轉移至新任務。
 
 * 您可以一次複製一個任務，也可以在編輯清單中的任務時一次複製多個任務。
 
@@ -150,7 +148,7 @@ Old:
    >
    >只有在自動儲存變更時，您才能複製清單中的任務。 如需有關編輯任務時儲存選項的資訊，請參閱[在清單中編輯任務](../../../manage-work/tasks/manage-tasks/edit-tasks-in-a-list.md)。
 
-1. 選取要複製的一個或多個任務，然後執行下列任一項作業：
+1. Select您要複製的一項或多項工作，並執行下列任一項工作：
 
    * 按一下工作清單頂端的&#x200B;**更多功能表**，然後按一下&#x200B;**複製到**。
    * 以滑鼠右鍵按一下選取的工作，然後按一下&#x200B;**複製到**。
@@ -184,7 +182,7 @@ Old:
    >
    >![在多個任務方塊中複製任務](assets/copy-task-multiple-tasks-box-with-list-of-task-names-nwe-350x130.png)
 
-1. 在&#x200B;**選取目的地專案**&#x200B;欄位中，輸入您要複製任務的&#x200B;**目的地專案**&#x200B;的名稱。
+1. 在&#x200B;**Select目的地專案**&#x200B;欄位中，輸入您要複製任務的&#x200B;**目的地專案**&#x200B;的名稱。
 
    >[!TIP]
    >
@@ -207,7 +205,7 @@ Old:
 
    >[!TIP]
    >
-   >選取，然後取消選取&#x200B;**全選**，取消選取所有選項。
+   >選取，然後取消選取&#x200B;**Select全部**，取消選取所有選項。
 
    取消選取下列選項，不將它們轉移到複製的工作。 下表說明取消選取選項時會發生什麼情況：
 
@@ -262,22 +260,22 @@ Old:
     </tbody> 
    </table>
 
-1. （選擇性）按一下左側面板中的&#x200B;**選取父系**，然後在目的地專案中選取您想要成為所複製任務之父系的任務。
+1. （選擇性）按一下左側面板中的&#x200B;**Select Parent**，然後在目的地專案中選取您要成為所複製任務之父系的任務。
 
    >[!TIP]
    >
    >選取複製清單中的多個任務時，所有選取的任務都會成為選取父級的子項。
 
-   執行下列任一項作業來選取父系：
+   執行下列任一項作業，為父級Select：
 
    * 在任務清單中，選取專案計畫中的父項之一。
    * 按一下搜尋圖示![搜尋圖示](assets/search-icon.png)並按名稱搜尋父系任務。
 
    任務會顯示在清單中。
 
-   ![移動具有搜尋功能的任務時選取父系任務](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   使用搜尋功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移動任務時，Select父系任務
 
-1. 找到父項後，選取該父項的圓鈕。
+1. 找到父系後，Select該選項按鈕。
 
    如果您未選取父系任務，任務會作為主要任務而非子任務複製，並放置在目標專案上任務清單的末尾。
 
@@ -286,7 +284,7 @@ Old:
    或
 
    當您在清單中選取多個任務時，請按一下&#x200B;**複製任務**。
-複製的任務現在位於指定的專案上，且為所選父系任務的子任務，或專案上的最後一個任務。
+   複製的任務現在位於指定的專案上，且為所選父系任務的子任務，或專案上的最後一個任務。
 
 ## 複製任務
 
@@ -302,14 +300,14 @@ Old:
 * 您無法選取哪些資訊會複製到新任務。 根據預設，幾乎所有來自原始任務的資訊都會轉移到複製任務，包括父項關係。
 * 下列專案未轉移到新任務：
 
-   * 記錄時數
-   * 附註
-   * 問題
-   * 只有同一組複製任務中的前置任務會與其後續任務一起複製。
+  * 記錄時數
+  * 附註
+  * 問題
+  * 只有同一組複製任務中的前置任務會與其後續任務一起複製。
 
-     **範例**
+    **範例**
 
-     例如，如果您同時複製任務2及其前置任務任務1，則會有任務2的副本和任務1的副本。 任務1的副本將是任務2的副本的前置任務。 但如果您只複製任務2而沒有複製其前置任務，則其副本將沒有前置任務。
+    例如，如果您同時複製任務2及其前置任務任務1，則會有任務2的副本和任務1的副本。 任務1的副本將是任務2的副本的前置任務。 但如果您只複製任務2而沒有複製其前置任務，則其副本將沒有前置任務。
 
 * 當您複製父任務時，即使未選取子任務，也會複製所有子任務。
 * 您可以同時複製一或多個工作。
@@ -330,10 +328,10 @@ Old:
 
    * （視條件而定）按一下&#x200B;**計畫模式**&#x200B;圖示![清單模式或儲存模式小型圖示](assets/qs-list-mode-or-save-mode-icon-small.png) > **手動儲存** > **標準**&#x200B;或&#x200B;**時間表計畫**，然後執行下列動作：
 
-      1. 選取要複製的一個或多個任務，然後按一下[複製]。**&#x200B;**
-      1. （選擇性）按一下&#x200B;**還原**&#x200B;以迴轉您的變更，並且不複製工作。
-      1. （選擇性和條件性）如果您先前已按一下&#x200B;**復原**，請按一下&#x200B;**重做**&#x200B;以保留變更並複製工作。
+     1. Select您要複製的一個或多個任務，然後按一下&#x200B;**複製**。
+     1. （選擇性）按一下&#x200B;**還原**&#x200B;以迴轉您的變更，並且不複製工作。
+     1. （選擇性和條件性）如果您先前已按一下&#x200B;**復原**，請按一下&#x200B;**重做**&#x200B;以保留變更並複製工作。
 
-      1. 按一下[儲存]儲存變更。**&#x200B;**
+     1. 按一下[儲存]儲存變更。**&#x200B;**
 
-         任務會重複，並新增到與原始任務相同的專案。
+        任務會重複，並新增到與原始任務相同的專案。
