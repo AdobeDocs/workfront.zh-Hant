@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 0%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Adobe雲端儲存空間概覽
 
@@ -111,7 +111,24 @@ Workfront物件包括投資組合、方案、專案、範本、任務和問題�
 
 ### 移動、複製和轉換物件
 
-在大多數案例中，您可以在類似儲存模式之間移動、複製和轉換Workfront物件。 例如，您可以將任務從一個Adobe雲端儲存空間專案移動至另一個Adobe雲端儲存空間專案。
+您可以在Adobe雲端儲存空間與舊版Workfront儲存空間之間移動、複製和轉換物件，但有一些限制。
+
+### 移動和複製物件
+
+下表顯示您可以根據Workfront物件的儲存模型，移動或複製物件的位置：
+
+| From | 到 | 任務、子任務、問題和範本任務 | 專案與方案 |
+|---|---|---|---|
+| 舊版 Workfront 儲存空間 | 舊版 Workfront 儲存空間 | 是 | 是 |
+| Adobe 雲端儲存空間 | Adobe 雲端儲存空間 | 是 | 是 |
+| 舊版 Workfront 儲存空間 | Adobe 雲端儲存空間 | 是 | 無 |
+| Adobe 雲端儲存空間 | 舊版 Workfront 儲存空間 | 無 | 無 |
+
+>[!NOTE]
+>
+>將舊版Workfront儲存物件移動或複製到Adobe雲端儲存空間時，其檔案、檔案資料夾、校樣和核准工作流程會保留在原始專案或範本上。 如需詳細資訊，請參閱[Adobe雲端儲存空間的不同之處](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+### 轉換物件
 
 在三種特定情況下，您可以將舊版Workfront儲存體物件轉換為Adobe雲端儲存體：
 
@@ -121,7 +138,8 @@ Workfront物件包括投資組合、方案、專案、範本、任務和問題�
 
 在轉換期間，檔案和檔案資料夾不會從舊版Workfront儲存空間移至Adobe雲端儲存空間。
 
-如需詳細資訊，請參閱[在Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/workfront-storage.md)上移至Workfront中的[物件可攜性](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)。
+如需詳細資訊，請參閱[將舊物件轉換成Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)。
+
 
 ## 啟用Adobe雲端儲存空間
 

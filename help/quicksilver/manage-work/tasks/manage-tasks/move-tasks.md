@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # 移動任務
@@ -143,9 +143,20 @@ Old:
 
   * 里程碑
 
-* 當您的組織同時使用舊版Workfront和Adobe雲端儲存空間時，您無法在使用不同儲存空間型別的專案之間移動任務。
+* 當您的組織同時使用舊版Workfront儲存空間和Adobe雲端儲存空間時，您可以在使用相同儲存模式的專案之間移動任務。 您也可以將任務從舊版Workfront儲存空間專案移動到Adobe雲端儲存空間專案。 您無法將任務從Adobe雲端儲存空間專案移動至舊版Workfront儲存空間專案。
 
-  如需詳細資訊，請參閱[專案和相關物件的檔案管理概觀](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  如需詳細資訊，請參閱[Adobe雲端儲存空間的不同之處](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* 將任務從舊版Workfront儲存體專案移至Adobe雲端儲存體專案時：
+
+  * 子任務和問題會隨任務移動。
+  * 檔案、檔案資料夾、校樣和核准工作流程會保留在原始專案上。
+  * 已移除工作核准和解析物件連結。
+  * 註釋上的檔案附件會被移除。
+
+  如果名稱不遵循Workfront雲端儲存空間命名規則，Adobe會自動重新命名任務及其子任務。
+
+  如需詳細資訊，請參閱[Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)的不同之處[物件命名規則](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 移動清單中的任務
 
@@ -167,7 +178,7 @@ Old:
 
    * 按一下工作清單頂端的&#x200B;**更多**&#x200B;功能表![更多圖示](assets/main-more-icon.png)，然後按一下&#x200B;**移至**。
    * 以滑鼠右鍵按一下選取的工作，然後按一下&#x200B;**移至**。
-   * 選取一個任務時，按一下清單中任務名稱旁的工作清單![&#128279;](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;功能表更多圖示，然後按一下&#x200B;**移至**。
+   * 選取一個任務時，按一下清單中任務名稱旁的工作清單](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;功能表![更多圖示，然後按一下&#x200B;**移至**。
 
    顯示&#x200B;**移動工作**&#x200B;方塊。
 
@@ -246,7 +257,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">核准流程</td> 
-      <td>所有核准流程都會從任務中移除。</td> 
+      <td><p>所有核准流程都會從任務中移除。</p>
+      <p>將任務從舊版Workfront儲存專案移動到Adobe雲端儲存專案時，此選項會取消選取且無法使用。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">進度</td> 
@@ -266,6 +278,8 @@ Old:
       <p>注意：如果您選擇不將檔案隨任務移動，檔案將被刪除並放入資源回收筒30天。 管理員可以還原它們，它們將在移動的任務上還原。 </p>
 
    <p>如果任務在移動後刪除，則恢復的檔案將放置在恢復檔案的管理員使用者頁面的「檔案」區域中。</p>
+
+   <p>將任務從舊版Workfront儲存專案移動到Adobe雲端儲存專案時，此選項會取消選取且無法使用。 檔案會保留在原始專案上。</p>
 
    </td> 
      </tr> 
@@ -299,7 +313,7 @@ Old:
 
    任務會顯示在清單中。
 
-   使用搜尋功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移動任務時，Select父系任務
+   使用搜尋功能](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移動任務時，![Select父系任務
 
    >[!NOTE]
    >
