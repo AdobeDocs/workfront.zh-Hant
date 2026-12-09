@@ -178,7 +178,7 @@ Old:
 
    * 按一下工作清單頂端的&#x200B;**更多**&#x200B;功能表![更多圖示](assets/main-more-icon.png)，然後按一下&#x200B;**移至**。
    * 以滑鼠右鍵按一下選取的工作，然後按一下&#x200B;**移至**。
-   * 選取一個任務時，按一下清單中任務名稱旁的工作清單](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;功能表![更多圖示，然後按一下&#x200B;**移至**。
+   * 選取一個任務時，按一下清單中任務名稱旁的工作清單![&#128279;](assets/more-icon-task-list.png)上的&#x200B;**更多**&#x200B;功能表更多圖示，然後按一下&#x200B;**移至**。
 
    顯示&#x200B;**移動工作**&#x200B;方塊。
 
@@ -313,7 +313,7 @@ Old:
 
    任務會顯示在清單中。
 
-   使用搜尋功能](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移動任務時，![Select父系任務
+   使用搜尋功能![&#128279;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)移動任務時，Select父系任務
 
    >[!NOTE]
    >
