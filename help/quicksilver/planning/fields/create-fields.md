@@ -6,7 +6,7 @@ role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
 exl-id: 7e2bb0ee-5f25-4307-9fec-876590c0ae1a
-last-update: 2026-04-01T18:23:03.000Z
+last-update: '2026-04-01T18:23:03.000Z'
 git-commit-file: c04fc32836179ccbd80a7de3978493caf8ba8670
 TQID: 'https://experienceleague.adobe.com/S5Cb-wdfeCKuogJgIlfVZ-J3rUn0ca0NG1-SSD2SPJA'
 product_v2:
@@ -17,13 +17,9 @@ feature_v2:
     internal-label: Administration
   - id: f48b5020-b9cd-4d99-bc6e-42c35e90c1f8
     internal-label: Integrations
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
 subfeature_v2:
   - id: e147ce9d-7675-49bd-8a32-44f27d865560
     internal-label: Get started
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -32,13 +28,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '6327'
+source-wordcount: '6329'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=zh-Hant ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -72,7 +68,7 @@ Do we need this for FORMULAS: when we release permissions to RECORDS and we rele
 * [使用Excel或CSV檔案匯入記錄型別](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [透過匯入現有Workfront欄位的副本](#create-fields-by-importing-them-from-workfront)
 
-如需Workfront Planning欄位的詳細資訊，請參閱[欄位概觀](/help/quicksilver/planning/fields/fields-overview.md)。
+如需Workfront Planning欄位的詳細資訊，請參閱[Workfront Planning欄位概觀](/help/quicksilver/planning/fields/fields-overview.md)。
 
 ## 存取權要求
 
@@ -722,7 +718,7 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
      >
      >如果公式的結果不符合所選的格式，則欄位將顯示錯誤訊息。
 
-1. &#x200B;
+1. 
    * 更新&#x200B;**欄位存取**&#x200B;欄位，以指示您希望其他使用者擁有此欄位的許可權。
 
 1. 按一下「**建立**」。

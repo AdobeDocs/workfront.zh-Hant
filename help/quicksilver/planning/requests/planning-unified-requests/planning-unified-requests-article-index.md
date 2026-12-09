@@ -5,7 +5,13 @@ author: Alina
 feature: Workfront Planning
 role: User
 recommendations: noDisplay, noCatalog
-source-git-commit: 8ad0daeaea046ae28af2ffe62750c43743b76679
+feature_v2:
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '168'
 ht-degree: 0%
