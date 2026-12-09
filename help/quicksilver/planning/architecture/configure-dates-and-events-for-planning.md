@@ -84,17 +84,17 @@ ht-degree: 2%
   </tr>
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[！UICONTROL Workflow Standard] （如果購買了Workflow套件）</p>
+   <td><p>[!UICONTROL Workflow Standard] （如果購買了Workflow套件）</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront Planning] 授權</td> 
-   <td><p>[！UICONTROL規劃標準]</p>
+   <td><p>[!UICONTROL 規劃標準]</p>
        <p></p></td>
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td>[！UICONTROL系統管理員]</td> 
+   <td>[!UICONTROL 系統管理員]</td> 
   </tr> 
  </tbody> 
 </table>
