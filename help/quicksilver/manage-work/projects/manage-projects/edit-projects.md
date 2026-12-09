@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4b5e1563a302c9b7f75e5df085d5c6c4c947db8e
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '8244'
+source-wordcount: '8298'
 ht-degree: 1%
 ---
 # 編輯專案
@@ -188,9 +188,9 @@ Old:
       * [管理專案財務區域的資訊](../../../manage-work/projects/project-finances/manage-project-finance-area.md)
 
    1. （選擇性）若要附加自訂表單，請在&#x200B;**新增自訂表單**&#x200B;欄位中開始輸入表單的名稱，然後在清單中顯示時選取它，然後按一下&#x200B;**儲存變更**。
-   1. （選擇性）按一下&#x200B;**匯出**&#x200B;圖示![匯出圖示](assets/export.png)，將概述和自訂表單資訊匯出至PDF檔案，然後按一下&#x200B;**匯出**。 從下列選項中選取：
+   1. （選擇性）按一下&#x200B;**匯出**&#x200B;圖示![匯出圖示](assets/export.png)，將概述和自訂表單資訊匯出至PDF檔案，然後按一下&#x200B;**匯出**。 Select，可從下列網址取得：
 
-      * 全選（至少附加一個自訂表單時顯示）
+      * 全部Select （僅在至少附加一個自訂表單時顯示）
       * 概觀
       * 一或多個自訂表單的名稱
 
@@ -268,7 +268,7 @@ Old:
       </tr> 
       <tr> 
          <td role="rowheader"><strong>狀態</strong> </td> 
-         <td> <p>選取專案狀態。 您無法在所有任務和問題完成之前將專案標籤為完成。 如需有關專案狀態的資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/project-statuses.md" class="MCXref xref">存取系統專案狀態清單</a></p> </td> 
+         <td> <p>Select專案狀態。 您無法在所有任務和問題完成之前將專案標籤為完成。 如需有關專案狀態的資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/project-statuses.md" class="MCXref xref">存取系統專案狀態清單</a></p> </td> 
       </tr> 
       <tr> 
          <td role="rowheader"><strong>優先順序</strong> </td> 
@@ -280,7 +280,7 @@ Old:
       </tr> 
       <tr> 
          <td role="rowheader"><strong>狀態型別</strong> </td> 
-         <td> <p>在下列條件型別之間選取： 
+         <td> <p>Select介於下列條件型別之間： 
          <ul> 
          <li><strong>手動：</strong>專案擁有者手動設定專案的條件。</li> 
          <li><strong>進度狀態：</strong> Workfront會根據關鍵路徑上工作的進度狀態，自動設定條件。 如需瞭解進度狀態的詳細資訊，請參閱<a href="../../../manage-work/tasks/task-information/task-progress-status.md" class="MCXref xref">任務進度狀態概觀</a>。</li> 
@@ -288,7 +288,7 @@ Old:
       </tr> 
       <tr> 
          <td role="rowheader"><strong>條件</strong> </td> 
-         <td> <p> <p>（只有在您為<strong>條件型別</strong>選取<strong>手動</strong>後才會顯示）：選取條件以指示專案進行方式。 </p> <p>如需如何自動或手動設定專案條件的詳細資訊，請參閱<a href="../../../manage-work/projects/manage-projects/project-condition-and-condition-type.md" class="MCXref xref">專案條件和條件型別概觀</a></p> </p> </td> 
+         <td> <p> <p>（在您為<strong>條件型別</strong>選取<strong>手動</strong>後才會顯示）： Select為條件，可指示專案進行方式。 </p> <p>如需如何自動或手動設定專案條件的詳細資訊，請參閱<a href="../../../manage-work/projects/manage-projects/project-condition-and-condition-type.md" class="MCXref xref">專案條件和條件型別概觀</a></p> </p> </td> 
       </tr> 
       <tr> 
          <td role="rowheader"><strong>排程模式</strong> </td> 
@@ -312,7 +312,7 @@ Old:
       <p><b>附註</b></p>
       <ul>
       <li>您必須擁有投資組合的管理許可權，才能在專案中新增或移除投資組合。</li>
-      <li>當您的組織同時使用舊版Workfront和Adobe雲端儲存空間時，您無法在使用不同儲存空間型別的專案之間複製任務。 </li>
+      <li>當您的組織同時使用舊版Workfront儲存空間和Adobe雲端儲存空間時，您可以在使用相同儲存模式的專案之間移動或複製任務。 您也可以將任務從舊版Workfront儲存空間專案移動或複製到Adobe雲端儲存空間專案。 您無法將任務從Adobe雲端儲存空間專案移動或複製到舊版Workfront儲存空間專案。 如需詳細資訊，請參閱<a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md">Adobe雲端儲存空間的不同之處</a>中的<a href="/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability">物件可攜性</a>。</li>
       <li>您無法將舊版儲存空間專案移至Adobe雲端儲存空間產品組合或方案，或將Adobe雲端儲存空間專案移至舊版產品組合或方案。</li>
       </ul> <p>您的Workfront執行個體可能沒有這兩種型別的檔案儲存。</p>
       如需詳細資訊，請參閱<a href="/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md">專案和相關物件的檔案管理概觀</a>。 
@@ -454,7 +454,7 @@ Old:
     <tbody> 
      <tr>
       <td><strong>使用系統中的生效日期匯率</strong></td>
-      <td><p>選取此選項可一律使用系統層次日期有效匯率，並防止專案上的匯率覆寫。</p><p>如需有關匯率的詳細資訊，請參閱<a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">設定匯率</a>。 </p></td> 
+      <td><p>Select此選項可一律使用系統層級的日期有效匯率，並防止專案上的匯率覆寫。</p><p>如需有關匯率的詳細資訊，請參閱<a href="../../../administration-and-setup/manage-workfront/exchange-rates/set-up-exchange-rates.md" class="MCXref xref">設定匯率</a>。 </p></td> 
      </tr>
      <tr><td><strong>匯率日期</strong></td>
      <td><p>當您選取使用系統中日期有效匯率的選項時，您也必須選取日期。 此日期用於定義計畫成本與收入的匯率。</p><p>例如，如果「匯率日期」是2月12日，Workfront會使用2月12日的系統層級匯率進行計畫成本與收入幣別轉換，即使計畫工作在其他日期發生。</p><p>對於實際成本與收入，會使用記錄時數之日期的匯率。</p></td>
@@ -473,12 +473,12 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader"><strong>績效指數方法</strong> </td> 
-      <td> <p>選取<b>以小時為基礎</b>或<b>以成本為基礎</b>，以指出專案的實獲值量度（例如成本績效指數或預估實際成本）是否使用小時或成本計算。 </p> <p>如需有關績效指數方法的詳細資訊，請參閱<a href="../../../manage-work/projects/project-finances/set-pim.md" class="MCXref xref">設定績效指數方法(PIM)</a>。 </p> <p>您的Workfront管理員<span>或群組管理員</span>會為您的系統或群組選取預設的效能索引方法設定。 如需有關設定專案預設值的資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">設定全系統的專案偏好設定</a>。</p> </td> 
+      <td> <p>Select <b>以小時為基礎</b>，或<b>以成本為基礎</b>，以指出專案的收益值量度（例如成本績效指數或預估實際成本）是否使用小時或成本計算。 </p> <p>如需有關績效指數方法的詳細資訊，請參閱<a href="../../../manage-work/projects/project-finances/set-pim.md" class="MCXref xref">設定績效指數方法(PIM)</a>。 </p> <p>您的Workfront管理員<span>或群組管理員</span>會為您的系統或群組選取預設的效能索引方法設定。 如需有關設定專案預設值的資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">設定全系統的專案偏好設定</a>。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>預估完成時間</strong> </td> 
       <td> <p> <p>指定Workfront應如何計算預估完成成本(EAC)。 </p>
-      從下列選項中選取： 
+      從下列選項選取Select： 
       <ul><li><b>在專案層級上計算</b></li>
       <li><b>從任務/子任務彙總</b></li> </ul>
       <p>如需完工估算如何計算的詳細資訊，請參閱<a href="../../../manage-work/projects/project-finances/calculate-eac.md" class="MCXref xref">完工估算計算(EAC)</a>。</p> <p>您的Workfront或群組管理員會為您的系統或群組選取預設的預估完成時間設定。 如需有關設定專案預設值的資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">設定全系統的專案偏好設定</a>。</p> </p> </td> 
@@ -523,11 +523,11 @@ Old:
       <tbody> 
       <tr> 
       <td role="rowheader"><strong>里程碑路徑</strong> </td> 
-       <td> <p>選取專案的里程碑路徑。 只有作用中的里程碑路徑會顯示在清單中。</p> <p>如需里程碑路徑的詳細資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md" class="MCXref xref">建立里程碑路徑</a>。</p> </td> 
+       <td> <p>Select專案的里程碑路徑。 只有作用中的里程碑路徑會顯示在清單中。</p> <p>如需里程碑路徑的詳細資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-milestone-path.md" class="MCXref xref">建立里程碑路徑</a>。</p> </td> 
       </tr> 
       <tr> 
       <td role="rowheader"><strong>完成模式</strong> </td> 
-      <td> <p>控制如何將專案標示為完成。 從下列選項中選取： 
+      <td> <p>控制如何將專案標示為完成。 從下列選項選取Select： 
        <ul> 
        <li><p><strong>自動</strong>：當所有任務和問題都完成時，專案會標示為完成。</p><p>專案狀態只有在任務完成時專案狀態為目前時，才會自動變更為完成。 </p></li> 
        <li><strong>手動</strong>：您必須在所有任務和問題都完成時，手動選取專案的完成狀態。</li> 
@@ -535,7 +535,7 @@ Old:
        </tr> 
        <tr> 
        <td role="rowheader"><strong>摘要完成模式</strong></td> 
-       <td> <p>控制如何將父系任務標示為完成。 從下列選項中選取： 
+       <td> <p>控制如何將父系任務標示為完成。 從下列選項選取Select： 
        <ul> 
        <li><strong>自動</strong>：父系任務標示為「完成」，而且當子系任務完成且子系完成百分比更新時，父系任務會自動更新完成百分比。 </li> 
        <li><strong>手動</strong>：您必須手動更新完成百分比和父系任務的狀態，而不考慮對子系任務所做的變更。 這可讓您標籤已完成父系任務，即使子任務未完成。 </li> 
@@ -547,16 +547,16 @@ Old:
        <ul> 
        <li>更新任務日期</li> 
        <li>變更任務的前置任務關係</li> 
-       <li><p>除了變更任務限制或期間型別外，變更父子關係、新增或移除工作分派。</p><p>任務更新時，其父物件（父任務或專案）會在「更新型別」所指示的時間更新。 </p><p>如果在選取「自動與變更時」或「僅變更」更新型別時，父物件未在變更後立即更新，請重新整理頁面</p><p>從下列選項中選取： </p><p>- <strong>自動與開啟變更</strong> （預設設定）：每次在專案中或專案所依存的其他專案中發生變更時，專案時間表都會更新（開啟變更）。 專案時間表也會每晚更新（自動）。</p><p>這是此欄位的建議設定，因為它可確保專案隨時保持最新。</p><p>當您對觸發時間表重新計算的任務或專案執行動作時，所有可用日期會立即顯示，讓您繼續工作。 在具有100個以上任務的專案中，需要更長重新計算的日期會短暫顯示為問號（1到5秒之間，大型專案最多會顯示一分鐘）。 這表示重新計算尚未完成，日期可能會變更。</p><p>- <strong>僅變更</strong>：每次專案或專案所依存的其他專案發生變更時，專案時間表都會更新。 如果變更很少發生在專案或時間表所依賴的其他專案中，您可能會想要選取此選項。</p><p>- <strong>僅限自動</strong>：專案時間表每晚都會更新；變更後時間表不會立即更新。</p><p>如果每天在專案或時間表相依的其他專案中發生許多變更，您可能會想要選取此選項。 但是，請注意，您選擇了此設定，因為專案不會在進行變更的同時更新。</p><p>- <strong>僅手動</strong>：專案時間表只有在您選取「重新計算時間表」選項時才會更新。 如需手動重新計算專案時間表的相關資訊，請參閱<a href="../../../manage-work/projects/manage-projects/recalculate-project-timeline.md" class="MCXref xref">重新計算專案時間表</a>。 </p><p>如果您一次對專案進行許多變更，且希望在所有變更完成後（而不是在每次個別變更後）重新計算時間表，則可能需要選取此選項。</p></li> 
+       <li><p>除了變更任務限制或期間型別外，變更父子關係、新增或移除工作分派。</p><p>任務更新時，其父物件（父任務或專案）會在「更新型別」所指示的時間更新。 </p><p>如果在選取「自動與變更時」或「僅變更」更新型別時，父物件未在變更後立即更新，請重新整理頁面</p><p>從下列選項選取Select： </p><p>- <strong>自動與開啟變更</strong> （預設設定）：每次在專案中或專案所依存的其他專案中發生變更時，專案時間表都會更新（開啟變更）。 專案時間表也會每晚更新（自動）。</p><p>這是此欄位的建議設定，因為它可確保專案隨時保持最新。</p><p>當您對觸發時間表重新計算的任務或專案執行動作時，所有可用日期會立即顯示，讓您繼續工作。 在具有100個以上任務的專案中，需要更長重新計算的日期會短暫顯示為問號（1到5秒之間，大型專案最多會顯示一分鐘）。 這表示重新計算尚未完成，日期可能會變更。</p><p>- <strong>僅變更</strong>：每次專案或專案所依存的其他專案發生變更時，專案時間表都會更新。 如果變更很少發生在專案或時間表所依賴的其他專案中，您可能會想要選取此選項。</p><p>- <strong>僅限自動</strong>：專案時間表每晚都會更新；變更後時間表不會立即更新。</p><p>如果每天在專案或時間表相依的其他專案中發生許多變更，您可能會想要選取此選項。 但是，請注意，您選擇了此設定，因為專案不會在進行變更的同時更新。</p><p>- <strong>僅手動</strong>：專案時間表只有在您選取「重新計算時間表」選項時才會更新。 如需手動重新計算專案時間表的相關資訊，請參閱<a href="../../../manage-work/projects/manage-projects/recalculate-project-timeline.md" class="MCXref xref">重新計算專案時間表</a>。 </p><p>如果您一次對專案進行許多變更，且希望在所有變更完成後（而不是在每次個別變更後）重新計算時間表，則可能需要選取此選項。</p></li> 
        </ul></p> </td> 
        </tr> 
        <tr> 
        <td role="rowheader"><strong>排程</strong> </td> 
-       <td> <p>選取專案的排程。 這應該是指派給大多數處理專案的人的相同排程。 您必須先建立排程，才能將其指派給專案或使用者。 如果您尚未在系統中建立自訂排程，則會選取「預設排程」。</p> <p>如需建立排程的詳細資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md" class="MCXref xref">建立排程</a>。 </p> </td> 
+       <td> <p>Select專案的排程。 這應該是指派給大多數處理專案的人的相同排程。 您必須先建立排程，才能將其指派給專案或使用者。 如果您尚未在系統中建立自訂排程，則會選取「預設排程」。</p> <p>如需建立排程的詳細資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-timesheets-schedules/create-schedules.md" class="MCXref xref">建立排程</a>。 </p> </td> 
        </tr> 
        <tr> 
        <td role="rowheader"><strong>使用者休假</strong> </td> 
-       <td> <p>決定任務的主要受指派人的休假是否調整專案上的任務計畫日期。 </p><p>您的Workfront管理員<span>或群組管理員</span>為您的系統<span>或群組</span>選取此設定的預設值。 如需有關設定專案預設值的資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">設定全系統的專案偏好設定</a>。 </p><p>從下列選項中選取：<br>- <strong>考慮使用者在任務持續期間內的休假</strong>：選取此選項時，如果休假發生在任務持續期間，則任務的計畫日期會根據任務的主要受指派人的休假進行調整。 </p><p>例如，如果一項限製為「儘快」的任務排程在6月1日開始並在6月3日完成，而主要受指派人已在6月2日標示為「休假」，則啟用此選擇時，任務計畫日期為6月1日至6月4日。 根據「任務限制」，下列案例會存在： </p> 
+       <td> <p>決定任務的主要受指派人的休假是否調整專案上的任務計畫日期。 </p><p>您的Workfront管理員<span>或群組管理員</span>為您的系統<span>或群組</span>選取此設定的預設值。 如需有關設定專案預設值的資訊，請參閱<a href="../../../administration-and-setup/set-up-workfront/configure-system-defaults/set-project-preferences.md" class="MCXref xref">設定全系統的專案偏好設定</a>。 </p><p>來自下列選項的Select：<br>- <strong>考量使用者在任務持續期間內的休假</strong>：選取此選項時，如果休假發生在任務持續期間，則任務的計畫日期會根據任務的主要受指派人的休假進行調整。 </p><p>例如，如果一項限製為「儘快」的任務排程在6月1日開始並在6月3日完成，而主要受指派人已在6月2日標示為「休假」，則啟用此選擇時，任務計畫日期為6月1日至6月4日。 根據「任務限制」，下列案例會存在： </p> 
        <ul> 
        <li>對於與計畫起始日期相關的作業限制（儘快、最早可用時間、開始時間不得早於、開始時間不得晚於、必須開始於），計畫起始日期不會變更，但計畫完成日期會變更。</li> 
        <li>對於與從完成日期開始的計畫相關的作業限制（儘可能遲、最晚可用時間、完成時間不得早於、完成時間不得晚於、完成時間不得晚於），計畫完成日期不會變更，但計劃開始日期會變更。</li> 
@@ -570,7 +570,7 @@ Old:
       </tr> 
       <tr> 
        <td role="rowheader"><strong>資源平準模式</strong> </td> 
-       <td> <p> <p>從下列選項中選取：</p> <p>- <strong>手動</strong>：您必須手動平準資源（此為預設設定）</p> <p>- <strong>自動</strong>： Workfront會分級您的資源。</p> <p>如需資源平準的詳細資訊，請參閱甘特圖中的<a href="../../../manage-work/gantt-chart/use-the-gantt-chart/level-resources-in-gantt.md" class="MCXref xref">平準資源</a>。</p> </p> </td> 
+       <td> <p> <p>從下列選項選取Select：</p> <p>- <strong>手動</strong>：您必須手動平準資源（此為預設設定）</p> <p>- <strong>自動</strong>： Workfront會分級您的資源。</p> <p>如需資源平準的詳細資訊，請參閱甘特圖中的<a href="../../../manage-work/gantt-chart/use-the-gantt-chart/level-resources-in-gantt.md" class="MCXref xref">平準資源</a>。</p> </p> </td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>風險</strong> </td> 
@@ -582,18 +582,18 @@ Old:
       </tr> 
       <tr> 
        <td role="rowheader"> <strong>允許公司層級的收費率覆寫專案層級的收費率</strong></td> 
-       <td>選取此選項可允許公司層級的收費率覆寫歷史職務角色費率，除非這些費率標示為已記帳。 啟用此選項會覆寫歷史職務角色費率，除非將它們標籤為已記帳。 <br>如需詳細資訊，請參閱<a href="../../../manage-work/projects/project-finances/override-project-level-with-company-level-billing-rates.md" class="MCXref xref">以公司層級的收費率覆寫專案層級的收費率</a>。</td> 
+       <td>Select此選項可允許公司層級的收費率覆寫歷史職務角色費率，除非這些費率標示為已記帳。 啟用此選項會覆寫歷史職務角色費率，除非將它們標籤為已記帳。 <br>如需詳細資訊，請參閱<a href="../../../manage-work/projects/project-finances/override-project-level-with-company-level-billing-rates.md" class="MCXref xref">以公司層級的收費率覆寫專案層級的收費率</a>。</td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>此專案需要時間核准</strong></td> 
-       <td> <p> 選取此選項可要求專案所有者核准登入專案的時間。 如果您使用「計費記錄」並選取此選項，則只有專案中已核准的時數，才會顯示為「計費記錄」的可用計費時數。 核准專案的時間與核準時程表無關。 </p> <p>如需專案需要核准時間的詳細資訊，請參閱<a href="../../../manage-work/projects/manage-projects/require-time-approval-for-projects.md" class="MCXref xref">專案需要核准時間</a>。</p> </td> 
+       <td> <p> Select此選項會要求專案所有者核准專案的登入時間。 如果您使用「計費記錄」並選取此選項，則只有專案中已核准的時數，才會顯示為「計費記錄」的可用計費時數。 核准專案的時間與核準時程表無關。 </p> <p>如需專案需要核准時間的詳細資訊，請參閱<a href="../../../manage-work/projects/manage-projects/require-time-approval-for-projects.md" class="MCXref xref">專案需要核准時間</a>。</p> </td> 
       </tr> 
       <tr> 
        <td role="rowheader"><strong>篩選小時型別</strong>和</span> <strong>小時型別</strong></td> 
-       <td> <p> <p>從下列選項中選取：</p> 
+       <td> <p> <p>從下列選項選取Select：</p> 
        <ul> 
-       <li> <p>選取<strong>否</strong>讓專案可用的所有特定專案小時型別。 （這是預設選取範圍）</p> <p>或</p> </li> 
-       <li>選取<strong>是</strong>以僅讓專案特定時數型別的子集可在專案上使用，然後從<b>時數型別</b>欄位中選取您想讓可用的時數型別。</li> 
+       <li> <p>Select <strong>否</strong>，讓專案可用的所有特定專案小時型別。 （這是預設選取範圍）</p> <p>或</p> </li> 
+       <li>Select <strong>是</strong>，讓專案上只能使用專案特定時數型別的子集，然後從<b>時數型別</b>欄位中選取您想要使其可用的時數型別。</li> 
        <p><b>秘訣</b></p>
        <p>當您選取<b>否</b>時，<b>小時型別</b>欄位無法編輯。</p> 
        <p>如果您選取此選項，則在記錄專案時數（或專案內任務和問題）時，只有您選取的時數型別可供選取。 您必須至少選取一個小時型別；如果您選取此選項而未選取任何小時型別，則專案上將會提供所有小時型別。</p> </ul>
@@ -602,11 +602,11 @@ Old:
       </tr> 
       <tr data-mc-conditions=""> 
        <td role="rowheader"><strong>提醒通知</strong> </td> 
-       <td> <p> <p>選取應與專案關聯的提醒通知。 您必須為專案設定提醒通知，此欄位才能在編輯專案期間顯示。 如需設定提醒通知的詳細資訊，請參閱<a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md"><a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md" class="MCXref xref">設定提醒通知</a> .</a></p> </p> </td> 
+       <td> <p> <p>Select此提醒通知應與專案相關聯。 您必須為專案設定提醒通知，此欄位才能在編輯專案期間顯示。 如需設定提醒通知的詳細資訊，請參閱<a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md"><a href="../../../administration-and-setup/manage-workfront/emails/set-up-reminder-notifications.md" class="MCXref xref">設定提醒通知</a> .</a></p> </p> </td> 
       </tr> 
       <tr data-mc-conditions=""> 
        <td role="rowheader"><strong>核准流程</strong></td> 
-       <td> <p>選取您要與專案關聯的核准流程。 您的Workfront管理員必須定義系統層級的核准流程，您才能將其與專案建立關聯。 <span>具有核准程式之系統管理存取權的使用者也可以建立群組特定的核准程式。</span> 如需建立核准流程的詳細資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">建立工作專案的核准流程</a>。</p> <p>新增核准程式時，請考量下列事項： </p> 
+       <td> <p>Select您要與專案關聯的核准流程。 您的Workfront管理員必須定義系統層級的核准流程，您才能將其與專案建立關聯。 <span>具有核准程式之系統管理存取權的使用者也可以建立群組特定的核准程式。</span> 如需建立核准流程的詳細資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md" class="MCXref xref">建立工作專案的核准流程</a>。</p> <p>新增核准程式時，請考量下列事項： </p> 
        <ul> 
        <li>清單中只會顯示有效的核准流程。 </li> 
        <li> <p>系統範圍及群組特定的核准程式會顯示在清單中。 與專案群組以外的群組相關聯的核准程式不會顯示在清單中。</p> <p>如果與專案相關聯的群組變更，群組特定的核准流程會變成單一使用的核准流程。 如需關於專案群組的變更或核准程式變更如何影響核准設定的詳細資訊，請參閱<a href="../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/how-changes-affect-group-approvals.md" class="MCXref xref">群組和核准程式變更如何影響指派的核准程式</a>。 </p> </li> <!--(NOTE: this bullet stays here although the sections it might appear in are QS only, so we can use the snippet for both Qs and classic)-->
@@ -649,7 +649,7 @@ Old:
    * 當您從不同的群組選取多個專案時，此欄位中只會顯示系統層級的作業核准流程。
 
 1. 在「**任務預設自訂Forms**」方塊中，選取當您新增至專案時，要與所有新任務建立關聯的一或多個自訂表單。 您必須先建置自訂表單，才能在此欄位中選取它們。 清單中只會顯示作用中的自訂表單。 如需建立自訂表單的詳細資訊，請參閱[建立自訂表單](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md)。 您最多可以將十個自訂表單與任務建立關聯。
-1. （選擇性）如果您想要透過使用工作量而非計畫時數來啟用管理任務付出，請選取&#x200B;**使用工作量以自動計算任務計畫時數**。
+1. （選用）如果您想要透過使用工作量而非計畫時數來啟用管理任務付出，Select **使用工作量自動計算任務計畫時數**。
 
    ![在編輯專案方塊中的工作量](assets/nwe-work-effort-on-projects-350x182.png)
 
@@ -727,31 +727,31 @@ Old:
     <tbody> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>將某人指派給任務時</strong></td> 
-      <td><p>從<strong>檢視</strong>、<strong>Contribute、</strong>或<strong>管理</strong>工作存取權中選取。 指派給任務的使用者會自動被授予此任務的存取權。</p></td> 
+      <td><p>來自<strong>檢視</strong>、<strong>Contribute、</strong>或<strong>管理</strong>工作存取權的Select。 指派給任務的使用者會自動被授予此任務的存取權。</p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>同時授與專案的存取權</strong></td> 
-      <td><p>從<strong>檢視</strong>、<strong>貢獻</strong>或<strong>管理</strong>專案存取權中選取。 指派給任務的使用者也會自動被授予此專案的存取權。<br></p></td> 
+      <td><p>來自<strong>檢視</strong>、<strong>貢獻</strong>或<strong>管理</strong>專案存取權的Select。 指派給任務的使用者也會自動被授予此專案的存取權。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>將某人指派給問題時</strong></td> 
-      <td><p>從<strong>檢視</strong>、<strong>Contribute、</strong>或<strong>管理</strong>存取問題中選取。 指派給問題的使用者會自動被授予此問題的存取權。 如需詳細資訊，請參閱<a href="../../../workfront-basics/grant-and-request-access-to-objects/share-an-issue.md" class="MCXref xref">共用問題</a>。<br></p></td> 
+      <td><p>來自<strong>檢視</strong>、<strong>貢獻，</strong>或<strong>管理</strong>問題的Select存取權。 指派給問題的使用者會自動被授予此問題的存取權。 如需詳細資訊，請參閱<a href="../../../workfront-basics/grant-and-request-access-to-objects/share-an-issue.md" class="MCXref xref">共用問題</a>。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>同時授與專案的存取權</strong></td> 
-      <td><p>從<strong>檢視</strong>、<strong>貢獻</strong>或<strong>管理</strong>專案存取權中選取。 指派給問題的使用者也被自動授予此專案的存取權。<br></p></td> 
+      <td><p>來自<strong>檢視</strong>、<strong>貢獻</strong>或<strong>管理</strong>專案存取權的Select。 指派給問題的使用者也被自動授予此專案的存取權。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>某人提交請求時：授予他們存取權</strong></td> 
-      <td><p>從<strong>檢視</strong>、<strong>Contribute</strong>或<strong>管理</strong>要求存取權中選取。 當專案也是請求佇列並且使用者向專案提交請求時，他們被授予對他們提交的請求的這種存取權。 如需將專案設定為請求佇列的詳細資訊，請參閱<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">建立請求佇列</a>。<br></p></td> 
+      <td><p>來自<strong>檢視</strong>、<strong>Contribute</strong>或<strong>管理</strong>請求存取權的Select。 當專案也是請求佇列並且使用者向專案提交請求時，他們被授予對他們提交的請求的這種存取權。 如需將專案設定為請求佇列的詳細資訊，請參閱<a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">建立請求佇列</a>。<br></p></td> 
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><strong>來自相同公司的人員將針對所有要求繼承相同權限。</strong></td> 
-      <td><p>如果您希望來自相同公司的人員擁有專案上所有請求的相同存取權（無論他們是否提交請求），請選取此欄位。<br></p></td> 
+      <td><p>如果您希望來自相同公司的人員能相同存取專案上所有請求（無論他們是否提交），請改為使用Select此欄位。<br></p></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>某人獲得此專案的存取權時：表示預設的存取權……</strong></td> 
-      <td><p>選取您希望使用者在專案上擁有的存取選項（如果專案已與他們共用）。 如果使用者在與他們共用專案時，被指定為<strong>檢視者</strong>、<strong>貢獻者</strong>或<strong>經理</strong>，請選取這些使用者存取的特定選項。 </p><p><strong>管理</strong>許可權層級中的<strong>刪除</strong>存取權決定使用者是否可以刪除專案本身。 擁有<strong>管理</strong>專案存取許可權的使用者如果擁有這些任務和問題的<strong>管理</strong>許可權，則無論是否選取此選項，都可以刪除專案中的任務和問題。 </p></td> 
+      <td><p>如果專案已共用給使用者，Select會提供您想讓使用者在專案上擁有的存取選項。 如果使用者在與他們共用專案時指定為<strong>檢視者</strong>、<strong>貢獻者</strong>或<strong>經理</strong>，則Select會提供其存取權的特定選項。 </p><p><strong>管理</strong>許可權層級中的<strong>刪除</strong>存取權決定使用者是否可以刪除專案本身。 擁有<strong>管理</strong>專案存取許可權的使用者如果擁有這些任務和問題的<strong>管理</strong>許可權，則無論是否選取此選項，都可以刪除專案中的任務和問題。 </p></td> 
      </tr> 
     </tbody> 
    </table>
@@ -842,7 +842,7 @@ Old:
 
 {{step1-to-projects}}
 
-1. 在清單中選取數個專案。
+1. Select清單中有多個專案。
 1. 按一下清單頂端的&#x200B;**編輯**&#x200B;圖示![編輯圖示](assets/edit-icon.png)。
 **編輯專案**&#x200B;對話方塊開啟。
 

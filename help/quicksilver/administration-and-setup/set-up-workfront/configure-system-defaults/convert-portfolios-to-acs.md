@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 5%
 ---
 # 將舊版產品組合轉換為Adobe雲端儲存空間
 
 身為Workfront管理員，您可以從系統偏好設定中的儲存偏好設定區域，將現有的舊版Workfront儲存產品組合轉換為Adobe雲端儲存空間。 產品組合轉換後，其行為會與任何其他Adobe雲端儲存產品組合相似。
 
-如需轉換後產品組合的行為方式及其子物件受到影響的詳細資訊，請參閱[在Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/workfront-storage.md)上移至Workfront中的[物件可攜性](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability)。
+如需轉換的產品組合行為方式及其子物件受到影響的詳細資訊，請參閱[Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)的不同之處[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
 
 ## 存取權要求
 
@@ -72,11 +72,11 @@ ht-degree: 5%
 
 {{step-1-to-setup}}
 
-1. 在左側導覽中選取&#x200B;**系統**，然後選取&#x200B;**偏好設定**。
+1. 在左側導覽中選取Select **系統**，然後選取&#x200B;**偏好設定**。
 
 1. 向下捲動至&#x200B;**儲存偏好設定**&#x200B;區段。
 
-1. 在&#x200B;**選取要轉換成Adobe雲端儲存空間的產品組合**&#x200B;欄位中，選取一或多個舊版Workfront儲存產品組合。
+1. 在要轉換為Adobe雲端儲存空間的&#x200B;**Select產品組合**&#x200B;欄位中，選取一或多個舊版Workfront儲存產品組合。
 
 1. 按一下「**儲存**」。
 

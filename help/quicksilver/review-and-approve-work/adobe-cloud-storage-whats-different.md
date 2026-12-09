@@ -6,10 +6,10 @@ description: 瞭解Adobe雲端儲存體物件的主要差異，包括新的檔�
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Adobe雲端儲存空間有何不同
 
@@ -40,7 +40,7 @@ Adobe雲端儲存空間最大的日常變更是新的「檔案」區域和Frame.
 | [物件許可權對應](#object-permissions-mapping) | 管理和貢獻許可權都對應到Frame.io中的編輯和共用。 僅檢視註解的對應。 | 您可以在Workfront中管理許可權。 「管理」和「貢獻」使用者都能在Frame.io中獲得外部共用功能。 |
 | [檢閱和核准檢視者](#review-and-approval-viewer) | Frame.io檢視器會取代Workfront校訂檢視器。 | 所有Workfront使用者皆可使用此功能，包括指派給稽核或核准的外部使用者。 支援標示、時間戳記評論、版本記錄、行動裝置、40多種格式，以及最大500 GB的檔案。 |
 | [物件命名規則](#object-naming-rules) | 套用嚴格的命名規則：產品組合或專案中的唯一名稱、無特殊字元、無結尾句點或空格，以及255個字元的限制。 | Workfront會自動重新命名投資組合和專案名稱中的無效字元。 它會顯示方案、任務、問題和請求的錯誤。 稽核產生新專案名稱和結構的範本。 |
-| [物件可攜性](#object-portability) | 在大多數情況下，您只能在類似儲存模型之間移動、複製和轉換物件。 | 您可以在三種特定情況下，將舊版物件轉換為Adobe雲端儲存空間。 在轉換期間，檔案和檔案資料夾不會從舊版儲存空間移動。 |
+| [物件可攜性](#object-portability) | 您可以在使用相同儲存模型的專案之間移動或複製物件。 您也可以將部分物件從舊版Workfront儲存空間移動或複製到Adobe雲端儲存空間。 | 將物件從舊版Workfront儲存空間移動或複製到Adobe雲端儲存空間時，檔案、檔案資料夾、校樣和核准工作流程都會保留在原始專案或範本上。 您可以在三種特定情況下，將舊版物件轉換為Adobe雲端儲存空間。 |
 | [功能無法使用](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof、Workfront檔案檢視器、我的最愛檔案和請求檔案不屬於體驗。 | 舊版物件仍保留這些功能。 Workfront Proof將不會獲得新投資，並將在未來版本中淘汰。 |
 | [儲存配額](#storage-quota) | 儲存空間會針對舊版Workfront專案和Adobe雲端儲存空間專案進行集區，每個獲授權的使用者儲存空間為60 GB，並無硬性上限。 | 系統管理員可以在「設定」的「客戶資訊」頁面上檢視儲存空間使用量。 |
 | [年度影片檢閱次數上限](#annual-video-review-cap) | 視訊校訂請求設有組織層級的上限，為付費Workfront使用者授權的10% （標準和輕度）。 | 一旦達到上限，就無法在下一年度期間之前建立新的視訊評論。 您會分別以80%和100%收到應用程式內通知。 上限不適用於Frame.io Enterprise客戶。 |
@@ -113,13 +113,45 @@ Adobe雲端儲存空間會強制實施嚴格的命名和結構規則，以保持
 
 如果您在投資組合或專案名稱中輸入無效字元，Workfront會自動重新命名名稱。 如果您在計畫、任務、問題或請求名稱中輸入無效字元，Workfront會顯示錯誤。
 
+當您從舊版Workfront儲存空間將任務、問題或範本任務移動或複製到Adobe雲端儲存空間時，如果物件及其子任務的名稱未遵循這些規則，Workfront會自動重新命名它們。 例如，Workfront會以連字型大小(-)取代每個禁止使用的字元。
+
 >[!TIP]
 >
 >如果您從範本建立Adobe雲端儲存空間專案，請檢閱現有的範本，以便它們產生的專案名稱和結構符合上述規則。
 
 ## 物件可攜性
 
-在大多數案例中，您只能在類似儲存模式之間移動、複製和轉換Workfront物件。 例如，您可以將任務從一個Adobe雲端儲存空間專案移動至另一個Adobe雲端儲存空間專案。 您可以在三種特定情況下，將舊版Workfront儲存體物件轉換成Adobe雲端儲存體。
+下表顯示您可以根據儲存模型將Workfront物件移動或複製到何處：
+
+| From | 到 | 任務、子任務、問題和範本任務 | 專案與方案 |
+|---|---|---|---|
+| 舊版 Workfront 儲存空間 | 舊版 Workfront 儲存空間 | 是 | 是 |
+| Adobe 雲端儲存空間 | Adobe 雲端儲存空間 | 是 | 是 |
+| 舊版 Workfront 儲存空間 | Adobe 雲端儲存空間 | 是 | 無 |
+| Adobe 雲端儲存空間 | 舊版 Workfront 儲存空間 | 無 | 無 |
+
+### 將舊版Workfront儲存物件移動並複製到Adobe雲端儲存空間
+
+將任務、問題或範本任務從舊版Workfront儲存空間移動到Adobe雲端儲存空間時：
+
+* 子任務和其他子物件（例如註解、自訂欄位和指派）會隨物件移動。
+* 檔案、檔案資料夾、校樣和核准工作流程會保留在原始專案或範本上。
+* 已移除註釋上的工作核准、解析物件連結及檔案附件。
+
+將任務、問題或範本任務從舊版Workfront儲存空間複製到Adobe雲端儲存空間時：
+
+* 副本中包含子任務。
+* 不會複製註釋上的檔案、檔案資料夾、校樣、工作核准和檔案附件。
+
+### 將舊版Workfront儲存物件轉換為Adobe雲端儲存空間
+
+在三種特定情況下，您可以將舊版Workfront儲存體物件轉換為Adobe雲端儲存體：
+
+* 將舊版Workfront儲存空間任務轉換為Adobe雲端儲存空間專案。
+* 將舊版Workfront儲存產品組合轉換為Adobe雲端儲存產品組合。
+* 從舊版Adobe儲存空間範本建立Workfront雲端儲存空間專案。
+
+如需詳細資訊，請參閱[將舊物件轉換成Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)。
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-如需詳細資訊，請參閱[將舊物件轉換成Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md)。
 
 ## Adobe雲端儲存體物件上未提供的功能
 

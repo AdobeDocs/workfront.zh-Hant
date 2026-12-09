@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 3%
-
+source-wordcount: '1175'
+ht-degree: 2%
 ---
-
 # 複製問題
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Old:
 * **當問題與請求佇列關聯時：**&#x200B;當您將問題複製到另一個物件且問題與請求佇列關聯時，複製的問題不再與第一個問題源自的原始佇列關聯。
 * **當檔案附加到問題時：**&#x200B;當您將問題複製到另一個物件且問題具有附加的檔案時，檔案及其版本也會移至新問題。 與檔案關聯的任何校訂或核准都不會移動。
 * **當問題連結至檔案或資料夾時：**&#x200B;當您複製具有連結至第三方服務（例如Google Drive）之檔案或資料夾的問題時，檔案連結會傳輸到已複製的問題。
-* **當您在不同儲存體型別的專案之間複製問題時**：您無法將問題從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案。 反之亦然。 您的Workfront執行個體可能沒有這兩種型別的檔案儲存。
+* **當您在不同儲存體型別的專案之間複製問題時**：您可以將問題從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案。 您無法將問題從Adobe雲端儲存空間專案複製到舊版Workfront儲存空間專案。 您的Workfront執行個體可能沒有這兩種型別的檔案儲存。
 
-  如需詳細資訊，請參閱[專案和相關物件的檔案管理概觀](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  如需詳細資訊，請參閱[Adobe雲端儲存空間的不同之處](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* **當您從舊版Workfront儲存體專案複製問題到Adobe雲端儲存體專案時**：
+
+  * 自訂欄位和指派任務會複製。
+  * 當您選取「更新」選項時，會複製註釋。 不會複製註釋上的檔案附件。
+  * 不會複製檔案、檔案資料夾、校樣和工作核准。
+
+  如果複製的問題名稱不遵循Adobe雲端儲存空間命名規則，Workfront會自動重新命名。 如需詳細資訊，請參閱[Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)的不同之處[物件命名規則](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 複製清單中的問題
 
@@ -156,7 +162,7 @@ Old:
    前往問題報告。
 
 1. 如果您選擇前往專案，請按一下左側面板中的&#x200B;**問題**。
-1. 選取您要複製的問題並按一下問題清單頂端的&#x200B;**更多功能表**，然後按一下&#x200B;**複製到**。
+1. Select您要複製的一個或多個問題，然後按一下問題清單頂端的&#x200B;**更多功能表**，然後按一下&#x200B;**複製到**。
 
    ![在清單中複製問題](assets/copy-issue-in-list-nwe-350x169.png)
 
@@ -180,7 +186,7 @@ Old:
 
    ![複製問題方塊](assets/copy-issue-box-nwe-350x285.png)
 
-1. 在&#x200B;**選取目的地專案**&#x200B;區段中，指定您要複製問題的專案名稱。 預設會顯示目前專案的名稱。
+1. 在&#x200B;**Select目的地專案**&#x200B;區段中，指定您要複製問題的專案名稱。 預設會顯示目前專案的名稱。
 
    >[!TIP]
    >
@@ -215,7 +221,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">文件</td> 
-      <td><span style="line-height: 1.5;">移除檔案索引標籤中的所有專案，包括檔案版本、連結的檔案和資料夾。</span> <br>依預設，檔案校訂和核准無法複製到另一個問題。</td> 
+      <td><span style="line-height: 1.5;">移除檔案索引標籤中的所有專案，包括檔案版本、連結的檔案和資料夾。</span> <br>依預設，檔案校訂和核准無法複製到另一個問題。
+      <p>將問題從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案時，此選項會取消選取且無法使用。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">權限</td> 
@@ -232,7 +239,7 @@ Old:
     </tbody> 
    </table>
 
-1. （選擇性）在&#x200B;**選取任務**&#x200B;區段中，選取您要移動問題的任務。
+1. （選用）在&#x200B;**Select任務**&#x200B;區段中，選取您要移動問題的任務。
 1. 按一下「**複製問題**」，或如果您在清單中選取多個問題，請按一下「**複製問題**」。
 
    複製的問題會新增至指定的專案。

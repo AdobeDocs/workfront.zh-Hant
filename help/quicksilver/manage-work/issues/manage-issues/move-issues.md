@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
-ht-degree: 3%
-
+source-wordcount: '1054'
+ht-degree: 2%
 ---
-
 # 移動問題
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Old:
 * **當問題與請求佇列關聯時：**&#x200B;當您將問題移動到另一個物件且問題與請求佇列關聯時，移動的問題不再與原始佇列關聯，第一個問題源自此。
 * **當檔案附加到問題時：**&#x200B;當您將問題移動到另一個物件並且問題具有附加的檔案時，檔案、其版本和校樣也移動到新問題。 與檔案關聯的任何核准都不會移動。
 * **當問題連結至檔案或資料夾時：**&#x200B;當您移動具有連結至第三方服務（例如Google Drive）之檔案或資料夾的問題時，檔案的連結會隨著問題移動。
-* **當您在不同儲存體型別的專案之間移動問題時**：您無法將問題從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案。 反之亦然。 您的Workfront執行個體可能沒有這兩種型別的檔案儲存。
+* **當您在不同儲存體型別的專案之間移動問題時**：您可以將問題從舊版Workfront儲存體專案移動到Adobe雲端儲存體專案。 您無法將問題從Adobe雲端儲存空間專案移至舊版Workfront儲存空間專案。 您的Workfront執行個體可能沒有這兩種型別的檔案儲存。
 
-  如需詳細資訊，請參閱[專案和相關物件的檔案管理概觀](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  如需詳細資訊，請參閱[Adobe雲端儲存空間的不同之處](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* **將問題從舊版Workfront儲存專案移動到Adobe雲端儲存專案時**：
+
+  * 評論、自訂欄位和指派會隨著問題移動。
+  * 檔案、檔案資料夾、校樣和核准工作流程會保留在原始專案上。
+  * 已移除工作核准和解析物件連結。
+  * 註釋上的檔案附件會被移除。
+
+  如果問題的名稱不遵循Adobe雲端儲存空間命名規則，Workfront會自動重新命名。
+
+  如需詳細資訊，請參閱[Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)的不同之處[物件命名規則](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 移動清單中的問題
 
@@ -149,7 +158,7 @@ Old:
    前往問題報告。
 
 1. 如果您選擇前往專案，請按一下左側面板中的&#x200B;**問題**。
-1. 選取您要移動的一個或多個問題，並按一下問題清單頂端的&#x200B;**更多功能表**，然後按一下&#x200B;**移至**。
+1. Select您要移動的一個或多個問題，然後按一下問題清單頂端的&#x200B;**更多功能表**，然後按一下&#x200B;**移至**。
 
    ![複製並移至連結](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
@@ -169,7 +178,7 @@ Old:
 
    ![移動問題方塊](assets/move-issue-box-nwe-350x280.png)
 
-1. 在&#x200B;**選取目的地專案**&#x200B;區段中，指定您要移動問題的專案名稱。 預設會顯示目前專案的名稱。
+1. 在&#x200B;**Select目的地專案**&#x200B;區段中，指定您要移動問題的專案名稱。 預設會顯示目前專案的名稱。
 
    >[!TIP]
    >
@@ -215,8 +224,9 @@ Old:
    如果您選擇不移動與問題相關的檔案，檔案將會刪除並放入資源回收筒30天。 管理員可以還原這些檔案，且這些檔案將會在移動的問題上還原。
 
    如果問題在移動後刪除，則恢復的檔案將放置在恢復檔案的管理員使用者頁面的「檔案」區域中。
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>將問題從舊版Workfront儲存專案移至Adobe雲端儲存專案時，此選項會取消選取且無法使用。 檔案會保留在原始專案上。</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">權限</td> 
       <td>移除與問題共用的實體。 </td> 
@@ -229,7 +239,7 @@ Old:
    </table>
 
 
-1. （選擇性）在&#x200B;**選取任務**&#x200B;區段中，選取您要移動問題的任務。
+1. （選用）在&#x200B;**Select任務**&#x200B;區段中，選取您要移動問題的任務。
 1. 若您在清單中選取多個問題，請按一下&#x200B;**移動問題**&#x200B;或&#x200B;**移動問題**。
 
    移動的問題會新增至指定的專案。

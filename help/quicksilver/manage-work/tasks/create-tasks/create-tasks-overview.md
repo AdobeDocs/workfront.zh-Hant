@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
+source-wordcount: '952'
 ht-degree: 0%
-
 ---
-
 # 建立任務總覽
 
 您只能在建立專案之後在專案中建立任務。
@@ -95,9 +93,9 @@ ht-degree: 0%
 * 當您使用「編輯任務」方塊新增任務時，可以修改這些預設設定，但當您在內聯編輯中新增任務時則不能修改。
 * 您可以定義範本中任務的核准流程及自訂表單。
 
-   * 從此範本建立專案時，核准程式和自訂表單會自動套用至專案。
-   * 當範本附加到現有專案時，專案會保留原始任務核准流程和自訂表單設定（如果已定義）。 如果未定義，則範本中的設定會成為專案的設定。
-   * 當範本附加到現有專案時，從範本新增到專案的任務會保留它們在範本上的核准程式和自訂表單設定，無論專案上的任務設定為何。
+  * 從此範本建立專案時，核准程式和自訂表單會自動套用至專案。
+  * 當範本附加到現有專案時，專案會保留原始任務核准流程和自訂表單設定（如果已定義）。 如果未定義，則範本中的設定會成為專案的設定。
+  * 當範本附加到現有專案時，從範本新增到專案的任務會保留它們在範本上的核准程式和自訂表單設定，無論專案上的任務設定為何。
 
   如需有關將範本附加到專案的資訊，請參閱[將範本附加到專案](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md)。
 
@@ -114,6 +112,6 @@ ht-degree: 0%
 
   如需關於移動任務的資訊，請參閱[移動任務](../../../manage-work/tasks/manage-tasks/move-tasks.md)。
 
-* 當您的組織同時使用舊版Workfront和Adobe雲端儲存空間時，您無法在使用不同儲存空間型別的專案之間移動或複製任務。
+* 當您的組織同時使用舊版Workfront儲存空間和Adobe雲端儲存空間時，您可以將任務從舊版Workfront儲存空間專案移動或複製到Adobe雲端儲存空間專案。 您無法將任務從Adobe雲端儲存空間專案移動或複製到舊版Workfront儲存空間專案。
 
-  如需詳細資訊，請參閱[專案和相關物件的檔案管理概觀](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  如需詳細資訊，請參閱[Adobe雲端儲存空間的不同之處](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。

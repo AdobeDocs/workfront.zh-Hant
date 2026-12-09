@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
+source-wordcount: '1937'
 ht-degree: 2%
 ---
 # 複製和複製任務
@@ -127,9 +127,19 @@ Old:
 
 * 您可以一次複製一個任務，也可以在編輯清單中的任務時一次複製多個任務。
 
-* 當您的組織同時使用舊版Workfront和Adobe雲端儲存空間時，您無法在使用不同儲存空間型別的專案之間複製任務。
+* 當您的組織同時使用舊版Workfront儲存空間和Adobe雲端儲存空間時，您可以在使用相同儲存模式的專案之間複製任務。 您也可以將任務從舊版Workfront儲存空間專案複製到Adobe雲端儲存空間專案。 您無法將任務從Adobe雲端儲存空間專案複製到舊版Workfront儲存空間專案。
 
-  如需詳細資訊，請參閱[專案和相關物件的檔案管理概觀](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md)。
+  如需詳細資訊，請參閱[Adobe雲端儲存空間的不同之處](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)中的[物件可攜性](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability)。
+
+* 將任務從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案時：
+
+  * 副本中包含子任務。
+  * 不會複製檔案、檔案資料夾、校樣和工作核准。
+  * 註解上的註解和檔案附件不會被複製。
+
+  如果複製的任務及其子任務的名稱不遵循Workfront雲端儲存空間命名規則，Adobe會自動重新命名這些任務。
+
+  如需詳細資訊，請參閱[Adobe雲端儲存空間](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md)的不同之處[物件命名規則](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules)。
 
 ## 複製清單中的任務 {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">核准流程</td> 
-      <td>所有核准流程都會從任務中移除。</td> 
+      <td><p>所有核准流程都會從任務中移除。</p>
+      <p>將任務從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案時，此選項會取消選取且無法使用。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">進度</td> 
@@ -239,7 +250,8 @@ Old:
      </tr> 
      <tr> 
       <td role="rowheader">文件</td> 
-      <td> <p>附加到任務的檔案不會轉移到複製的任務。 這包括版本、校樣和連結檔案。</p> <p>這不包括檔案核准。 在複製任務時永遠不能複製檔案核准。</p> </td> 
+      <td> <p>附加到任務的檔案不會轉移到複製的任務。 這包括版本、校樣和連結檔案。</p> <p>這不包括檔案核准。 在複製任務時永遠不能複製檔案核准。</p>
+      <p>將任務從舊版Workfront儲存體專案複製到Adobe雲端儲存體專案時，此選項會取消選取且無法使用。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">提醒通知</td> 
