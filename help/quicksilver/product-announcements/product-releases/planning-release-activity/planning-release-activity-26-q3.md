@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '3235'
+source-wordcount: '3163'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 2026年第三季度發行活動
@@ -95,7 +95,7 @@ There are no features released during the Third Quarter Release for 2026. When f
 * 新工作會根據許可權授予、撤銷或保留存取權
 * 提供完整的生命週期涵蓋範圍，涵蓋布建、建立帳戶及進行中的權益變更。
 
-[Workfront Data Connect資料字典](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md)文章將在發行日期後更新。
+[Workfront Data Connect資料字典](/help/quicksilver/reports-and-dashboards/data-lake/data-dictionary.md)文章將會在發行日期後更新。
 
 
 ## 設定記錄的預設許可權
@@ -394,7 +394,7 @@ GenStudio促銷活動資訊現在顯示在AEM中內容片段的「中繼資料�
 
 Workfront Planning功能現在可從Workfront MCP伺服器存取，因此團隊可以參考Planning內容，並使用新的MCP聯結器工具執行設定和核准。
 
-如需詳細資訊，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)。
+如需詳細資訊，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)。
 
 ## 清單檢視更新
 

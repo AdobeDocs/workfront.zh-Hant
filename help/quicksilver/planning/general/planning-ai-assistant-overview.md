@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '928'
 ht-degree: 1%
@@ -115,11 +115,11 @@ ht-degree: 1%
 
 * AI助理必須先為貴組織啟用，才能供貴公司的使用者使用。
 
-  如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+  如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 * Workfront為您的組織啟用代理程式後，Workfront的主要管理員即可使用該代理程式。 如需詳細資訊，請參閱[設定系統偏好設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
 
-* Workfront管理員必須為所有其他使用者啟用AI助理。 如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
+* Workfront管理員必須為所有其他使用者啟用AI助理。 如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 * AI助理會在每個頁面的內容中運作。 您為AI助理提交的請求必須參考您開啟的頁面中可用的功能。
 

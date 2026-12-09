@@ -4,13 +4,11 @@ description: 使用一組Claude程式碼技能，透過描述您想要的方式�
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # 使用克勞德程式碼技能建置App Builder應用程式
 
@@ -62,4 +60,4 @@ UI擴充性技能允許AI編碼工具在Workfront中管理UI擴充功能的建�
 
   若要檢查Workfront MCP伺服器是否已連線，請詢問[!DNL Claude]： *「您能看到Workfront MCP資源嗎？」*
 
-  如需詳細資訊與指示，請參閱設定Workfront MCP伺服器一文中的[將Adobe Workfront連線到Claude](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)。
+  如需詳細資訊與指示，請參閱設定Workfront MCP伺服器一文中的[將Adobe Workfront連線到Claude](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)。

@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 1%
@@ -43,13 +43,13 @@ Co-worker保留目前AI Assistant所做的一切，同時在新的全熒幕體�
 
 它會在您組織現有的產品層級存取控制項內運作，因此使用者只能採取已在Workfront中獲准採取的動作，且預設為唯讀存取權，以及由Workfront管理員控制的寫入存取權。
 
-Co-worker使用Workfront MCP伺服器功能來代表您執行動作。 如需詳細資訊，請參閱[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)。
+Co-worker使用Workfront MCP伺服器功能來代表您執行動作。 如需詳細資訊，請參閱[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)。
 
 >[!IMPORTANT]
 >
 >保健、金融或其他具有敏感資料產業的組織目前無法提供同事。 AI助理可供這些組織使用。
 >
->如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 
 ## 存取權要求
@@ -110,7 +110,7 @@ Co-worker使用Workfront MCP伺服器功能來代表您執行動作。 如需詳
 
 * 在您公司內的使用者可以使用同事之前，必須先為您的組織啟用同事。
 
-  如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+  如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 * 在Workfront為您的Workfront執行個體啟用代理程式後，Workfront主要管理員可以使用此代理程式，他們可以為您的組織啟用它。 如需詳細資訊，請參閱[設定系統偏好設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
 
@@ -131,7 +131,7 @@ Co-worker使用Workfront MCP伺服器功能來代表您執行動作。 如需詳
 
 ## Workfront Planning中目前可供同事使用的功能
 
-目前，Co-worker可在Workfront的Planning區域中使用，它使用一組技能來存取和操作Planning物件的資訊。 如需詳細資訊，請參閱[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)。
+目前，Co-worker可在Workfront的Planning區域中使用，它使用一組技能來存取和操作Planning物件的資訊。 如需詳細資訊，請參閱[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)。
 
 您可以使用「同事」執行下列動作：
 

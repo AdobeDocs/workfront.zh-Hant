@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1758'
 ht-degree: 2%
@@ -35,7 +35,7 @@ ht-degree: 2%
 
 >[!NOTE]
 >
->若要使用此功能，您的組織必須符合使用Workfront AI Assistant的需求。 如需詳細資訊，請參閱[&#x200B; AI助理的必要條件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
+>若要使用此功能，您的組織必須符合使用Workfront AI Assistant的需求。 如需詳細資訊，請參閱[ AI助理的必要條件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
 
 AI表單填寫可協助您根據輸入的提示自動填寫請求欄位。 它也可以根據您新增到提示的以下資訊填寫欄位：
 
@@ -87,10 +87,10 @@ AI表單填寫可協助您根據輸入的提示自動填寫請求欄位。 它�
 * 您的組織必須有Select、Prime、Ultimate Workfront或Workflow套件
 * Adobe必須已簽署檔案Adobe Gen AI合約
 
-  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * AI助理必須在您組織的系統設定中啟用。 這項工作由Workfront管理員管理。
 
-  如需有關在系統設定中啟用AI助理的詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
+  如需有關在系統設定中啟用AI助理的詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 使用由AI提供支援的表單填寫時的注意事項
 

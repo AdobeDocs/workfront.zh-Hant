@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 2%
@@ -139,7 +139,7 @@ ht-degree: 2%
 
 * 您可以用指派工作給使用者的所有相同方式，將工作指派給工作代理程式。 工作代理程式必須存在於Workfront中，才能指派給任務。
 
-  如需有關建立工作代理程式的資訊，請參閱[設定AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)一文中的[設定工作代理程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)。
+  如需有關建立工作代理程式的資訊，請參閱[設定AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)一文中的[設定工作代理程式](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)。
 
 ### 設定任務和問題的最佳實務 {#best-practices-for-setting-up-tasks-and-issues}
 

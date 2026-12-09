@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 7%
@@ -80,7 +80,7 @@ ht-degree: 7%
 {{step1-to-priorities}}
 
 1. 按一下工作清單左上角的&#x200B;**篩選器**。
-1. 在&#x200B;**標準篩選器**&#x200B;區段中，選取一或多個篩選器以縮小您的工作專案範圍。
+1. 在&#x200B;**標準篩選器**區段中，選取一或多個篩選器以縮小您的工作專案範圍。
    ![篩選](assets/filter-060226.png)
 
    +++展開以檢視有關可用篩選器的詳細資訊
@@ -152,7 +152,7 @@ ht-degree: 7%
 
 >[!NOTE]
 >
->此功能僅適用於使用AI Assistant的統一Adobe體驗客戶。 如需AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>此功能僅適用於使用AI Assistant的統一Adobe體驗客戶。 如需AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ ht-degree: 7%
 {{step1-to-priorities}}
 
 1. 按一下工作清單左上角的&#x200B;**群組**。
-1. 選取群組以組織您的工作清單。
+1. Select群組，用以組織您的工作清單。
 
 ![群組](assets/groupings-060226.png)
 
@@ -191,7 +191,7 @@ ht-degree: 7%
 按「我的優先順序」或「狀態」分組時，您可以在類別之間拖放個別工作專案。
 
 1. 依&#x200B;**狀態**&#x200B;或&#x200B;**我的焦點**&#x200B;將您的工作分組。
-2. 將滑鼠停留在工作專案上，按一下&#x200B;**拖曳**&#x200B;圖示並將其移至所需類別。
+2. 將滑鼠停留在工作專案上，按一下&#x200B;**拖曳**圖示並將其移至所需類別。
    ![拖曳圖示](assets/drag-and-drop.png)
 
 ## 排序您的工作

@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '177'
 ht-degree: 13%
@@ -32,7 +32,7 @@ ht-degree: 13%
 
 >[!NOTE]
 >
->此功能僅適用於使用AI助理且使用統一Adobe體驗的客戶。 如需有關AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+>此功能僅適用於使用AI助理且使用統一Adobe體驗的客戶。 如需有關AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 ## 存取權要求
 
@@ -66,7 +66,7 @@ ht-degree: 13%
 
    ![提示按鈕](assets/catch-me-up-button.png)
 
-1. 選取想要的時間範圍：
+1. Select所需的時間範圍：
    * **過去24小時的摘要**
    * **過去3天的摘要**
    * **過去7天的摘要**

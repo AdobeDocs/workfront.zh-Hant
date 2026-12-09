@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 0%
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 之前，使用者可以開啟AI助理並輸入提示以建立專案摘要或更新資料流。
 
-您的Workfront管理員可以為您的組織啟用或停用AI助理。 AI助理可用於具有Select、Prime和Ultimate計畫的執行個體。
+您的Workfront管理員可以為您的組織啟用或停用AI助理。 AI助理可用於Select、Prime和Ultimate計畫的例項。
 
-如需詳細資訊，請參閱[使用AI助理摘要](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)。
+如需詳細資訊，請參閱[使用AI助理摘要](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)。
 
 ## Workfront中提供的Adobe AI小幫手
 
@@ -57,6 +57,6 @@ ht-degree: 0%
 * 提供來自Experience League檔案的資訊，將指示和參考資料帶入Workfront，同時連結到更深入的檔案。
 * 建立和修訂已計算自訂表單欄位的公式、從文字提示產生公式，或尋找現有公式中的錯誤。
 
-您的Workfront管理員可以為您的組織啟用或停用AI助理。 AI助理可用於具有Select、Prime和Ultimate計畫的執行個體。
+您的Workfront管理員可以為您的組織啟用或停用AI助理。 AI助理可用於Select、Prime和Ultimate計畫的例項。
 
-如需Workfront中AI助理的詳細資訊，請參閱[AI助理：文章索引](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)。
+如需Workfront中AI助理的詳細資訊，請參閱[AI助理：文章索引](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)。

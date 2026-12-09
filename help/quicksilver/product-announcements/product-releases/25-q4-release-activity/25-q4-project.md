@@ -21,7 +21,7 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 0%
@@ -43,7 +43,7 @@ ht-degree: 0%
 
 AI助理可以為專案、方案和多個專案產生專案健康情況評估。
 
-如需詳細資訊，請參閱[專案狀況概觀](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)。
+如需詳細資訊，請參閱[專案狀況概觀](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)。
 
 此功能目前處於Beta測試階段。
 
