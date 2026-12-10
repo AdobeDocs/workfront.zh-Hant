@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3769'
 ht-degree: 0%
@@ -607,7 +607,7 @@ You can import records from other applications by linking them to existing recor
 
 CX Enterprise Coworker目前不適用於保健、金融或某些具有敏感資料的其他行業的組織。 AI助理可供這些組織使用。
 
-如需詳細資訊，請參閱[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)。
+如需詳細資訊，請參閱[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
 
 ## 使用自動化建立記錄
 

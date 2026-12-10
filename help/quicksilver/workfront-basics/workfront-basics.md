@@ -2,7 +2,7 @@
 content-type: reference
 navigation-topic: get-started-with-workfront
 title: Adobe Workfront基本介紹：文章索引
-description: 請檢視這些區域以了解 Adobe Workfront 的基礎知識；同時，了解如何執行基本功能，例如使用首頁或優先順序區域、管理您的帳戶設定檔、使用 AI Assistant，或了解瀏覽器需求和支援的語言。 請參閱 Workfront 字彙表以了解 Workfront 中的常用術語。
+description: 請檢閱這些區域以瞭解Adobe Workfront的基本概念，並瞭解如何執行基本功能，例如使用首頁或優先順序區域、管理您的帳戶設定檔，或瞭解瀏覽器需求和支援的語言。 請參閱 Workfront 字彙表以了解 Workfront 中的常用術語。
 short-description: 了解 Adobe Workfront 的基礎知識，並學習如何執行基本功能。
 author: Courtney
 feature: Get Started with Workfront
@@ -30,16 +30,16 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 35d1ee552feec33f3f2ae17dff12601ab0d90951
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '217'
-ht-degree: 58%
+source-wordcount: '197'
+ht-degree: 18%
 ---
 # Adobe Workfront基本介紹：文章索引
 
 <!--Audited: 01/2025-->
 
-請檢視這些區域以了解 Adobe Workfront 的基礎知識；同時，了解如何執行基本功能，例如使用首頁或優先順序區域、管理您的帳戶設定檔、使用 AI Assistant，或了解瀏覽器需求和支援的語言。 請參閱 Workfront 字彙表以了解 Workfront 中的常用術語。
+請檢閱這些區域以瞭解Adobe Workfront的基本概念，並瞭解如何執行基本功能，例如使用首頁或優先順序區域、管理您的帳戶設定檔，或瞭解瀏覽器需求和支援的語言。 請參閱 Workfront 字彙表以了解 Workfront 中的常用術語。
 
 本節包含下列子章節：
 
@@ -56,7 +56,4 @@ ht-degree: 58%
 * [授與物件並要求物件的許可權](../workfront-basics/grant-and-request-access-to-objects/grant-and-request-access-to-objects.md)
 * [管理您的帳戶和設定檔](../workfront-basics/manage-your-account-and-profile/manage-your-account-and-profile.md)
 * [行動應用程式](../workfront-basics/mobile-apps/mobile-apps.md)
-* [Workfront中的AI助理](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-* [Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-* [Workfront中的CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
 * [Adobe Workfront基本功能的提示、秘訣和疑難排解](../workfront-basics/tips-tricks-and-troubleshooting/tips-tricks-troubleshooting-basics.md)

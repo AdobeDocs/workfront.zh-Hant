@@ -35,7 +35,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 8789c5c75e104be60de42e76a8951e9380b112ef
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '796'
 ht-degree: 9%
@@ -120,7 +120,7 @@ ht-degree: 9%
 
 * [Adobe Workfront Planning AI Assistant總覽](/help/quicksilver/planning/general/planning-ai-assistant-overview.md)：使用Workfront AI Assistant for Planning，您可以使用命令來搜尋記錄，或建立、更新和刪除記錄，並讓助理為您工作。
 
-* [針對Planning物件使用Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)： Adobe Workfront MCP伺服器可讓您透過詢問自然語言的AI代理平台，來尋找、建立、更新和管理Workfront專案。 平台會決定要呼叫哪些Workfront動作，並替您處理與Workfront的對話。
+* [針對Planning物件使用Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)： Adobe Workfront MCP伺服器可讓您透過詢問自然語言的AI代理平台，來尋找、建立、更新和管理Workfront專案。 平台會決定要呼叫哪些Workfront動作，並替您處理與Workfront的對話。
 
 * [設定Adobe Workfront Planning自動化](/help/quicksilver/planning/records/configure-automations-to-create-records.md)：您可以設定Adobe Workfront Planning中的自動化，當從Planning記錄觸發時，在啟動時在Workfront中建立物件或在Workfront Planning中建立記錄。
 

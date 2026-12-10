@@ -11,7 +11,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '311'
 ht-degree: 0%
@@ -42,10 +42,10 @@ Workfront MCP伺服器可與任何MCP相容的AI代理程式平台搭配使用�
 * Workfront管理員必須在您的Workfront執行個體中啟用MCP伺服器存取權。
 * 您（或您的管理員）必須將AI代理平台連線至Workfront。
 
-如需詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)。
+如需詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)。
 
 ## 開始使用Workfront MCP伺服器
 
 設定後，您可以要求AI代理平台尋找、建立、更新和管理自然語言的Workfront專案。
 
-如需詳細資訊，包括範例要求、注意事項，以及資料與安全性的相關資訊，請參閱[使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)。
+如需詳細資訊，包括範例要求、注意事項，以及資料與安全性的相關資訊，請參閱[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)。

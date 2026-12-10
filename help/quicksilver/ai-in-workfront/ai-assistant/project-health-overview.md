@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2102'
 ht-degree: 2%
@@ -31,7 +31,7 @@ ht-degree: 2%
 
 >[!IMPORTANT]
 >
->* 從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>* 從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 >* 專案健康狀態功能目前僅適用於參與Beta階段的使用者。
 
 Adobe Workfront的專案運作狀態功能利用AI Assistant的強大功能，立即為您提供專案執行方式、需要您關注的領域以及如何避免可能會耗費您時間和金錢的問題的評估。
@@ -42,7 +42,7 @@ AI助理可以產生下列物件的專案健康情況評估：
 * 單一計畫
 * 多個專案
 
-如需AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+如需AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 +++ 展開以檢視這篇文章中所述功能的存取權要求。
 
@@ -101,7 +101,7 @@ AI助理可以產生下列物件的專案健康情況評估：
 
   ![AI喜好設定區段](assets/ai-preferences.png)
 
-如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)和[設定系統偏好設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
+如需詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)和[設定系統偏好設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
 
 ## 如何計算專案健康狀態
 

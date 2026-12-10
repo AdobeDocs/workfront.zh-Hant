@@ -17,7 +17,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2674'
 ht-degree: 2%
@@ -44,7 +44,7 @@ AI共同作業人員是將AI代理程式帶入您的專案、任務和問題的�
 
   如需詳細資訊，請參閱[使用工作代理](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md)。
 
-  如需Adobe CX Enterprise Coworker的詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+  如需Adobe CX Enterprise Coworker的詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 AI共同作業人員使用的授權不會收費。 如果您的組織有200個Workfront授權並建立AI Collaborator，接著會使用201個授權，但只需付費200個。
 
@@ -69,7 +69,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 * **Adobe原生共同作業人員**： Select提供的共同作業人員之一： **檢閱代理程式**、**專案協調員**、**錄取協調員**&#x200B;或&#x200B;**CX Coworker**。 每個卡片都會顯示共同作業人員所做的工作型別，例如「稽核」、「專案」或「任務/問題」。
 * **準備使用**：開啟預先建立的共同作業人員，例如Metadata Manager、Production Specialist、Version Comparer或Context Summarizer，並切換按鈕。
 
-如需預先建立的共同作業人員的說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)。
+如需預先建立的共同作業人員的說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
 </div>
 
@@ -110,7 +110,7 @@ becky check me: Added the next section to describe the new Add Collaborator page
 
 * 貴組織必須已簽署一份Adobe Gen AI合約。
 
-  如需詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+  如需詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 * 您必須先在Workfront中設定品牌，才能將其用於AI檢閱者。
 
   如需指示，請參閱[為AI檢閱者建立和管理品牌](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-a-brand.md)。
@@ -185,7 +185,7 @@ AI檢閱者可設定為使用Workfront品牌或Adobe Brand Intelligence。
    >如果您是群組管理員，此欄位只會顯示您是管理員的群組。 群組管理員必須選取至少一個群組。
 
 1. 在&#x200B;**選擇代理程式來源**&#x200B;區域中，選取您要使用Adobe Native、連線在Copilot等通用平台中建立的代理程式，或使用自訂代理程式。
-1. （視條件而定）如果您選取Adobe Native，請選取您要使用的共同作業人員：CX Enterprise Coworker共同作業人員或預先建立的AI共同作業人員，例如Intract Coordinator。 如需有關預先建立的共同作業人員的詳細資訊，包括說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)。
+1. （視條件而定）如果您選取Adobe Native，請選取您要使用的共同作業人員：CX Enterprise Coworker共同作業人員或預先建立的AI共同作業人員，例如Intract Coordinator。 如需有關預先建立的共同作業人員的詳細資訊，包括說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
    >[!NOTE]
    >
@@ -235,7 +235,7 @@ AI檢閱者可設定為使用Workfront品牌或Adobe Brand Intelligence。
    >
    >如果您是群組管理員，此欄位只會顯示您是管理員的群組。 群組管理員必須選取至少一個群組。
 
-1. （視條件而定）如果您已選取Adobe原生共同作業人員，就不需要提供外部平台認證。 如需Adobe原生共同作業人員的詳細資訊，包括說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)。
+1. （視條件而定）如果您已選取Adobe原生共同作業人員，就不需要提供外部平台認證。 如需Adobe原生共同作業人員的詳細資訊，包括說明，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
    >[!NOTE]
    >

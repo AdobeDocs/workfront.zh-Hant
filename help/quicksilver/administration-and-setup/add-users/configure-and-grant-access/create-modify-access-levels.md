@@ -32,7 +32,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 95af5acdd910c0cbafd019dfe9f5397331d7370b
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1673'
 ht-degree: 8%
@@ -85,7 +85,7 @@ ht-degree: 8%
 {{step-1-to-setup}}
 
 1. 按一下左側面板中的&#x200B;**存取層級**。
-1. 選取您要複製與自訂的存取層級，然後按一下&#x200B;**複製**&#x200B;圖示![復製圖示](assets/copy-icon.png)。
+1. Select您要複製和自訂的存取層級，然後按一下&#x200B;**複製**&#x200B;圖示![復製圖示](assets/copy-icon.png)。
 
    或
 
@@ -238,9 +238,9 @@ ht-degree: 8%
    <tr>
       <td role="rowheader">停用 Workfront 中的 CX Coworker 面板</td> 
       <td>
-      <p>選取此設定以允許使用者存取「同事」面板。</p> 
+      <p>Select此設定可允許使用者存取「同事」面板。</p> 
       <p>依預設會選取此選項。</p>
-      <p>如需詳細資訊，請參閱<a href="/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">在Workfront中使用CX Enterprise Coworker</a>。</p>
+      <p>如需詳細資訊，請參閱<a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">在Workfront中使用CX Enterprise Coworker</a>。</p>
       <p><b>注意：</b></p>
       <p>並非所有客戶都可以存取同事。</p>
       </td> 
@@ -253,7 +253,7 @@ ht-degree: 8%
         <tr>
       <td role="rowheader">停用構思空間</td> 
       <td>
-      <p>選取此設定以允許使用者存取創意空間。</p> 
+      <p>Select此設定可允許使用者存取創意空間。</p> 
       <p>依預設會選取此選項。</p>
       <p>如需詳細資訊，請參閱<a href="/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md" class="MCXref xref">開始使用Adobe Workfront規劃</a>的創意空間。</p>
       <p><b>注意：</b></p>

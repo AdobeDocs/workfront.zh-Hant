@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '3755'
+source-wordcount: '3756'
 ht-degree: 3%
 ---
 
@@ -23,7 +23,7 @@ ht-degree: 3%
 
 本文列出[!DNL Adobe Workfront] MCP伺服器公開至已連線之AI代理平台的工具。 當您要求平台尋找、建立、更新或刪除Workfront專案時，平台會代表您呼叫這些工具。
 
-如需有關如何透過AI代理平台使用這些工具的資訊，請參閱[使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)。 如需如何設定連線的詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)。
+如需有關如何透過AI代理平台使用這些工具的資訊，請參閱[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)。 如需如何設定連線的詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)。
 
 >[!IMPORTANT]
 >
@@ -47,7 +47,7 @@ ht-degree: 3%
 >[!IMPORTANT]
 >
 >當您設定與Workfront MCP伺服器的連線時，會選取工具集。
->如需資訊與指示，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
+>如需資訊與指示，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)
 
 工具集可讓您選取AI使用者端所需的Workfront功能，而非公開完整的MCP目錄。 對於預先載入所有工具定義、必須保持在工具計數限制範圍內，或受益於更聚焦工具清單的使用者端，此功能會很有用。
 
@@ -96,7 +96,7 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 * **唯讀MCP工具** （預設為啟用）
 * **寫入MCP工具** （預設為停用）
 
-如果AI代理平台可以找到Workfront專案，但無法建立、更新或刪除它們，請要求Workfront管理員啟用寫入動作。 如需詳細資訊，請參閱&#x200B;*設定Adobe Workfront MCP伺服器*&#x200B;中的[管理員必要條件](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites)。
+如果AI代理平台可以找到Workfront專案，但無法建立、更新或刪除它們，請要求Workfront管理員啟用寫入動作。 如需詳細資訊，請參閱&#x200B;*設定Adobe Workfront MCP伺服器*&#x200B;中的[管理員必要條件](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#admin-prerequisites)。
 
 ## 核准工具
 

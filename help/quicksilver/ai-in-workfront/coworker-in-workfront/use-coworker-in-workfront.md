@@ -10,7 +10,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '518'
 ht-degree: 3%
@@ -67,7 +67,7 @@ ht-degree: 3%
 
 1. 如果Co-worker沒有提供您需要的答案，請調整您的提示，然後再試一次。
 
-   對於範例提示，請參閱文章[使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)中的提示。
+   對於範例提示，請參閱文章[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)中的提示。
 1. 使用聊天輸入方塊中的任何動作：
 
    * **+ （附加）**：開啟下列功能的附加功能表：

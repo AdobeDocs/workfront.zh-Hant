@@ -6,7 +6,16 @@ author: Alina
 feature: Product Announcements
 role: User, Admin
 recommendations: noDisplay, noCatalog
-source-git-commit: 8f8f4e7962bfde525470842caecd49f03b758b29
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: c10f2e93-7a58-4212-aa24-684c265ebe76
+    internal-label: Requests
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '2241'
 ht-degree: 1%
@@ -158,7 +167,7 @@ Beta版計畫的第一階段可讓您連線兩個執行個體並開始工作。
 1. 按一下&#x200B;**建立連線**。
 
    新連線會顯示在狀態為&#x200B;**擱置中**&#x200B;的連線清單中。
-1. 選取新連線以檢視其詳細資料。
+1. Select新連線，以檢視其詳細資訊。
 
    >[!TIP]
    >
@@ -244,8 +253,8 @@ Beta版計畫的第一階段可讓您連線兩個執行個體並開始工作。
 1. 檢閱請求資訊和表單答案。
 1. 按一下要求名稱右側的&#x200B;**更多**&#x200B;功能表，然後&#x200B;**建立物件**。
 1. 在&#x200B;**建立物件**&#x200B;對話方塊中，更新下列欄位：
-   * **動作**：從功能表選取動作。 例如，**建立單一專案**
-   * **專案範本**：選取可用的範本。
+   * **動作**：從功能表Select動作。 例如，**建立單一專案**
+   * **專案範本**： Select是可用的範本。
    * **專案所有者**：新增專案所有者。
    * **模組**：選擇顯示物件的產品。 如果您選擇&#x200B;**工作流程**，則會在Workfront的提供者執行個體中建立專案。
    * **自訂表單**：如有需要，請附加自訂表單。

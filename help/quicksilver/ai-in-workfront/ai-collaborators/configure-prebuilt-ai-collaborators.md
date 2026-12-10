@@ -6,10 +6,10 @@ description: 身為Adobe Workfront管理員，您可以從Adobe將預先建立�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '721'
-ht-degree: 2%
+ht-degree: 3%
 ---
 # 設定預先建立的AI共同作業人員
 
@@ -25,7 +25,7 @@ becky check me: Added the Preview notice because this article now has highlighte
 
 當您設定工作代理程式時，您會選取預先建立的共同作業人員作為代理程式的來源。 然後，您可以命名「工作代理程式」、設定其存取層級，並選擇它可以採取的動作。 使用者會以指派任何其他工作代理程式的相同方式，將已設定的工作代理程式指派給任務或問題。 使用者不需要知道代理程式是預先建立的共同作業人員。
 
-如需工作代理程式和其他AI共同作業人員型別的詳細資訊，請參閱[設定AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)。
+如需工作代理程式和其他AI共同作業人員型別的詳細資訊，請參閱[設定AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)。
 
 ## 存取權要求
 
@@ -60,7 +60,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 ## 先決條件
 
-貴組織必須啟用Adobe CX Coworker。 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+貴組織必須啟用Adobe CX Coworker。 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 ## 設定預先建立的AI共同作業人員
 
@@ -68,7 +68,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 您可以在設定工作代理時設定預先建立的AI共同作業人員。 在&#x200B;**選擇代理程式來源**&#x200B;區域中，選取&#x200B;**Adobe Native**，然後從下列清單中選取您要使用的預先建立Collaborator。
 
-如需完整步驟，請參閱[在生產環境中設定工作代理程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)。
+如需完整步驟，請參閱[在生產環境中設定工作代理程式](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent-in-workfront)。
 
 ### 在預覽環境中
 
@@ -76,7 +76,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 您從&#x200B;**新增共同作業人員**&#x200B;頁面開啟預先建立的AI共同作業人員。 在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下您要設定的共同作業人員，例如&#x200B;**錄取協調員**&#x200B;或&#x200B;**CX Coworker**。 有些預先建立的共同作業人員會列在&#x200B;**準備使用**&#x200B;下，您可以透過切換將其開啟。
 
-如需[詳細資料]和[觸發器]區域的步驟，請參閱[在預覽環境中設定共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
+如需[詳細資料]和[觸發器]區域的步驟，請參閱[在預覽環境中設定共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
 
 </div>
 
@@ -88,7 +88,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 由Adobe Agent Orchestrator提供支援的CX Enterprise Coworker代理程式。
 
-如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 ### 輸入協調器 {#intake-coordinator}
 
@@ -113,7 +113,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 以下AI共同作業人員已可供使用。 在&#x200B;**新增Collaborator**&#x200B;頁面的&#x200B;**準備使用**&#x200B;區域中，開啟您要使用Collaborator的切換按鈕。
 
-### 內容摘要器 {#context-summarizer}
+### 內容摘要產生器 {#context-summarizer}
 
 「內容摘要產生器」會摘要促銷活動，並將摘要以更新形式發佈至其連線的專案。 它可讓簡短的資訊順流而下，因此內容不會分散開來。 這可協助行銷活動經理和專案經理保持專案團隊的最新狀態，而不需撰寫報告。
 
@@ -131,7 +131,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 需求：檔案必須有一個以上的版本。
 
-### 中繼資料管理員 {#metadata-manager}
+### 中繼資料管理器 {#metadata-manager}
 
 中繼資料管理員可在工作進行中時協助行銷團隊尋找、標籤和標籤檔案，而非稍後在程式中尋找、標籤和標籤檔案。 它會建議可搜尋的影像中繼資料，並在套用前進行詢問。
 

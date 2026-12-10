@@ -6,7 +6,20 @@ feature: Work Management
 role: User
 topic: Collaboration
 recommendations: noDisplay, noCatalog
-source-git-commit: 8ad0daeaea046ae28af2ffe62750c43743b76679
+autotag-review: '2026-12-09T17:07:43.574Z'
+TQID: 'https://experienceleague.adobe.com/0FQ7Z0twDvIedAgrIJ-Lu1ruiGWnwaRD4AMzUcYuagY'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: 9e23143e-3f4f-5cbb-821d-095a63bee200
+    internal-label: Strategic Planning
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
 workflow-type: tm+mt
 source-wordcount: '164'
 ht-degree: 0%

@@ -15,7 +15,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '785'
 ht-degree: 4%
@@ -24,13 +24,13 @@ ht-degree: 4%
 
 >[!IMPORTANT]
 >
->從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 Workfront的AI Assistant是一款功能強大的工具，可協助您提供關於帳戶資料和特定物件型別的有用資訊，以更有效完成工作。
 
 在本文中，您將瞭解AI助理的目前最佳實務，包括如何撰寫清除提示、您可以要求哪些物件型別提供資訊，以及如何在需要時存取其他資源以驗證資訊。
 
-如需AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)。
+如需AI助理的詳細資訊，請參閱[AI助理概述](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)。
 
 >[!NOTE]
 >

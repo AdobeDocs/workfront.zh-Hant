@@ -10,7 +10,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '462'
 ht-degree: 3%
@@ -25,7 +25,7 @@ ht-degree: 3%
 
 這些技能所涵蓋的技能可在同事中透過對話介面取得，您不需要直接呼叫這些技能。 不過，如果您確實要直接呼叫技能，可以在「同事」面板中輸入斜線`/`並輸入技能名稱，以呼叫技能。
 
-對於範例提示，請參閱文章[使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)中的提示。
+對於範例提示，請參閱文章[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)中的提示。
 
 ## Workfront規劃技能
 
@@ -71,7 +71,7 @@ ht-degree: 3%
 
 同事有多種技能可使用Workfront規劃構思空間。 這些涵蓋的動作包括：
 
-<!--list duplicated in: help/quicksilver/workfront-basics/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
+<!--list duplicated in: help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-prompts-and-best-practices.md-->
 
 * 行銷活動構想 — 使用您附加的來原始檔和其他來源，在行銷活動和其他主題的畫布上集思廣益並產生構想卡片。 這是構思的主要起點。
 * Campaign對話 — 在Ideation Space應用程式中以對話方式處理行銷活動想法。

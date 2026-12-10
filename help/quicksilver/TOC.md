@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '14807'
+source-wordcount: '14823'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -503,9 +503,6 @@ ht-degree: 2%
       * [將舊版產品組合轉換為Adobe雲端儲存空間](administration-and-setup/set-up-workfront/configure-system-defaults/convert-portfolios-to-acs.md)
       * [建立和編輯業務規則](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/business-rules.md)
       * [設定自訂本地化](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-custom-localization.md)
-      * [設定AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)
-      * [設定預先建立的AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)
-      * [AI 協作者](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/ai-collaborators-overview.md)
     * 設定時程表和時程表偏好設定 {#configure-timesheets-schedules}
       * [設定時程表和時程表偏好設定](administration-and-setup/set-up-workfront/configure-timesheets-schedules/configure-timesheets-and-schedules.md)
       * [排程總覽](administration-and-setup/set-up-workfront/configure-timesheets-schedules/schedules-overview.md)
@@ -967,30 +964,6 @@ ht-degree: 2%
       * [在首頁區域將專案標示為完成](workfront-basics/using-home/using-the-home-area/mark-item-done-in-home.md)
       * [使用我的更新區域](workfront-basics/using-home/using-the-home-area/my-updates-area.md)
       * [使用我的請求Widget](workfront-basics/using-home/using-the-home-area/my-requests-widget.md)
-  * AI 助理 {#ai-assistant}
-    * [AI 助理](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md)
-    * [AI 助理概觀](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md)
-    * [使用AI助理摘要](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)
-    * [取得AI助理的協助](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)
-    * [AI助理提示最佳實務](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)
-    * [使用AI助理修訂計算欄位公式](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)
-    * [使用AI助理來處理專案、任務和問題](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)
-    * [啟用或停用AI助理](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)
-    * [簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)
-    * [使用AI自動填寫請求](/help/quicksilver/workfront-basics/ai-assistant/autofill-request-with-ai.md)
-    * [專案健康情況概觀](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)
-  * Workfront MCP伺服器 {#workfront-mcp-server}
-    * [Workfront MCP伺服器：文章索引](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server.md)
-    * [Adobe Workfront MCP伺服器概述](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-overview.md)
-    * [設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)
-    * [使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)
-    * [Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)
-    * [可直接安裝的技能](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)
-  * Workfront中的CX Enterprise Coworker {#coworker-in-workfront}
-    * [Workfront中的CX Enterprise Coworker：文章索引](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)
-    * [Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)
-    * [CX Enterprise Coworker中的Workfront技能](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)
-    * [在Workfront中使用CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)
   * 更新工作專案並檢視更新 {#update-work-items-view-updates}
     * [更新工作專案和檢視更新：文章索引](workfront-basics/updating-work-items-and-viewing-updates/update-work-items-and-view-updates.md)
     * [更新區段概觀](workfront-basics/updating-work-items-and-viewing-updates/updates-tab-overview.md)
@@ -1107,6 +1080,37 @@ ht-degree: 2%
     * [多個瀏覽器分頁導致Workfront登出](workfront-basics/tips-tricks-and-troubleshooting/multiple-browser-tabs-cause-logout.md)
     * [如何共用物件而不產生通知](workfront-basics/tips-tricks-and-troubleshooting/how-to-share-objects-without-sending-out-notifications.md)
     * [已更新時區名稱](/help/quicksilver/workfront-basics/tips-tricks-and-troubleshooting/deprecated-time-zone-names.md)
+* Workfront中的AI {#ai-in-workfront}
+  * [Workfront中的AI：文章索引](ai-in-workfront/ai-in-workfront.md)
+  * AI 助理 {#ai-assistant}
+    * [AI 助理](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md)
+    * [AI 助理概觀](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md)
+    * [使用AI助理摘要](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)
+    * [取得AI助理的協助](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)
+    * [AI助理提示最佳實務](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md)
+    * [使用AI助理修訂計算欄位公式](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md)
+    * [使用AI助理來處理專案、任務和問題](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)
+    * [啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)
+    * [簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)
+    * [使用AI自動填寫請求](/help/quicksilver/ai-in-workfront/ai-assistant/autofill-request-with-ai.md)
+    * [專案健康情況概觀](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)
+  * Workfront MCP伺服器 {#workfront-mcp-server}
+    * [Workfront MCP伺服器：文章索引](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server.md)
+    * [Adobe Workfront MCP伺服器概述](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-overview.md)
+    * [設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)
+    * [使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)
+    * [Adobe Workfront MCP伺服器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)
+    * [可直接安裝的技能](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)
+  * Workfront中的CX Enterprise Coworker {#coworker-in-workfront}
+    * [Workfront中的CX Enterprise Coworker：文章索引](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)
+    * [Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+    * [CX Enterprise Coworker中的Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)
+    * [在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)
+  * AI 協作者 {#ai-collaborators}
+    * [AI共同作業人員：文章索引](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators.md)
+    * [AI 協作者](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
+    * [設定AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
+    * [設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
 * 敏捷 {#agile}
   * [敏捷](agile/agile.md)
   * [展示板概述](agile/boards-overview.md)
@@ -2270,7 +2274,7 @@ ht-degree: 2%
     * [工作區範本清單](planning/architecture/workspace-templates.md)
   * Adobe Workfront規劃欄位 {#adobe-workfront-planning-fields}
     * [欄位：文章索引](planning/fields/fields-information.md)
-    * [欄位概觀](planning/fields/fields-overview.md)
+    * [Workfront Planning欄位概觀](planning/fields/fields-overview.md)
     * [建立欄位](planning/fields/create-fields.md)
     * [編輯欄位設定](planning/fields/edit-fields.md)
     * [刪除欄位](planning/fields/delete-fields.md)

@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 1%
@@ -716,7 +716,7 @@ becky check me: Draft announcement for the AI Assistant end of availability, bas
 
 如果您目前使用AI助理來摘要工作、尋找資訊或取得說明，請規劃在該日期之前改用同事。
 
-如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 ### Workfront Planning的構思空間現在可在Open Beta中使用
 

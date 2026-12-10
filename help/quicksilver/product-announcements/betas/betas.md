@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8a97de33f637a5367cfdfbe5eb1cbd5512021856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 0%
@@ -40,7 +40,7 @@ ht-degree: 0%
 
 * 專案健康
 
-  如需詳細資訊，請參閱[專案狀況概觀](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md)。
+  如需詳細資訊，請參閱[專案狀況概觀](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md)。
 
 * Workfront內容檢閱者
 

@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 1%
@@ -27,7 +27,7 @@ ht-degree: 1%
 
 工作代理是可直接指派給Workfront任務、問題和請求的AI共同作業人員。 就像其他AI共同作業人員一樣，工作代理會在「設定」區域中設定，並像使用者一樣指派給工作專案。
 
-您可以使用現成可用的Adobe原生工作代理程式，例如CX Enterprise Coworker共同作業程式或預先建立的AI共同作業程式，例如錄取協調員（如需詳細資訊，請參閱[設定預先建立的AI共同作業程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)），或連線到外部平台的工作代理程式。 可用的功能和設定要求取決於代理程式的來源。
+您可以使用現成可用的Adobe原生工作代理程式，例如CX Enterprise Coworker共同作業程式或預先建立的AI共同作業程式，例如錄取協調員（如需詳細資訊，請參閱[設定預先建立的AI共同作業程式](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)），或連線到外部平台的工作代理程式。 可用的功能和設定要求取決於代理程式的來源。
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -37,7 +37,7 @@ ht-degree: 1%
 >
 >如需有關棄用的資訊，請參閱Writer檔案中的[代理程式庫移轉與棄用](https://support.writer.com/articles/8335689949-migrating-no-code-agents)。
 
-如需有關在Workfront中建立工作代理程式的資訊和指示，請參閱設定AI共同作業人員一文中的[設定工作代理程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)。
+如需有關在Workfront中建立工作代理程式的資訊和指示，請參閱設定AI共同作業人員一文中的[設定工作代理程式](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)。
 
 ## 存取權要求
 
@@ -49,7 +49,7 @@ ht-degree: 1%
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] 封裝</td> 
-   <td><p>選取、Prime或Ultimate</p></td> 
+   <td><p>Select、Prime或Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
@@ -88,7 +88,7 @@ ht-degree: 1%
 >* Workfront MCP伺服器不需要新增至作為工作代理程式的代理程式，也不需要連線工作代理程式才能運作。
 >* 工作代理目前支援在Copilot Studio、Claude、OpenAI和IBM中建立的代理。
 >* 在Copilot Studio中設定代理程式時，您必須將安全性設定為&#x200B;**無驗證**。
->* 如需有關在Workfront中建立工作代理程式的資訊和指示，請參閱設定AI共同作業人員一文中的[設定工作代理程式](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent)。
+>* 如需有關在Workfront中建立工作代理程式的資訊和指示，請參閱設定AI共同作業人員一文中的[設定工作代理程式](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent)。
 
 ## 工作代理程式讀取的資訊
 

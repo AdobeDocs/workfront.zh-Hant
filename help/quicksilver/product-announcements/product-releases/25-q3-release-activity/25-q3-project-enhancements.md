@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '913'
 ht-degree: 0%
@@ -124,6 +124,6 @@ ht-degree: 0%
 
 以前，AI助理的回應中不會提供此資訊。
 
-如需有關使用AI助理取得Workfront專案相關資訊的資訊，請參閱[使用AI助理處理專案、任務和問題](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)。
+如需有關使用AI助理取得Workfront專案相關資訊的資訊，請參閱[使用AI助理處理專案、任務和問題](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)。
 
 

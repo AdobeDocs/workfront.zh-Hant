@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 4%
 ---
 # 授予品牌許可權的存取權
@@ -64,7 +64,7 @@ ht-degree: 4%
 * 您的組織必須有GenStudio Foundation。
   * Workfront中的AI檢閱者提供GenStudio Foundation中可用於資產檢閱和核准工作流程的功能。 您不需要直接存取GenStudio Foundation即可完成工作。 您透過AI Reviewer存取GenStudio Foundation功能須遵守Workfront合約的條款。
 * Adobe必須有已簽署的Adobe Gen AI合約檔案。
-如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## &#x200B;1. 在Admin Console中設定品牌許可權
 
@@ -154,4 +154,4 @@ ht-degree: 4%
    ![允許存取品牌設定](assets/access-for-brands.png)
 1. 按一下「**儲存**」。
 
-設定Brands後，您可以建立AI檢閱者，以根據檢閱和核准工作流程中的品牌准則來檢閱資產。 如需詳細資訊，請參閱[設定AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)。
+設定Brands後，您可以建立AI檢閱者，以根據檢閱和核准工作流程中的品牌准則來檢閱資產。 如需詳細資訊，請參閱[設定AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)。

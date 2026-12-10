@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '290'
 ht-degree: 0%
@@ -57,4 +57,4 @@ Adobe Workfront提供一些可直接安裝在LLM的技能。 技能指南會指�
 
 | 技能/資料夾連結 | 技能說明 | 可用於 |
 |---|---|---|
-| [Planning解決方案架構者](https://github.com/adobe/skills/tree/main/plugins/workfront/skills/wf-planning-solution-architect) | 設定Workfront規劃工作區以滿足您的需求，並回答有關Workfront規劃的問題。 | 克勞德 |
+| [Planning解決方案架構者](https://github.com/adobe/skills/tree/main/plugins/workfront/skills/wf-planning-solution-architect) | 設定Workfront規劃工作區以滿足您的需求，並回答有關Workfront規劃的問題。 | Claude |

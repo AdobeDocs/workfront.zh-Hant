@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 0%
@@ -64,6 +64,6 @@ ht-degree: 0%
 為了更輕鬆地在Workfront中管理您的工作專案，我們已更新AI助理來處理專案、任務和問題。 現在，AI助理可以根據您指定的條件找到專案、任務和問題，例如「尋找本週到期的工作」。
 以前，AI助理無法直接處理專案、任務和問題。
 
-您的Workfront管理員可以為您的組織啟用或停用AI助理。 AI助理可用於具有Select、Prime和Ultimate計畫的執行個體。
+您的Workfront管理員可以為您的組織啟用或停用AI助理。 AI助理可用於Select、Prime和Ultimate計畫的例項。
 
-如需詳細資訊，請參閱[使用AI助理來處理專案、任務和問題](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)。
+如需詳細資訊，請參閱[使用AI助理來處理專案、任務和問題](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)。

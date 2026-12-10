@@ -25,7 +25,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '694'
 ht-degree: 5%
@@ -34,7 +34,7 @@ ht-degree: 5%
 
 >[!IMPORTANT]
 >
->從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。 AI助理在2027年4月15日後將不再可用。 如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 Workfront的AI助理可在自然語言對話中提供應用程式內資訊和建議，協助您完成工作。 AI助理可以透過以下方式為您提供更流暢的工作體驗
 
@@ -72,14 +72,14 @@ Workfront的AI助理可在自然語言對話中提供應用程式內資訊和建
 * 您的組織必須有Select、Prime或Ultimate Workfront計畫
 * Adobe必須已簽署檔案Adobe Gen AI合約
 
-  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## AI助理的考量事項
 
 * AI助理對於您已開啟的頁面而言是前後關聯感應式的。 例如，在專案頁面的AI助理中輸入「摘要此專案」會傳回該特定專案的摘要。
 * Workfront管理員必須為貴組織中的使用者啟用AI助理。 AI助理是透過存取層級啟用。
 
-  如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
+  如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 * Workfront Planning AI Assistant與Workfront AI Assistant的功能不同。
 
@@ -94,15 +94,15 @@ AI助理目前提供下列功能：
 
 * 摘要專案、任務、問題或檔案。
 
-  如需詳細資訊，請參閱[使用AI助理摘要](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)。
+  如需詳細資訊，請參閱[使用AI助理摘要](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)。
 
 * 提供從Adobe Experience League上的Workfront檔案提取的指示或參考資訊。
 
-  如需詳細資訊，請參閱[從AI助理取得說明](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)。
+  如需詳細資訊，請參閱[從AI助理取得說明](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)。
 
 * 在Workfront中尋找特定專案。
 
-  如需詳細資訊，請參閱[使用AI助理來處理專案、任務和問題](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md)。
+  如需詳細資訊，請參閱[使用AI助理來處理專案、任務和問題](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md)。
 
 * 產生或修訂已計算自訂欄位的公式。
 
@@ -110,7 +110,7 @@ AI助理目前提供下列功能：
   >
   >此功能僅適用於Prime或Ultimate Workfront計畫上的組織。
 
-  如需詳細資訊，請參閱[使用AI助理產生或修訂計算欄位公式](/help/quicksilver/workfront-basics/ai-assistant/use-ai-assistant-to-check-formulas.md)。
+  如需詳細資訊，請參閱[使用AI助理產生或修訂計算欄位公式](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-assistant-to-check-formulas.md)。
 
 * 在以下時間範圍內概述專案的更新、上傳的檔案和其他顯著變更：優先順序中的24小時、3天、7天。
 
@@ -133,7 +133,7 @@ AI助理目前提供下列功能：
 
 ## 存取 AI 助理
 
-1. 在任何Workfront頁面頂端，按一下AI助理圖示![AI助理圖示](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png)。
+1. 在任何Workfront頁面頂端，按一下AI助理圖示![AI助理圖示](/help/quicksilver/ai-in-workfront/ai-assistant/assets/ai-assistant-icon.png)。
 1. 在熒幕右側的面板中輸入您的問題或提示。
 
    如果您無法在此面板中輸入，表示貴組織沒有已簽署的檔案Adobe Gen AI合約。
@@ -144,7 +144,7 @@ AI助理目前提供下列功能：
 
 如果您的組織沒有已簽署的Adobe Gen AI檔案合約，則無法為您的組織啟用AI Assistant。
 
-如需有關使用者和管理員看到的訊息以及如何請求合約的資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+如需有關使用者和管理員看到的訊息以及如何請求合約的資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
 
 ## 在AI助理中建立提示的提示
 

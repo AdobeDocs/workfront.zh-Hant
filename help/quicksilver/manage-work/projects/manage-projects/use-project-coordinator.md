@@ -4,7 +4,7 @@ content-type: reference
 description: 瞭解如何使用專案協調器，這個現成的AI共同作業程式可監控專案狀態並追蹤逾期任務。
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 4%
@@ -16,9 +16,9 @@ ht-degree: 4%
 
 使用專案協調員不需要在Workfront外部設定代理程式。
 
-如需設定專案協調器的說明，請參閱「設定AI共同作業人員」一文中的[「設定專案協調器」](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)。
+如需設定專案協調器的說明，請參閱「設定AI共同作業人員」一文中的[「設定專案協調器」](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)。
 
-如需一般的AI共同作業人員資訊，請參閱[設定AI共同作業人員](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md)。
+如需一般的AI共同作業人員資訊，請參閱[設定AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)。
 
 ## 存取權要求
 
@@ -30,7 +30,7 @@ ht-degree: 4%
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] 封裝</td> 
-   <td><p>選取、Prime或Ultimate</p></td> 
+   <td><p>Select、Prime或Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
@@ -100,4 +100,4 @@ ht-degree: 4%
 
 ## 設定專案協調員
 
-如需設定專案協調器的說明，請參閱「設定AI共同作業人員」一文中的[「設定專案協調器」](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator)。
+如需設定專案協調器的說明，請參閱「設定AI共同作業人員」一文中的[「設定專案協調器」](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator)。

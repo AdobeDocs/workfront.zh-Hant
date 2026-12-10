@@ -10,7 +10,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2332'
 ht-degree: 1%
@@ -62,10 +62,10 @@ ht-degree: 1%
 
 * 您的Workfront管理員必須為貴組織啟用AI助理。
 
-  如需詳細資訊，請參閱AI助理總覽一文中的[&#x200B; AI助理的必要條件](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
+  如需詳細資訊，請參閱AI助理總覽一文中的[&#x200B; AI助理的必要條件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
 * 您的Workfront管理員必須為您的存取層級啟用AI助理。
 
-  如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md)。
+  如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 考量事項
 
@@ -97,7 +97,7 @@ ht-degree: 1%
 >
 >這些一般使用功能適用於其組織已在檔案中簽署Adobe AI合約的所有使用者。
 
-如需這些一般使用技能的最佳實務和提示，請參閱[AI助理提示和最佳實務](/help/quicksilver/workfront-basics/ai-assistant/ai-prompts-best-practices.md)。
+如需這些一般使用技能的最佳實務和提示，請參閱[AI助理提示和最佳實務](/help/quicksilver/ai-in-workfront/ai-assistant/ai-prompts-best-practices.md)。
 
 <!--Follow up with Oznur-->
 
@@ -105,7 +105,7 @@ ht-degree: 1%
 
 同事可提供從Workfront檔案取得的指示或參考資訊。
 
-如需有關從Workfront檔案提取資訊的詳細資訊，請參閱[從AI助理取得說明](/help/quicksilver/workfront-basics/ai-assistant/use-ai-to-retrieve-instructions.md)。
+如需有關從Workfront檔案提取資訊的詳細資訊，請參閱[從AI助理取得說明](/help/quicksilver/ai-in-workfront/ai-assistant/use-ai-to-retrieve-instructions.md)。
 
 範例：如何變更任務期間型別？
 
@@ -113,7 +113,7 @@ ht-degree: 1%
 
 同事可以彙總已上傳至Workfront的專案、任務或問題<!--, or documents-->。
 
-如需有關專案、任務和問題摘要的詳細資訊，請參閱[使用AI助理摘要](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md)。
+如需有關專案、任務和問題摘要的詳細資訊，請參閱[使用AI助理摘要](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md)。
 
 範例：摘要說明名為「秋季促銷活動2026」的專案。
 
@@ -125,7 +125,7 @@ Coworker can find work items like projects, tasks, and issues
 
 Example: Find all tasks assigned to me that are due this week.
 
-For more information on using AI Assistant to locate project, tasks, and issues, see [se AI Assistant to work with projects, tasks, and issues](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+For more information on using AI Assistant to locate project, tasks, and issues, see [se AI Assistant to work with projects, tasks, and issues](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 -->
 
@@ -385,7 +385,7 @@ For more information on using Smart Filters, see [Filter your work with Smart fi
 
 ### Workfront Planning創意空間中的同事（測試版）
 
-<!--duplicated in help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md-->
+<!--duplicated in help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md-->
 
 * 行銷活動構想 — 使用您附加的來原始檔和其他來源，在行銷活動和其他主題的畫布上集思廣益並產生構想卡片。 這是構思的主要起點。
 * Campaign對話 — 在Ideation Space應用程式中以對話方式處理行銷活動想法。

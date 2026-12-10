@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 12313b324508721db1516fb49a18c6ffd5b6b311
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '4010'
+source-wordcount: '3998'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 2027年第一季度發行活動
@@ -91,7 +91,7 @@ ht-degree: 0%
 
 您現在可以使用Workfront MCP伺服器中的Planning行事曆工具來建立和管理Workfront Planning行事曆、假日和自訂事件。 這些工具可從任何與MCP相容的AI使用者端運作，包括Claude、Copilot和其他AI配線。
 
-如需詳細資訊，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)。
+如需詳細資訊，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)。
 
 ## 設定自訂事件和假日
 

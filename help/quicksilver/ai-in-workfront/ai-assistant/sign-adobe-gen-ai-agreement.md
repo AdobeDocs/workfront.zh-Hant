@@ -17,7 +17,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '360'
 ht-degree: 4%
@@ -71,7 +71,7 @@ Adobe需要貴組織簽署檔案上的Adobe Gen AI合約，才能為貴組織啟
 
 ## 請求Adobe Gen AI合約
 
-1. 身為Workfront管理員，請按一下AI助理圖示![AI助理圖示](/help/quicksilver/workfront-basics/ai-assistant/assets/ai-assistant-icon.png)。
+1. 身為Workfront管理員，請按一下AI助理圖示![AI助理圖示](/help/quicksilver/ai-in-workfront/ai-assistant/assets/ai-assistant-icon.png)。
 1. 開始在AI助理面板中輸入。
 1. 當Adobe Gen AI合約訊息出現時，請按一下&#x200B;**檢閱合約**。
 1. 輸入貴組織將簽署Adobe Gen AI合約之個人的名稱和電子郵件地址。

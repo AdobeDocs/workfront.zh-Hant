@@ -18,7 +18,7 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 311e830b96b3b2529301f1b8350037928512d411
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '3414'
 ht-degree: 0%
@@ -41,7 +41,7 @@ CX Coworker現在可以從Excel試算表匯入10,000筆或以上的記錄，並�
 
 您可以使用在Co-worker中附加檔案的現有功能，使用相同的結構化輸出來預覽和匯入記錄，因此對於任何大小的檔案，結果都是一致的。
 
-如需詳細資訊，請參閱[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)。
+如需詳細資訊，請參閱[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
 
 <!--
 
@@ -101,7 +101,7 @@ GenStudio for Performance Marketing Activations records now include an optional 
 
 您現在可以使用「同事」或Workfront MCP來建立、列出、檢視、更新及刪除記錄型別的商業規則。 新技能也可協助您產生公式引擎接受的商業規則公式，因此您會取得較少的無效公式。
 
-如需詳細資訊，請參閱[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md)或[使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/coworker-in-workfront/use-coworker-in-workfront.md)。
+如需詳細資訊，請參閱[CX Enterprise Coworker中的Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)或[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
 
 <!--
 
@@ -284,7 +284,7 @@ CX Enterprise Coworker Chat是一個對話式介面，用於完成工作。 以�
 >
 >CX Enterprise Coworker目前不適用於保健、金融或某些具有敏感資料的其他行業的組織。 AI助理仍可供這些組織使用。
 
-如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md)。
+如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 ## AI助理圖示已從記錄詳細資料預覽方塊中移除，以準備CX Enterprise Coworker啟動
 
@@ -303,7 +303,7 @@ CX Enterprise Coworker Chat是一個對話式介面，用於完成工作。 以�
 >
 >CX Enterprise Coworker目前不適用於保健、金融或某些具有敏感資料的其他行業的組織。 AI助理仍可供這些組織使用。
 
-如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md)。
+如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md)。
 
 ## 改善在複製具有一對一或一對多連線型別之連線欄位的記錄時的體驗
 
@@ -487,7 +487,7 @@ CX Enterprise Coworker Chat是一個對話式介面，用於完成工作。 以�
 
 除了初始設定，這項技能還支援持續性治理，在造成摩擦之前捕捉配置漂移、在限制成為阻隔器之前標籤接近的限制、在每個工作區中強制實施一致的標準（無論設定者為何），並為團隊中的任何成員提供準確的答案，而不需要等候專家。 總體而言，這涵蓋了正確設定工作區的完整生命週期，並隨著使用量增加而維持運作方式。
 
-如需詳細資訊，請參閱[可直接安裝的技能](/help/quicksilver/workfront-basics/workfront-mcp-server/direct-skills.md)。
+如需詳細資訊，請參閱[可直接安裝的技能](/help/quicksilver/ai-in-workfront/workfront-mcp-server/direct-skills.md)。
 
 ## 在表格檢視中拖放列
 

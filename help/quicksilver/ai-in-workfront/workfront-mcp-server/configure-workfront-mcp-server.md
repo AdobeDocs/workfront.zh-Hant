@@ -11,7 +11,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 20cb536b40af2dc7d3c5ddd1e3c08d6fbccb8466
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2484'
 ht-degree: 0%
@@ -46,7 +46,7 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront
 >https://mcp.workfront.adobe.com/mcp/v1/workfront?toolsets=core,comment-stream
 >```
 >
->如需工具集的詳細資訊，請參閱Adobe Workfront MCP伺服器工具一文中的[Workfront MCP伺服器中的工具集](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md#toolsets-in-the-workfront-mcp-server)。
+>如需工具集的詳細資訊，請參閱Adobe Workfront MCP伺服器工具一文中的[Workfront MCP伺服器中的工具集](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md#toolsets-in-the-workfront-mcp-server)。
 
 ## 先決條件
 
@@ -115,7 +115,7 @@ MCP伺服器存取許可權由兩個不同的管理員所控制。
 1. 使用您的認證登入[Claude](https://claude.ai)。
 1. 在左側功能表中，選取&#x200B;**自訂**&#x200B;圖示。
 1. 在左側導覽中選取&#x200B;**聯結器**。
-1. 選取&#x200B;**+**&#x200B;圖示，然後選取&#x200B;**新增自訂聯結器**。
+1. Select **+**&#x200B;圖示，然後選取&#x200B;**新增自訂聯結器**。
 1. 為聯結器提供所需的名稱（例如「Workfront」），並輸入MCP伺服器URL：
 
    ```
@@ -213,7 +213,7 @@ ChatGPT支援使用者建立的助理，稱為自訂GPT。 您可以使用自訂
 
 1. 在&#x200B;**指示**&#x200B;欄位中，說明您希望代理程式執行的動作。 包含您的流程以及如何使用Workfront等資訊。 建議您提供大量詳細資訊。
 1. 在上方導覽列中，按一下&#x200B;**工具**，然後按一下&#x200B;**新增工具**。
-1. 選取&#x200B;**模型內容通訊協定**&#x200B;拼貼。
+1. Select **模型內容通訊協定**&#x200B;圖磚。
 1. 在出現的面板中，輸入此連線的名稱和說明。
 1. 在伺服器URL欄位中，輸入URL：
 
@@ -330,11 +330,11 @@ https://mcp.workfront.adobe.com/mcp/v1/workfront
 * *您可以執行哪些Workfront動作？*
 * *列出您有權存取的Workfront工具。*
 
-您也可以在[Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)中檢視完整的工具清單。
+您也可以在[Adobe Workfront MCP伺服器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)中檢視完整的工具清單。
 
 ## 可用的工具
 
-Workfront MCP伺服器會公開連線的AI代理平台代表您呼叫的一組工具，例如搜尋Workfront、建立專案、更新欄位和管理核准的工具。 如需依Workfront區域分組的完整參考清單，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)。
+Workfront MCP伺服器會公開連線的AI代理平台代表您呼叫的一組工具，例如搜尋Workfront、建立專案、更新欄位和管理核准的工具。 如需依Workfront區域分組的完整參考清單，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)。
 
 ## 切換至其他Workfront執行個體
 
@@ -410,7 +410,7 @@ What happens next
 | 您無法連線至Workfront，或看到訊息顯示MCP伺服器存取已停用。 | 您的Workfront管理員已關閉您執行個體的MCP伺服器存取權。 | 請連絡您的Workfront管理員，要求他們在「系統偏好設定」中啟用MCP伺服器存取。 |
 | AI代理平台可以找到您的Workfront專案，但無法建立、更新或刪除它們。 | 您的Workfront管理員已停用Workfront MCP伺服器的寫入動作。 | 請連絡您的Workfront管理員，並要求他們啟用「系統偏好設定」中的寫入動作。 |
 
-如需連線後的日常疑難排解（例如，過時結果或意外的行為），請參閱[使用Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/use-workfront-mcp-server.md)。
+如需連線後的日常疑難排解（例如，過時結果或意外的行為），請參閱[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)。
 
 
 +++

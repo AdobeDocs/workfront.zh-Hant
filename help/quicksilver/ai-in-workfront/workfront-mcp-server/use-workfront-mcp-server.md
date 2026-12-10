@@ -11,7 +11,7 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 64b421c1e1b00d37f55458b49510d9ca496f70e8
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '2383'
 ht-degree: 0%
@@ -23,16 +23,16 @@ ht-degree: 0%
 
 ## 先決條件
 
-* 您必須設定AI代理平台與Workfront MCP伺服器之間的連線。 如需安裝指示，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)。
+* 您必須設定AI代理平台與Workfront MCP伺服器之間的連線。 如需安裝指示，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)。
 * 您的Workfront執行個體必須在Adobe Identity Management系統(IMS)上啟用。
 * 您必須擁有對您要使用的專案具有必要存取層級和物件許可權的Workfront帳戶。
 * 若要搭配Workfront Planning使用MCP，您的組織必須位於包含Adobe Workfront Planning的Workfront套件上。
 
-本文假設您已設定連線。 如需安裝程式的詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)。
+本文假設您已設定連線。 如需安裝程式的詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)。
 
 ## 可用的工具
 
-Workfront MCP伺服器會公開AI代理平台代表您呼叫的一組工具。 例如，搜尋Workfront、建立專案、更新欄位和管理核准的工具。 如需完整參考清單，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/workfront-basics/workfront-mcp-server/workfront-mcp-server-tools.md)。
+Workfront MCP伺服器會公開AI代理平台代表您呼叫的一組工具。 例如，搜尋Workfront、建立專案、更新欄位和管理核准的工具。 如需完整參考清單，請參閱[Adobe Workfront MCP伺服器工具](/help/quicksilver/ai-in-workfront/workfront-mcp-server/workfront-mcp-server-tools.md)。
 
 除了您的Workfront存取層級、物件許可權和任何MCP管理員控制以外，工具的可用性還取決於您組織的產品權益。
 
@@ -212,7 +212,7 @@ Workfront無法控制AI代理平台提供者處理您Workfront資料的方式。
 | 更新或刪除在Workfront中未生效。 | 您的Workfront管理員已停用Workfront MCP伺服器的寫入動作，或您無權對特定專案執行動作。 | 透過AI代理平台確認該動作已執行。 然後檢查是否已為Workfront MCP伺服器啟用寫入動作，以及您是否有變更專案的許可權。 |
 | 我看不到其他客戶可使用的工具。 | 您的組織無權存取該產品區域，或者您是在軟體權利檔案變更生效之前開始連線。 | 確認貴組織已獲授權的Workfront產品。 如果最近變更了軟體權利檔案，請啟動新的MCP連線，然後再次檢查工具清單。 |
 
-如需有關設定和驗證問題的詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md)中的[疑難排解設定和驗證](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication)。
+如需有關設定和驗證問題的詳細資訊，請參閱[設定Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md)中的[疑難排解設定和驗證](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#troubleshoot-setup-and-authentication)。
 
 +++
 
