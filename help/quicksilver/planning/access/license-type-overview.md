@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 0%
@@ -83,9 +83,9 @@ This list also exists here: \help\quicksilver\planning\planning-sta\planning-sta
 下表說明「工作流程」與Planning授權型別之間的關係，以及根據這些授權的使用者功能：
 
 | Workfront套件 | Planning授權型別 | 工作流程授權型別 | 授權功能 |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 計畫與工作流程 — 相同數量的授權 | 標準、貢獻者、無存取權 | 標準、輕度、投稿人 | - Planning和Workflow授權型別在存取層級上是不同的設定<br>- Planning授權型別允許Standard、Contributor和空白選項<br>- Planning授權型別在任何存取層級上都可以保留空白 — 具有此存取層級的使用者無法存取Planning<br> — 工作流程授權型別不能保留空白<br> — 不允許具有工作流程參與者授權組合的Planning Standard<br>- Planning Standard只能搭配工作流程輕度授權和標準授權一起選取 |
-| 計畫與工作流程 — 不平均的授權數目 | 標準，無存取權 | 標準、輕度、投稿人 | - Planning和Workflow授權型別在存取層級上為個別設定<br>- Planning授權型別僅允許「標準」或「無存取」選項<br> — 可選取具有任何Workflow授權型別的Planning Standard<br> - Planning授權型別可為「無」 — 具有此存取層級的使用者完全無法存取Planning資料<br> — 工作流程授權型別不可在任何存取層級上保留空白<br> — 具有Planning Contributor授權的使用者可以在Planning中檢視已連線的Workflow物件，但無法連線或中斷連線 |
+| 計畫與工作流程 — 不平均的授權數目 | 標準，無存取權 | 標準、輕度、投稿人 | - Planning和Workflow授權型別在存取層級上為個別設定<br>- Planning授權型別僅允許「標準」或「無存取」選項<br> — 可選取具有任何Workflow授權型別的Planning Standard<br> - Planning授權型別可為「無」 — 具有此存取層級的使用者完全無法存取Planning資料<br> — 工作流程授權型別不可在任何存取層級上保留空白<br> — 具有Planning Standard授權的使用者可以在Planning中檢視已連線的Workflow物件，但無法連線或中斷連線 |
 
 如需Workfront Planning授權的相關詳細資訊，請參閱[Adobe Workfront Planning存取權概觀](/help/quicksilver/planning/access/access-overview.md)。
 

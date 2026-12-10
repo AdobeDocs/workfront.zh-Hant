@@ -1,6 +1,6 @@
 ---
 title: 開始使用Adobe Workfront Planning Designer
-description: 您可以使用由AI支援的Adobe Planning Designer，輕鬆設定工作區和資料結構。 Planning Designer支援從建立和設定工作區到定義欄位和公式、管理記錄、檢閱變更記錄和建立自訂檢視的所有功能。 不論是直接使用或透過AI Assistant或CX Enterprise Coworker使用，Planning Designer都能提供靈活、強大的環境，用於建置和維護結構化、連線的資訊。
+description: 您可以使用由AI支援的Adobe Planning Designer，輕鬆設定工作區和資料結構。 Planning Designer支援建立及設定工作區、定義欄位和公式、管理記錄、檢閱變更記錄和建立自訂檢視。 不論是直接使用或透過AI Assistant或CX Enterprise Coworker使用，Planning Designer都能提供靈活、強大的環境，用於建置和維護結構化、連線的資訊。
 recommendations: noDisplay, noCatalog
 author: Alina, Becky
 feature: Workfront Planning
@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1631'
+source-wordcount: '1690'
 ht-degree: 1%
 ---
 # 開始使用Adobe Workfront Planning Designer
@@ -45,11 +45,9 @@ ht-degree: 1%
 <span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 -->
 
-
-
 >[!IMPORTANT]
 >
->Planning Designer目前可供處於Beta狀態的所有客戶使用。
+>Planning Designer目前可供Beta中的所有客戶使用。
 >
 >本文資訊說明Adobe Workfront的額外功能Adobe Workfront Planning。
 >
@@ -57,7 +55,9 @@ ht-degree: 1%
 > 
 >如需Workfront Planning的一般資訊，請參閱[開始使用Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md)。
 
-您可以使用由AI支援的Adobe Planning Designer，輕鬆設定工作區和資料結構。 Planning Designer支援從建立和設定工作區到定義欄位和公式、管理記錄、檢閱變更記錄和建立自訂檢視的所有功能。
+您可以使用由AI支援的Adobe Planning Designer，輕鬆設定工作區和資料結構。
+
+透過Planning Designer，您可以建立及設定工作區、定義欄位和公式、管理記錄、檢閱變更記錄和建立自訂檢視。
 
 不論是直接使用或想透過AI Assistant或CX Enterprise Coworker存取其功能，Workfront Planning中的Planning Designer都能提供彈性、強大的環境，用於建置和維護結構化、連線的資訊。
 
@@ -71,6 +71,14 @@ ht-degree: 1%
 
 * [Adobe Workfront Planning AI Assistant概觀](/help/quicksilver/planning/general/planning-ai-assistant-overview.md)
 * [Adobe Workfront規劃CX Enterprise Coworker概觀](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
+
+>[!IMPORTANT]
+>
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。
+>
+>AI助理在2027年4月15日後將不再可用。
+>如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
+
 
 ## 存取權要求
 
@@ -111,7 +119,17 @@ ht-degree: 1%
    <td>   <p>管理工作區</a>的許可權 </p>  
    <p>系統管理員擁有所有工作區的許可權，包括他們未建立的工作區</p>  
    </td> 
-  </tr>  
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>其他需求</p></td> 
+   <td>   <p>已為Planning Designer簽署Beta合約 </p>
+
+<!--
+take this line out when this is removed from beta
+-->
+</td> 
+  </tr> 
 </tbody> 
 </table>
 
@@ -125,21 +143,18 @@ ht-degree: 1%
 
 1. 以Workfront管理員身分登入。
 1. 按一下&#x200B;**主功能表** ![主功能表圖示](assets/main-menu-shell.png)，然後按一下&#x200B;**設定**。
-1. 移至&#x200B;**系統** > **偏好設定** > **AI偏好設定**。
-1. 開啟&#x200B;**啟用AI**。
+1. （選擇性）移至&#x200B;**系統** > **偏好設定** > **AI偏好設定**。
+1. （選用）開啟&#x200B;**啟用AI**。
+1. （必要）開啟&#x200B;**選擇加入AI Betas**&#x200B;設定（如果未啟用）。
+1. （必要）開啟&#x200B;**規劃Designer**&#x200B;設定（如果未啟用）。
 
    >[!NOTE]
    >
    >在Beta版中使用Planning Designer時，不需要接受AI合約。
-
-1. 開啟&#x200B;**選擇加入AI Betas**&#x200B;設定（如果未啟用）。
-1. 開啟&#x200B;**計畫Designer**&#x200B;設定（如果未啟用）。
-
-   ![系統偏好設定中的規劃Designer設定](assets/ai-preferences-with-planning-designer-unaccepted-agreement.png)。
-
-   >[!TIP]
    >
    >預設會開啟&#x200B;**選擇加入AI Betas**&#x200B;和&#x200B;**Planning Designer**&#x200B;選項，但您必須接受Beta合約，才能使用Planning Designer。
+
+   ![系統偏好設定中的規劃Designer設定](assets/ai-preferences-with-planning-designer-accepted-agreement.png)。
 
 1. （條件式與強制式）如果您尚未接受Beta合約，請按一下&#x200B;**檢閱Beta合約**&#x200B;並閱讀合約，然後按一下&#x200B;**接受**。
 

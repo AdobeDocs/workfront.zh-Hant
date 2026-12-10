@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
+source-wordcount: '1347'
 ht-degree: 0%
 ---
 # 開始使用Adobe Workfront Planning
@@ -87,7 +87,7 @@ the bullets repeat in the "Access needed for Planning STA" article
 
 * Workfront Planning可作為獨立產品，供貴組織使用者使用。 這讓使用者無法存取任何Workfront Workflow功能，也無法存取Planning功能。
 
-如需以獨立產品形式包含在Planning中的功能相關資訊，請參閱[開始以獨立產品形式使用Adobe Workfront Planning &#x200B;](/help/quicksilver/planning/planning-sta/planning-sta-overview.md)。
+如需以獨立產品形式包含在Planning中的功能相關資訊，請參閱[開始以獨立產品形式使用Adobe Workfront Planning ](/help/quicksilver/planning/planning-sta/planning-sta-overview.md)。
 
 ## Adobe Workfront規劃簡介
 
@@ -150,7 +150,7 @@ Workfront Planning的架構可完全自訂。 您可以建立所有記錄型別�
 
    >[!TIP]
    >
-   >    您的Workfront管理員可以將「規劃」區域新增至版面配置範本中的「選取登陸頁面」選項，以便您登入Workfront後立即開啟「規劃」。 如需詳細資訊，請參閱[使用版面配置範本自訂登入頁面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)。
+   >    您的Workfront管理員可以將「規劃」區域新增至版面配置範本中的Select登陸頁面選項，如此一來，您只要登入Workfront即可開啟「規劃」。 如需詳細資訊，請參閱[使用版面配置範本自訂登入頁面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)。
 
 1. （條件式與選用式）如果您是Workfront管理員，請按一下下列其中一個標籤：
    * **我所在的工作區**：顯示您建立的工作區或與您共用的工作區。
@@ -189,13 +189,14 @@ Workfront Planning的架構可完全自訂。 您可以建立所有記錄型別�
 
 * [Adobe Workfront Planning CX Enterprise Coworker總覽](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)：對話式介面，您可以透過簡單的語言描述目標，然後規劃、執行及驗證整個Workfront Planning和其他連線的Adobe系統的工作，再重新啟用以供核准。 CX Enterprise Coworker保留AI Assistant目前所做的一切，同時在新的全熒幕體驗和Workfront右側邊欄中新增更強大的端對端功能。
 
-* [適用於Workfront Fusion的Adobe Workfront規劃模組](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-planning-modules)：透過Adobe Workfront規劃模組，您可以在Workfront規劃中發生事件時觸發情境。 您也可以建立、讀取、更新及刪除記錄，或對Adobe Workfront Planning帳戶執行自訂API呼叫。 您必須購買額外的授權才能存取Workfront Fusion。
+* [適用於Workfront Fusion的Adobe Workfront規劃模組](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/references/apps-and-their-modules/adobe-connectors/workfront-planning-modules)：透過Adobe Workfront規劃模組，您可以在Workfront規劃中發生事件時觸發情境。 您也可以建立、讀取、更新及刪除記錄，或對Adobe Workfront Planning帳戶執行自訂API呼叫。 您必須購買額外的授權才能存取Workfront Fusion。
 
 * [Adobe Workfront Planning API基本知識](/help/quicksilver/planning/general/planning-api-basics.md)： Adobe Workfront Planning API的目標是透過引入透過HTTP運作的REST-ful架構，簡化與Planning的整合建置。
 
 * [開始使用Adobe Workfront Planning與Adobe GenStudio for Performance Marketing整合](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md)：您可以在Workfront Planning的GenStudio for Performance Marketing工作區中管理GenStudio的記錄。 您必須購買GenStudio for Performance Marketing授權。
 
-* [畫布儀表板總覽](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md)：您可以使用Workfront Canvas Dashboard，在Workfront的報表中檢視Workfront Planning資訊。 您必須購買Workfront工作流程授權才能存取畫布控制面板。
+* [畫布儀表板總覽](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta)：您可以使用Workfront Canvas Dashboard，在Workfront的報表中檢視Workfront規劃資訊。 您必須購買Workfront工作流程授權才能存取畫布控制面板。
+* [Workfront Planning的構思空間](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta)： Adobe的AI支援策略構思功能，直接內建於Workfront Planning中。 它為行銷團隊提供結構化、以資料為根據的行銷活動策略起點，並以組織真實績效歷史記錄為基礎的AI產生簡報，取代手動研究和猜測。
 
 
 <!--

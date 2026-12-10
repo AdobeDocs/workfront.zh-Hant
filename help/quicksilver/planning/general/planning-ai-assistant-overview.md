@@ -32,9 +32,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '928'
+source-wordcount: '1006'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning AI Assistant概觀
@@ -53,7 +53,19 @@ ht-degree: 1%
 
 >[!IMPORTANT]
 >
->在某些組織中，AI助理已由CX Enterprise Coworker取代。 如需詳細資訊，請參閱[Adobe Workfront規劃CX Enterprise Coworker概觀](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)。
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。
+>
+>AI助理在2027年4月15日後將不再可用。
+>
+>保健、金融或其他具有敏感資料產業的組織目前無法提供同事。
+>
+>如果上述組織在CX Enterprise Coworker推出前已接受AI合約，便可使用AI助理。
+>
+>另請參閱下列文章：
+>
+>* 有關Workfront同事的資訊： [Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)
+>
+>* 如需Workfront規劃之同事的資訊： [Adobe Workfront規劃CX Enterprise Coworker概觀](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)
 
 ## 存取權要求
 
