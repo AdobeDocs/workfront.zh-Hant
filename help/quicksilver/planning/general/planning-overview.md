@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
+source-wordcount: '1347'
 ht-degree: 0%
 ---
 # 開始使用Adobe Workfront Planning
@@ -150,7 +150,7 @@ Workfront Planning的架構可完全自訂。 您可以建立所有記錄型別�
 
    >[!TIP]
    >
-   >    您的Workfront管理員可以將「規劃」區域新增至版面配置範本中的「選取登陸頁面」選項，以便您登入Workfront後立即開啟「規劃」。 如需詳細資訊，請參閱[使用版面配置範本自訂登入頁面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)。
+   >    您的Workfront管理員可以將「規劃」區域新增至版面配置範本中的Select登陸頁面選項，如此一來，您只要登入Workfront即可開啟「規劃」。 如需詳細資訊，請參閱[使用版面配置範本自訂登入頁面](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)。
 
 1. （條件式與選用式）如果您是Workfront管理員，請按一下下列其中一個標籤：
    * **我所在的工作區**：顯示您建立的工作區或與您共用的工作區。
@@ -195,7 +195,8 @@ Workfront Planning的架構可完全自訂。 您可以建立所有記錄型別�
 
 * [開始使用Adobe Workfront Planning與Adobe GenStudio for Performance Marketing整合](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md)：您可以在Workfront Planning的GenStudio for Performance Marketing工作區中管理GenStudio的記錄。 您必須購買GenStudio for Performance Marketing授權。
 
-* [畫布儀表板總覽](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md)：您可以使用Workfront Canvas Dashboard，在Workfront的報表中檢視Workfront Planning資訊。 您必須購買Workfront工作流程授權才能存取畫布控制面板。
+* [畫布儀表板總覽](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta)：您可以使用Workfront Canvas Dashboard，在Workfront的報表中檢視Workfront規劃資訊。 您必須購買Workfront工作流程授權才能存取畫布控制面板。
+* [Workfront Planning的構思空間](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta)： Adobe的AI支援策略構思功能，直接內建於Workfront Planning中。 它為行銷團隊提供結構化、以資料為根據的行銷活動策略起點，並以組織真實績效歷史記錄為基礎的AI產生簡報，取代手動研究和猜測。
 
 
 <!--

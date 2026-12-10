@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '796'
-ht-degree: 9%
+source-wordcount: '869'
+ht-degree: 8%
 ---
 # Adobe Workfront Planning的一般資訊和文章索引
 
@@ -122,11 +122,13 @@ ht-degree: 9%
 
 * [針對Planning物件使用Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)： Adobe Workfront MCP伺服器可讓您透過詢問自然語言的AI代理平台，來尋找、建立、更新和管理Workfront專案。 平台會決定要呼叫哪些Workfront動作，並替您處理與Workfront的對話。
 
+* [Adobe Workfront Planning CX Enterprise Coworker總覽](/help/quicksilver/planning/general/planning-cx-coworker-overview.md)：對話式介面，您可以透過簡單的語言描述目標，然後規劃、執行及驗證整個Workfront Planning和其他連線的Adobe系統的工作，再重新啟用以供核准。 CX Enterprise Coworker保留AI Assistant目前所做的一切，同時在新的全熒幕體驗和Workfront右側邊欄中新增更強大的端對端功能。
+
 * [設定Adobe Workfront Planning自動化](/help/quicksilver/planning/records/configure-automations-to-create-records.md)：您可以設定Adobe Workfront Planning中的自動化，當從Planning記錄觸發時，在啟動時在Workfront中建立物件或在Workfront Planning中建立記錄。
 
 * [Adobe Workfront Planning與Adobe GenStudio for Performance Marketing整合：文章索引](/help/quicksilver/planning/planning-and-genstudio-integration/planning-and-genstudio-integration-article-index.md)：您可以在Workfront Planning的GenStudio for Performance Marketing工作區中，管理GenStudio的記錄。
 
-* **Workfront Planning報告功能**：您可以使用Workfront Canvas Dashboard在報告中檢視Workfront Planning資訊，或在使用Snowflake技術的Workfront Data Connect中檢視Planning資訊。 如需詳細資訊，請參閱[Adobe Workfront規劃報告：文章索引](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md)。
+* **Workfront Planning報告功能**：您可以使用Workfront Canvas Dashboard (Beta)在報告中檢視Workfront Planning資訊，或是在使用Snowflake技術的Workfront Data Connect中檢視Planning資訊。 如需詳細資訊，請參閱[Adobe Workfront規劃報告：文章索引](/help/quicksilver/planning/reporting/reporting-in-planning-article-index.md)。
 
 * [Adobe Workfront規劃最佳作法：文章索引](/help/quicksilver/planning/best-practices.md/best-practices-article-index.md)：瞭解如何在組織中推行Adobe Workfront規劃的秘訣，其策略可優先考量安全性、將中斷情形降到最低，並快速獲勝。
 

@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 4%
+source-wordcount: '506'
+ht-degree: 3%
 ---
 # 使用AI助理概述更新
 
@@ -34,11 +34,18 @@ Workfront的AI助理可以摘要更新資料流的內容，讓您快速了解圍
 
 您可以使用「摘要內容」按鈕來產生摘要，也可以在AI小幫手中輸入提示。
 
->[!NOTE]
+
+>[!IMPORTANT]
 >
->AI Assistant摘要功能與「摘要」面板不同。
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。
+>保健、金融或其他具有敏感資料產業的組織目前無法提供同事。
 >
->如需Workfront中摘要面板的資訊，請參閱[摘要概觀](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md)。
+>如果上述組織在CX Enterprise Coworker推出前已接受AI合約，便可使用AI助理。
+>
+>AI助理在2027年4月15日後將不再可用。
+>
+>如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
+
 
 ## 存取權要求
 
@@ -96,6 +103,8 @@ Old:
 
 ## 先決條件
 
+下列設定必須在2026年9月CX Coworker推出前啟用。 下列設定已不再提供使用。 如果您要為貴組織啟用這些功能，請聯絡您的Workfront客戶代表：
+
 * 您的Workfront管理員必須為貴組織啟用AI助理。
 
   如需詳細資訊，請參閱AI助理總覽一文中的[&#x200B; AI助理的必要條件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
@@ -104,6 +113,12 @@ Old:
   如需詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 使用「摘要註釋」按鈕摘要
+
+>[!NOTE]
+>
+>AI Assistant摘要功能與「摘要」面板不同。
+>
+>如需Workfront中摘要面板的資訊，請參閱[摘要概觀](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md)。
 
 1. 移至要摘要其更新的物件。
 1. 按一下左側面板中的&#x200B;**更新**。

@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '1588'
 ht-degree: 0%
@@ -108,7 +108,9 @@ Adobe構思空間是Adobe由AI支援的戰略構思功能，直接內建在Workf
 
     >[!IMPORTANT]
     >
-    >CX Enterprise Coworker目前不適用於保健、金融或某些具有敏感資料的其他行業的組織。 AI Assistant可供這些組織使用，但構思空間不適用於沒有同事的Workfront客戶。
+    >CX Enterprise Coworker目前不適用於保健、金融或某些具有敏感資料的其他行業的組織。
+    >
+    >AI Assistant可供這些組織使用，但構思空間不適用於沒有同事的Workfront客戶。
 
 * Adobe套件： <!--Et wanted the Coworker added to these-->
 

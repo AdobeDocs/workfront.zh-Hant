@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
+source-wordcount: '1875'
 ht-degree: 2%
 ---
 # 使用由AI支援的表單填寫功能，使用提示或檔案填寫請求
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >若要使用此功能，您的組織必須符合使用Workfront AI Assistant的需求。 如需詳細資訊，請參閱[&#x200B; AI助理的必要條件](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant)。
+>
+>從2026年9月開始，AI Assistant即將轉換成CX Enterprise Coworker，這是一個讓使用者輕鬆完成工作的對話式介面。
+>
+>保健、金融或其他具有敏感資料產業的組織目前無法提供同事。
+>
+>如果上述組織在CX Enterprise Coworker推出前已接受AI合約，便可使用AI助理。
+>
+>AI助理在2027年4月15日後將不再可用。
+>
+>如需同事的資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 AI表單填寫可協助您根據輸入的提示自動填寫請求欄位。 它也可以根據您新增到提示的以下資訊填寫欄位：
 
@@ -85,12 +95,13 @@ AI表單填寫可協助您根據輸入的提示自動填寫請求欄位。 它�
 若要使用AI支援的表單填寫功能來使用提示或檔案填寫請求，必須套用下列的&#x200B;**所有**：
 
 * 您的組織必須有Select、Prime、Ultimate Workfront或Workflow套件
-* Adobe必須已簽署檔案Adobe Gen AI合約
+* 下列設定必須在2026年9月CX Coworker推出前啟用。 下列設定已不再提供使用。 如果您要為貴組織啟用這些功能，請聯絡您的Workfront客戶代表：
+  * 您的Workfront管理員必須已簽署貴組織的Adobe Gen AI合約
 
-  如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
-* AI助理必須在您組織的系統設定中啟用。 這項工作由Workfront管理員管理。
+    如需簽署合約的詳細資訊，請參閱[簽署Adobe Gen AI合約](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md)。
+  * 您的Workfront管理員必須在您組織的系統設定中啟用AI助理
 
-  如需有關在系統設定中啟用AI助理的詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
+    如需有關在系統設定中啟用AI助理的詳細資訊，請參閱[啟用或停用AI助理](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md)。
 
 ## 使用由AI提供支援的表單填寫時的注意事項
 
