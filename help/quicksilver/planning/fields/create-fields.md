@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 1%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * 在生產環境中，新新增的欄位會新增並在所有表格檢視中可見。
 
   <span class="preview">在「預覽」環境中，新新增的欄位會在包含這些欄位的所有表格檢視中新增為隱藏欄位。 新欄位會顯示在您用來新增欄位的檢視中。</span>
+* 如需記錄欄位相關考量事項的完整清單，請參閱[Workfront規劃欄位概觀](/help/quicksilver/planning/fields/fields-overview.md)。
 
 ## 透過連線記錄型別建立欄位
 
@@ -310,6 +311,10 @@ For more information, see [Create record types](/help/quicksilver/planning/archi
     -->
 
    >[!IMPORTANT]
+   >
+   >* 每個記錄型別的欄位名稱必須是唯一的。
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* 儲存欄位後，您無法變更欄位的欄位型別。
    >

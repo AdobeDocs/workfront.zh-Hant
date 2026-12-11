@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 0%
 ---
 
@@ -342,7 +342,7 @@ Old:
 
 
 1. 若要顯示所有欄位，請展開頁面檢視下拉式功能表，然後選取&#x200B;**所有欄位**。
-1. （選擇性）按一下「**新詳細資料**」以新增並自訂頁面，然後執行下列動作：
+1. （選擇性）按一下「**新增詳細資料**」以新增詳細資料頁面並加以自訂，然後執行下列動作：
 
    1. 在&#x200B;**建立檢視**&#x200B;方塊中，新增新詳細資料頁面檢視的名稱，然後按一下&#x200B;**建立**。
    1. 將滑鼠懸停在檢視上的欄位上，然後按一下欄位左側的&#x200B;**隱藏欄位**&#x200B;圖示![隱藏欄點陣圖示](assets/hide-field-in-details-page-icon.png)以隱藏欄位。
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

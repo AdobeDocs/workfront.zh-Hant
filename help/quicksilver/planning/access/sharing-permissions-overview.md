@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
+source-wordcount: '1587'
 ht-degree: 4%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
@@ -78,28 +78,15 @@ ht-degree: 4%
 
   如需詳細資訊，請參閱[共用記錄](/help/quicksilver/planning/access/share-records.md)。
 
-<!--
-* Fields
+* 欄位
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * 您可以與使用者、群組、團隊、公司和職務角色共用組織內的欄位。
+  * 對欄位的存取權來自結合下列設定：
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **繼承許可權**：依預設，欄位會繼承某人對於記錄型別的相同存取權。 您可以關閉繼承許可權，並給予使用者比記錄型別更低的欄位存取權。
+    * 有權存取記錄型別的&#x200B;**每個人都可以檢視**&#x200B;或&#x200B;**只有受邀者才能存取**&#x200B;選取專案。 您可以允許擁有工作區許可權的所有人檢視欄位，或僅將許可權授予個別實體。
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  如需詳細資訊，請參閱[共用欄位](/help/quicksilver/planning/access/share-fields.md)。
 
 * 檢視
 
@@ -204,9 +191,10 @@ The following are the levels of permissions for record types:
 
 * 授予記錄型別比使用者在工作區上更高的許可權。
 * 為工作區管理員提供記錄型別的較低許可權。
-* 從記錄型別許可權中移除使用者，以移除記錄型別或工作區的檢視許可權。
+* 從記錄型別許可權中移除使用者，以移除記錄型別或工作區的檢視許可權。\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-存在下列情況：
+存在下列案例： <!--will this table change with manual permissions to "only invited users"??-->
 
 | Workspace許可權 | 記錄型別的自動繼承許可權 | 已關閉繼承許可權時可能的記錄型別許可權（手動授予） |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ The following are the levels of permissions for record types:
 
 >[!NOTE]
 >
->當您從記錄型別中移除許可權時，使用者仍然保留對工作區和所有記錄型別的檢視許可權，除非您從工作區中移除其許可權。
+>*當您從記錄型別中移除許可權時，使用者仍然保留對工作區和所有記錄型別的檢視許可權，除非您從工作區中移除其許可權。
 
 ### 記錄的許可權
 

@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 1%
@@ -51,9 +51,17 @@ ht-degree: 1%
 
 如果兩個記錄型別之間的連線尚未存在，則可在您設定階層時建立該連線。 定義之後，階層會跨工作區內的相關記錄型別建立結構化路徑。
 
-階層會為其各自的記錄產生階層連結，並顯示在它們的標題中。 如此一來，使用者就能在工作流程的任何階段知道自己在階層中的位置。
+階層會為其標題中顯示的個別記錄產生階層連結<!--<span class="preview"> and hierarchy maps </span>-->。 如此一來，使用者就能在工作流程的任何階段知道自己在階層中的位置。
 
 如需階層與階層連結的一般資訊，請參閱[階層與階層連結概觀](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)。
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## 存取權要求
 
@@ -122,7 +130,7 @@ ht-degree: 1%
 
    ![未選取欄位的新階層方塊](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
 
-1. 按一下&#x200B;**選取連線的欄位**，以指出連線兩個物件的欄位。
+1. 按一下&#x200B;**Select連線欄位**&#x200B;以指示哪個欄位連線兩個物件。
 1. （視條件而定）如果有多個連線欄位，請從清單中選取一個，
 
    或
@@ -138,14 +146,14 @@ ht-degree: 1%
 1. （視條件而定）如果您要新增連線，請執行下列動作：
 
    1. 在&#x200B;**名稱**&#x200B;方塊中新增連線欄位的名稱。
-   1. 從下列連線型別中選取：
+   1. Select的下列連線型別：
 
       * **多對多**
       * **一對多**
       * **多對一**
       * **一對一**
 
-   1. 選取下列記錄外觀型別之一：
+   1. Select為下列記錄外觀型別之一：
 
       * **名稱和影像**
       * **名稱**
@@ -175,6 +183,14 @@ ht-degree: 1%
 
    * 階層已新增至工作區的&#x200B;**階層**&#x200B;區段。
    * 當您前往記錄的頁面時，填入連線欄位的記錄會顯示其階層連結中的所有連線。
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
 
    >[!NOTE]
    >

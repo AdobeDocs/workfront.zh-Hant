@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # 階層與階層連結概觀
@@ -55,6 +55,7 @@ ht-degree: 0%
 
 * 您最多可以為一個工作區建立5個階層。
 * 您最多可以在一個階層中連線4個記錄和物件型別。
+* 記錄型別之間的連線會進一步轉移至這些型別記錄之間的連線。 您可以在它們的階層連結<!--<span class="preview">or the hierarchy map tab</span>-->中檢視記錄連線。
 * 您只能在工作區階層中連線下列物件型別：
   * 記錄屬於您建立階層之工作區的型別。
   * Workfront專案。 Workfront專案無法新增為其他記錄型別的父項。 它們永遠是階層中的最後一個物件型別。
@@ -106,6 +107,15 @@ ht-degree: 0%
 例如，如果您建立階層並連結「促銷活動」與「戰術」，然後連結「活動」，當您導覽至階層中連線之任何型別的記錄時，您可以檢視記錄在階層中的放置位置。 如果記錄顯示在多個工作區中，您可以檢視每個工作區中的路徑（從階層連結中的工作區名稱開始）。
 
 ![階層連結](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 考慮以下事項：
 

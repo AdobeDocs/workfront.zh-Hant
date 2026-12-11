@@ -6,10 +6,10 @@ description: 瞭解預先建立的AI Collaborator Version Comparer如何將檔�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 4%
+source-wordcount: '366'
+ht-degree: 3%
 ---
 # 版本比較器
 
@@ -50,6 +50,7 @@ ht-degree: 4%
 
 * 版本比較程式必須先由Workfront管理員啟用，才能使用。
 * 您的組織必須使用新的檔案體驗。 如需詳細資訊，請參閱[Adobe雲端儲存空間概觀](/help/quicksilver/review-and-approve-work/esm-overview.md)。
+* 貴組織必須啟用Adobe CX Coworker。 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 * 您必須擁有足夠的CX Enterprise Coworker學分，才能執行版本比較器所使用的作業。
 
 ## 設定版本比較器

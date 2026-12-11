@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1283'
+source-wordcount: '1294'
 ht-degree: 1%
 ---
 # Adobe Workfront Planning存取權概觀
@@ -176,13 +176,13 @@ ht-degree: 1%
 
   >[!IMPORTANT]
   >
-  >Planning授權和工作流程授權可搭配使用，提供使用者存取Workfront的許可權。
+  >* Planning授權和工作流程授權可搭配使用，提供使用者存取Workfront的許可權。
   >
-  >您可以在「工作流程」與「計畫」之間授予使用者不同的存取層級，但「工作流程」授權不得低於「計畫」授權。
+  >* 您可以在「工作流程」與「計畫」之間授予使用者不同的存取層級，但若貴公司購買的「工作流程」與「計畫」授權數量相符，則「工作流程」授權不得低於「計畫」授權。
   >
-  >例如，如果組織購買的Planning和Workflow授權數量不符，您可以為使用者提供Workflow Standard授權和Planning Contributor授權，但無法為他們提供Workflow Contributor授權和Planning Standard授權。
+  >* 例如，如果組織購買了相符數量的Planning和Workflow授權，您可以將Workflow Standard授權和Planning Contributor授權提供給使用者，但不能將Workflow Contributor授權和Planning Standard授權提供給使用者。
   >
-  >如果使用者必須存取Workflow或Planning，則Workflow授權型別不得為空白。
+  >* 如果使用者必須存取Workflow或Planning，則Workflow授權型別不得為空白。
 
 如需詳細資訊，請參閱[使用Adobe Workfront Planning時的授權型別概觀](/help/quicksilver/planning/access/license-type-overview.md)。
 

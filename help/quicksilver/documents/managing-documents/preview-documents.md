@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 5%
+source-wordcount: '453'
+ht-degree: 4%
 ---
 # 預覽檔案
 
@@ -81,6 +81,8 @@ ht-degree: 5%
    * 如果您尚未準備要檢閱的檔案，則會顯示在新的瀏覽器標籤中。
    * 如果您已準備要檢閱的檔案，校樣檢視器會開啟並顯示該檔案。
 
+   您可在新的瀏覽器標籤中預覽尚未準備好檢閱的.pdf檔案。 您瀏覽器的PDF設定可能會改為下載檔案。
+
    下列檔案格式無法在預覽視窗中顯示：
 
    * .mp4
@@ -89,13 +91,15 @@ ht-degree: 5%
    * .png
    * .tiff
    * .plain
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## 在新檔案區域中預覽檔案
 
 如果您的組織使用Adobe雲端儲存空間，當您存取Workfront中的檔案時，將會看到新的檔案區域。 如需Adobe雲端儲存空間的詳細資訊，請參閱[Adobe雲端儲存空間概觀](/help/quicksilver/review-and-approve-work/esm-overview.md)。
 
-有些檔案格式無法預覽。
+&lt;！—！ — 有些檔案格式無法預覽。  — 此中心要求移除此專案： 29778450 — 要求將此專案取代為下列陳述式 — >
+
+某些檔案格式無法顯示在新「檔案」區域的預覽視窗中。 這些限制與使用「預覽」在瀏覽器標籤中開啟檔案是不同的。
 
 +++展開以檢視不支援的檔案格式以預覽檔案。
 
