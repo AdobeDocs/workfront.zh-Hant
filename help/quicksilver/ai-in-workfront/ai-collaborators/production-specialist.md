@@ -6,10 +6,10 @@ description: 瞭解生產專員（預先建立的AI Collaborator）如何在工�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
-ht-degree: 5%
+source-wordcount: '461'
+ht-degree: 4%
 ---
 # 生產專家
 
@@ -33,11 +33,11 @@ ht-degree: 5%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p></td> 
+   <td><p>[！UICONTROL標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能設定生產專員。</p><p>使用生產專員不需要特定的存取層級。</p></td> 
+   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能設定生產專員。</p><p>使用生產專員不需要特定的存取層級。</p></td> 
   </tr> 
   </tbody> 
 </table>
@@ -48,8 +48,14 @@ ht-degree: 5%
 
 ## 先決條件
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * 生產專員必須先由Workfront管理員啟用，才能使用。
 * 您的組織必須使用新的檔案體驗。 如需詳細資訊，請參閱[Adobe雲端儲存空間概觀](/help/quicksilver/review-and-approve-work/esm-overview.md)。
+* 您的組織必須擁有Adobe Firefly權益和Adobe Firefly積分。
+* 貴組織必須啟用Adobe CX Coworker。 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 * 您必須擁有足夠的CX Enterprise Coworker積分，才能執行生產專員所使用的作業。
 
 ## 設定生產專家

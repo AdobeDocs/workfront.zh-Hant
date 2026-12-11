@@ -6,9 +6,9 @@ description: 瞭解內容摘要器（預先建立的AI Collaborator）如何摘�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '388'
 ht-degree: 4%
 ---
 # 內容摘要產生器
@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p></td> 
+   <td><p>[！UICONTROL標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能啟用內容摘要程式。</p></td> 
+   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能啟用內容摘要程式。</p></td> 
   </tr> 
   </tbody> 
 </table>
@@ -52,6 +52,7 @@ ht-degree: 4%
 
   如需指示，請參閱[連線記錄](/help/quicksilver/planning/records/connect-records.md)
 * Workfront物件必須先連線至Workfront Planning記錄，內容摘要程式才能以記錄的變更來更新該物件。
+* 貴組織必須啟用Adobe CX Coworker。 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 * 您必須有足夠的CX Enterprise Coworker業績來執行內容摘要程式所使用的作業。
 
 ## 啟用內容摘要器
