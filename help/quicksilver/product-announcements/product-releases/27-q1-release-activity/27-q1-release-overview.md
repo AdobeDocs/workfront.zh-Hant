@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 1%
@@ -238,9 +238,9 @@ ht-degree: 1%
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">設定攝入協調員預先建立的AI共同作業人員</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">設定請求檢閱者預先建立的AI共同作業人員</a></p>
                 <p>[!BADGE 同時發行]{type=Neutral}</p>
-                <p>管理員現在可以將攝入協調員（預先建立的AI共同作業人員）設定為工作代理程式，以檢查資訊是否遺失、不明確或不一致的問題。</p>
+                <p>管理員現在可以將請求稽核者（預先建立的AI Collaborator）設定為工作代理程式，以檢查是否有遺失、不明確或不一致資訊的問題。</p>
             </td>
             <td><p>2026年11月12日</p></td>
             <td><p>2026年11月12日</p></td>

@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 設定預先建立的AI共同作業人員
-description: 身為Adobe Workfront管理員，您可以從Adobe將預先建立的AI共同作業人員（例如錄取協調員）設定為工作代理程式，以便使用者指派給任務和問題。
+description: 身為Adobe Workfront管理員，您可以從Adobe將預先建立的AI共同作業人員（例如請求檢閱者）設定為使用者可指派給任務和問題的工作代理程式。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '746'
 ht-degree: 3%
 ---
 # 設定預先建立的AI共同作業人員
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
 
@@ -74,7 +70,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 <div class="preview">
 
-您從&#x200B;**新增共同作業人員**&#x200B;頁面開啟預先建立的AI共同作業人員。 在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下您要設定的共同作業人員，例如&#x200B;**錄取協調員**&#x200B;或&#x200B;**CX Coworker**。 有些預先建立的共同作業人員會列在&#x200B;**準備使用**&#x200B;下，您可以透過切換將其開啟。
+您從&#x200B;**新增共同作業人員**&#x200B;頁面開啟預先建立的AI共同作業人員。 在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下您要設定的共同作業人員，例如&#x200B;**請求檢閱者**&#x200B;或&#x200B;**CX Coworker**。 有些預先建立的共同作業人員會列在&#x200B;**準備使用**&#x200B;下，您可以透過切換將其開啟。
 
 如需[詳細資料]和[觸發器]區域的步驟，請參閱[在預覽環境中設定共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
 
@@ -90,13 +86,15 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
-### 輸入協調器 {#intake-coordinator}
+### 請求檢閱者 {#request-reviewer}
 
-Intract Coordinator會檢查要求的詳細資料、自訂表單及附件，以找出遺失、不清楚或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
+「請求檢閱者」會檢查請求的詳細資料、自訂表單及附件，以找出遺失、不明確或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
+
+如需詳細資訊，請參閱[要求檢閱者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)。
 
 >[!NOTE]
 >
->建立規則時，您可以將「匯入協調器」指派給路由規則，但稍後無法再指派。
+>您可以在建立規則時，將「請求檢閱者」指派給路由規則，但稍後無法再指派。
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -119,11 +117,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 需求： Workfront專案和Workfront Planning專案必須連線至Planning記錄。 必須觸發內容摘要程式才能執行。
 
+如需詳細資訊，請參閱[內容摘要器](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)。
+
 ### 生產專家 {#production-specialist}
 
-生產專員會以您所需的各種大小產生影像，因此設計人員不必手動調整大小。 它會以工作清單的大小建立調整大小的版本，並在上傳工作清單之前詢問。
+生產專員會以您所需的各種大小產生影像，因此設計人員不必手動調整大小。 它會建立調整大小的工作清單版本。
 
 需求：使用者必須將「生產專家」指派給任務或問題。
+
+如需詳細資訊，請參閱[生產專員](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)。
 
 ### 版本比較器 {#version-comparer}
 
@@ -131,11 +133,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 需求：檔案必須有一個以上的版本。
 
+如需詳細資訊，請參閱[版本比較工具](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)。
+
 ### 中繼資料管理器 {#metadata-manager}
 
 中繼資料管理員可在工作進行中時協助行銷團隊尋找、標籤和標籤檔案，而非稍後在程式中尋找、標籤和標籤檔案。 它會建議可搜尋的影像中繼資料，並在套用前進行詢問。
 
 需求：上傳檔案時，可使用「中繼資料管理員」。 使用者必須從工具列觸發。
+
+如需詳細資訊，請參閱[中繼資料管理員](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)。
 
 </div>
 

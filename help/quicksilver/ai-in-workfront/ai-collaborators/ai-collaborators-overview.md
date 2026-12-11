@@ -16,7 +16,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 2%
@@ -27,7 +27,7 @@ AI共同作業人員是AI代理程式，您可以用指派人員的相同方式�
 
 可用的AI共同作業人員型別包括AI檢閱者、工作代理和專案協調員。
 
-對於工作代理程式，您可以從支援的外部平台、預先建立的AI共同作業人員（例如錄取協調員）或是CX Enterprise Coworker共同作業人員（如果您的組織已啟用Adobe CX Coworker），來連線代理程式。 Adobe原生選項不需要外部平台認證。 如需選項清單，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
+對於工作代理，您可以從支援的外部平台、預先建立的AI共同作業人員（例如請求檢閱者）或CX Enterprise Coworker共同作業人員（如果您的組織已啟用Adobe CX Coworker）連線代理。 Adobe原生選項不需要外部平台認證。 如需選項清單，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
 ## 正在工作的AI共同作業人員
 

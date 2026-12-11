@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 1%
@@ -27,7 +27,7 @@ ht-degree: 1%
 
 工作代理是可直接指派給Workfront任務、問題和請求的AI共同作業人員。 就像其他AI共同作業人員一樣，工作代理會在「設定」區域中設定，並像使用者一樣指派給工作專案。
 
-您可以使用現成可用的Adobe原生工作代理程式，例如CX Enterprise Coworker共同作業程式或預先建立的AI共同作業程式，例如錄取協調員（如需詳細資訊，請參閱[設定預先建立的AI共同作業程式](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)），或連線到外部平台的工作代理程式。 可用的功能和設定要求取決於代理程式的來源。
+您可以使用現成的Adobe原生工作代理程式，例如CX Enterprise Coworker Collaborator或預先建立的AI Collaborator，例如「請求檢閱者」（如需詳細資訊，請參閱[設定預先建立的AI Collaborator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)），或連線到外部平台的工作代理程式。 可用的功能和設定要求取決於代理程式的來源。
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 

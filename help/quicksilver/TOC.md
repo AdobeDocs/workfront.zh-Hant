@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '14823'
+source-wordcount: '14833'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -1111,6 +1111,11 @@ ht-degree: 2%
     * [AI 協作者](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
     * [設定AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
     * [設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+    * [請求檢閱者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+    * [內容摘要產生器](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+    * [生產專家](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+    * [版本比較器](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [中繼資料管理器](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * 敏捷 {#agile}
   * [敏捷](agile/agile.md)
   * [展示板概述](agile/boards-overview.md)
