@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 0%
 ---
 
@@ -210,7 +210,7 @@ Old:
 * 只有在顯示記錄的所有欄位時才能新增區段。 當您隱藏隱藏在表格檢視中的欄位時，無法新增區段。
 * 一個頁面上可以擁有的區段數沒有限制。
 * 不能有空白區段。 區段中必須至少有一個欄位。
-* 您可以將欄位從一個區段拖放至另一個區段。 如需詳細資訊，請參閱本文中記錄預覽或詳細資訊頁面[&#128279;](#manage-fields-in-the-records-details-tab)中的管理欄位一節。
+* 您可以將欄位從一個區段拖放至另一個區段。 如需詳細資訊，請參閱本文中記錄預覽或詳細資訊頁面](#manage-fields-in-the-records-details-tab)中的[管理欄位一節。
 * 當您從區段移除所有欄位時，該區段會自動刪除且無法復原。
 
 若要將區段新增至記錄預覽或頁面：
@@ -243,11 +243,11 @@ Old:
 
 1. 在記錄預覽或頁面的&#x200B;**詳細資料**&#x200B;索引標籤中，將滑鼠移至欄位左側的空白區域，然後按一下&#x200B;**新增區段**&#x200B;圖示![新增區段圖示](assets/add-section-icon.png)以新增區段。
 1. 按一下區段名稱內部，將&#x200B;**未命名的區段**&#x200B;取代為名稱，然後按一下[輸入]。 在區段下顯示的欄位會自動成為新區段的一部分。
-1. 開始將欄位拖放至新區段，如本文中記錄預覽或詳細資訊頁面[&#128279;](#manage-fields-in-the-records-details-tab)中的管理欄位區段所述。
+1. 開始將欄位拖放至新區段，如本文中記錄預覽或詳細資訊頁面](#manage-fields-in-the-records-details-tab)中的[管理欄位區段所述。
 
 1. （選擇性）將滑鼠停留在區段名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png)。
 
-   記錄頁面![&#128279;](assets/more-menu-options-for-section-on-record-page.png)上區段的更多功能表選項
+   記錄頁面](assets/more-menu-options-for-section-on-record-page.png)上區段的![更多功能表選項
 1. （可選）執行下列任一項作業來編輯區段：
 
    * 按一下&#x200B;**重新命名**&#x200B;以重新命名區段
@@ -260,7 +260,7 @@ Old:
 
      或
 
-     按一下&#x200B;**下移**&#x200B;將區段下移一個位置。
+     按一下&#x200B;**下移**將區段下移一個位置。
      區段中的所有欄位會隨著區段移動。
 
    * 按一下&#x200B;**刪除**&#x200B;以刪除區段。 該區段已刪除且無法復原。 所有存取此型別記錄的使用者將不再檢視已刪除的區段。
@@ -342,7 +342,7 @@ Old:
 
 
 1. 若要顯示所有欄位，請展開頁面檢視下拉式功能表，然後選取&#x200B;**所有欄位**。
-1. （選擇性）按一下「**新詳細資料**」以新增並自訂頁面，然後執行下列動作：
+1. （選擇性）按一下「**新增詳細資料**」以新增詳細資料頁面並加以自訂，然後執行下列動作：
 
    1. 在&#x200B;**建立檢視**&#x200B;方塊中，新增新詳細資料頁面檢視的名稱，然後按一下&#x200B;**建立**。
    1. 將滑鼠懸停在檢視上的欄位上，然後按一下欄位左側的&#x200B;**隱藏欄位**&#x200B;圖示![隱藏欄點陣圖示](assets/hide-field-in-details-page-icon.png)以隱藏欄位。
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

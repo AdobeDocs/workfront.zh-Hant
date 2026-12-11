@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
+source-wordcount: '542'
 ht-degree: 2%
 ---
 # Workfront Planning欄位概觀
@@ -53,9 +53,30 @@ ht-degree: 2%
   * [編輯欄位設定](/help/quicksilver/planning/fields/edit-fields.md)
   * [刪除欄位](/help/quicksilver/planning/fields/delete-fields.md)
 
+* 欄位名稱對於記錄型別而言是唯一的。
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * 與記錄型別相關聯的欄位可與該型別的所有記錄相關聯。<!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * 無法將與記錄型別關聯的欄位新增到其他記錄型別。<!-- this will change when they open the Field library tab when creating a field-->
+
+* 新增至全域記錄型別的欄位會自動新增至先前匯入該記錄型別的次要工作區。
+
+<div class="preview">
+
+* 新增至記錄型別之次要工作區的欄位僅存在於次要工作區中。 它們不會新增至全域記錄型別的主要工作區。
+
+</div>
 
 * 您可以透過下列方式手動或自動建立欄位：
 
@@ -101,7 +122,7 @@ ht-degree: 2%
 
 * 無法從Workfront存取Workfront規劃欄位。
 
-* 只有當您連線記錄型別與Workfront物件型別，並從Workfront物件新增連結或查詢欄位時，才能從Workfront Planning存取Workfront欄位。 如需詳細資訊，請參閱[連線記錄型別](/help/quicksilver/planning/architecture/connect-record-types.md)。
+* 只有當您連線記錄型別與Workfront物件型別，並從Workfront物件新增連結或查詢欄位時，才能從Workfront Planning存取Workfront物件的欄位。 如需詳細資訊，請參閱[連線記錄型別](/help/quicksilver/planning/architecture/connect-record-types.md)。
 
 * 如果您擁有工作區的「管理」許可權以及該欄位所屬的記錄型別，您可以檢視和更新您或任何其他使用者建立的欄位設定。
 
