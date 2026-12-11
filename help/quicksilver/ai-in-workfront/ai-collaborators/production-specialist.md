@@ -33,11 +33,11 @@ ht-degree: 5%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[！UICONTROL標準]</p></td> 
+   <td><p>[!UICONTROL 標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能設定生產專員。</p><p>使用生產專員不需要特定的存取層級。</p></td> 
+   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能設定生產專員。</p><p>使用生產專員不需要特定的存取層級。</p></td> 
   </tr> 
   </tbody> 
 </table>
