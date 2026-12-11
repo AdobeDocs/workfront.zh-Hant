@@ -191,7 +191,7 @@ Old:
 * Depending on which environment you access record types, the following might be true: (***********and change indent below*******:)
 -->
 
-* <!--In the Production environment,--> 無法移除工作區中人員的記錄型別存取權。 如果每個人都至少擁有工作區的檢視許可權，則至少每個人都擁有所有記錄型別的檢視許可權。
+* &#x200B;<!--In the Production environment,--> 無法移除工作區中人員的記錄型別存取權。 如果每個人都至少擁有工作區的檢視許可權，則至少每個人都擁有所有記錄型別的檢視許可權。
 
 <!--
 
