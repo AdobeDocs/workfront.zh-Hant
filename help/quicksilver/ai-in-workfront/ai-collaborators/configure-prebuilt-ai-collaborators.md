@@ -6,9 +6,9 @@ description: 身為Adobe Workfront管理員，您可以從Adobe將預先建立�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '716'
+source-wordcount: '746'
 ht-degree: 3%
 ---
 # 設定預先建立的AI共同作業人員
@@ -37,11 +37,11 @@ ht-degree: 3%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p></td> 
+   <td><p>[！UICONTROL標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td>[!UICONTROL 系統管理員]或群組管理員</td> 
+   <td>[！UICONTROL系統管理員]或群組管理員</td> 
   </tr> 
   </tbody> 
 </table>
@@ -90,6 +90,8 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 「請求檢閱者」會檢查請求的詳細資料、自訂表單及附件，以找出遺失、不明確或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
 
+如需詳細資訊，請參閱[要求檢閱者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)。
+
 >[!NOTE]
 >
 >您可以在建立規則時，將「請求檢閱者」指派給路由規則，但稍後無法再指派。
@@ -115,11 +117,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 需求： Workfront專案和Workfront Planning專案必須連線至Planning記錄。 必須觸發內容摘要程式才能執行。
 
+如需詳細資訊，請參閱[內容摘要器](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)。
+
 ### 生產專家 {#production-specialist}
 
 生產專員會以您所需的各種大小產生影像，因此設計人員不必手動調整大小。 它會建立調整大小的工作清單版本。
 
 需求：使用者必須將「生產專家」指派給任務或問題。
+
+如需詳細資訊，請參閱[生產專員](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)。
 
 ### 版本比較器 {#version-comparer}
 
@@ -127,11 +133,15 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 需求：檔案必須有一個以上的版本。
 
+如需詳細資訊，請參閱[版本比較工具](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)。
+
 ### 中繼資料管理器 {#metadata-manager}
 
 中繼資料管理員可在工作進行中時協助行銷團隊尋找、標籤和標籤檔案，而非稍後在程式中尋找、標籤和標籤檔案。 它會建議可搜尋的影像中繼資料，並在套用前進行詢問。
 
 需求：上傳檔案時，可使用「中繼資料管理員」。 使用者必須從工具列觸發。
+
+如需詳細資訊，請參閱[中繼資料管理員](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)。
 
 </div>
 
