@@ -39,12 +39,12 @@ ht-degree: 0%
 [!DNL Adobe Workfront]會定期發佈生產環境的主要更新。 作為[!DNL Workfront]管理員，您有機會確保您的組織能夠順利轉換至[!DNL Workfront]產品的每個新版本。
 
 <!--
-[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3413544){target=_blank}
+[Watch a video about ways you can prepare for an [!DNL Adobe Workfront] quarterly release.](https://video.tv.adobe.com/v/3451259?captions=chi_hant){target=_blank}
 -->
 
 觀看以下影片，瞭解準備[!DNL Adobe Workfront]發行的方式。
 
->[!VIDEO](https://video.tv.adobe.com/v/3413544/?quality=12)
+>[!VIDEO](https://video.tv.adobe.com/v/3451259/?captions=chi_hant&quality=12)
 
 ## 瞭解[!DNL Workfront]發行程式
 
