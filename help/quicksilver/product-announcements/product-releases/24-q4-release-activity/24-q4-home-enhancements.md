@@ -70,7 +70,7 @@ ht-degree: 0%
 
 如需詳細資訊，請參閱[開始使用優先順序](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[觀看此功能的影片示範](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[觀看此功能的影片示範](https://video.tv.adobe.com/v/3510324?captions=chi_hant){target=_blank}
 
 ## 使用24.10取代舊版首頁體驗
 
