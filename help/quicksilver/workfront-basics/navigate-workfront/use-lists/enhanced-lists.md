@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 1%
 ---
 # 使用增強型清單
@@ -99,6 +99,7 @@ Adobe Workfront的部分割槽域提供增強型清單。 這些清單使用表�
 | 面板管理員檢視 | 面板>管理員檢視 |
 | Adobe雲端儲存空間上的檔案 | 專案，任務，問題，投資組合，方案，範本，範本任務>檔案 |
 | 案例計畫<!--and initiatives-->的清單 | 主要功能表>案例 |
+| 週期性時程表及小時型別的清單 | <ul><li>設定>時程表和時數>時程表設定檔</li><li>設定>時程表和時數>時數型別</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |

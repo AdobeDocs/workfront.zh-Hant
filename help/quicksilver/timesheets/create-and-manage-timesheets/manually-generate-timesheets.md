@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 4%
-
+source-wordcount: '370'
+ht-degree: 5%
 ---
-
 # 手動產生時間表
 
 若要啟用您對時程表設定檔所做的變更以反映在目前的時程表中，您必須先刪除現有的時程表，然後手動產生新時程表。 您可以從時程表區域或設定中的診斷區域手動產生時程表，如本文所述。
@@ -83,10 +81,7 @@ ht-degree: 4%
 
    如果您正在產生特定群組使用的時程表，請按一下&#x200B;**群組**，然後按一下群組的名稱。
 
-1. 按一下&#x200B;**週期性時程表**。
-1. 按一下&#x200B;**更多**&#x200B;圖示![更多圖示](assets/more-icon.png)，然後&#x200B;**產生時程表**。
-
-1. 在時程表設定檔清單頂端，按一下系統層級時程表設定檔的&#x200B;**更多**&#x200B;圖示![更多圖示](assets/more-icon.png)或群組時程表設定檔的&#x200B;**更多**，然後按一下&#x200B;**產生時程表**。
+1. 按一下&#x200B;**週期性時程表**，然後&#x200B;**產生時程表**。
 
    新時程表最多可為與時程表設定檔相關聯的使用者建立兩個時段。
 
