@@ -28,18 +28,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 273457594a82375d699e8cfccf5e2db8b788b66e
 workflow-type: tm+mt
-source-wordcount: '884'
+source-wordcount: '1080'
 ht-degree: 0%
 ---
 # 管理記錄註解
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 
 {{planning-important-intro}}
 
@@ -218,7 +218,7 @@ Old:
 1. （可選）若要復原或重做變更，請使用下列快速鍵：
    * CTRL + Z （Mac為⌘+z）可復原變更
    * 按CTRL + Y （Mac為⌘+y）以重做變更
-1. 新增&#x200B;**@**，然後加上使用者或團隊的名稱，以便在更新中標籤它們。 如需詳細資訊，請參閱本文中關於評論記錄[&#128279;](#considerations-about-commenting-on-a-record)的考量事項。
+1. 新增&#x200B;**@**，然後加上使用者或團隊的名稱，以便在更新中標籤它們。 如需詳細資訊，請參閱本文中關於評論記錄](#considerations-about-commenting-on-a-record)的[考量事項。
 
 1. （可選）使用RTF工具列中的選項來格式化文字、新增emoji或連結至更新，以強化內容。
 
@@ -238,15 +238,18 @@ Old:
 
    ![表格檢視中的新註解圖示](assets/new-comment-icon-in-table-view-highlighted.png)
 
-   <!--
-   1. <span class="preview">(Optional) To organize comments, click the **More** icon ![More menu icon](assets/more-menu.png) to the right of the comment, then click one of the following:</span>
-      * <span class="preview">**Pin**: Pinned threads display at the top of the Comments area. Only the original comment in a thread can be pinned.</span>
-      * <span class="preview">**Resolve**: Resolved comments are hidden from the Comments area. You cannot edit, delete, like, or pin comments that are marked as Resolved.</span>
-      * <span class="preview">**Unresolve**: This is available only when you previously resolved a comment.</span>
-      * <span class="preview">**Unpin thread**: This is available only when you previously pinned a thread.</span>
-   1. <span class="preview">(Optional and conditional) If you marked comments as resolved but you consider that there needs to be more interaction on them, click the **Filter** icon in the upper-right corner of the **Comments** area and deselect the **Hide resolved comments** setting.</span>
-      <span class="preview">For more information, see [Update work](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md).</span>
-   -->
+
+1. <span class="preview"> （選擇性）若要組織註解，請按一下註解右邊的&#x200B;**更多**&#x200B;圖示![更多功能表圖示](assets/more-menu.png)，然後按一下下列其中一項：</span>
+
+   * <span class="preview">**釘選**：釘選的對話串顯示在評論區域的頂端。 只能釘選執行緒中的原始註解。</span>
+   * <span class="preview">**解決**：已解決的註解已隱藏在[註解]區域中。 您無法編輯、刪除或釘選標示為「已解決」的註解。</span>
+   * <span class="preview">**取消解析**：這只有在您先前已解析評論時才能使用。</span>
+   * <span class="preview">**取消釘選執行緒**：這只有在您先前已釘選執行緒時可用。</span>
+
+1. <span class="preview"> （選擇性和條件性）如果您將註解標示為已解決，但您認為需要更多互動，請按一下&#x200B;**註解**&#x200B;區域右上角的&#x200B;**篩選**&#x200B;圖示，並取消選取&#x200B;**隱藏已解決的註解**&#x200B;設定。</span>
+
+   <span class="preview">如需詳細資訊，請參閱[更新工作](/help/quicksilver/workfront-basics/updating-work-items-and-viewing-updates/update-work.md)。</span>
+
 
 1. （選擇性）按一下評論右上角的&#x200B;**更多**&#x200B;圖示![更多功能表](assets/more-menu.png)，然後按一下&#x200B;**刪除**&#x200B;以刪除評論。
 1. （選擇性）按一下&#x200B;**隱藏註解**&#x200B;圖示![隱藏註解圖示](assets/hide-comments-icon.png)以關閉右側面板。
