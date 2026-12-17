@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '3998'
+source-wordcount: '4104'
 ht-degree: 0%
 ---
 # Adobe Workfront Planning 2027年第一季度發行活動
@@ -28,6 +28,18 @@ ht-degree: 0%
 本文介紹2027年第一季度發行的Workfront Planning功能。
 
 如需針對Adobe Workfront Planning發行之所有功能的清單，請參閱[Adobe Workfront Planning發行活動：文章索引](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+
+## 釘選和解析記錄註解對話串
+
+>[!NOTE]
+>
+>預覽： 2026年12月16日
+>生產快速發行： 2027年1月20日
+>適用於所有人的生產： 2027年1月21日
+
+您現在可以在Planning中釘選並解析註解對話串。 釘選對話串以將其保留在「更新」區域的頂端，或從頂部訊息的「更多」選單中解析它，以將其隱藏在所有檢視器的註解資料流中。 已解析的執行緒在解除解析之前是唯讀的，並且您可以使用更新索引標籤中的篩選器來顯示它們。
+
+如需詳細資訊，請參閱[管理記錄註解](/help/quicksilver/planning/records/manage-record-comments.md)。
 
 ## 直接在表單產生器中編輯請求表單標題和說明
 
