@@ -4,9 +4,9 @@ description: 2027年第一季度管理員增強功能
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1127'
+source-wordcount: '1179'
 ht-degree: 0%
 ---
 
@@ -129,6 +129,19 @@ For more information, see [Share a company](/help/quicksilver/workfront-basics/g
 管理員現在可以建立公式常數：可在計算欄位中參考的全域定義、可重複使用的運算式。 在&#x200B;**設定** > **自訂Forms** > **公式常數**&#x200B;中定義一次運算式，然後在多個自訂表單的計算欄位中使用{CONST:constantName}語法參考該運算式，而不會重複計算邏輯。 公式常數也可以參考其他公式常數。
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## 週期性時程表及小時型別清單的介面更新
+
+>[!NOTE]
+>
+>預覽： 2026年11月19日
+>生產快速發行： 2026年11月19日
+>適用於所有人的生產： 2026年11月19日
+>[!BADGE 不在排程]{type=Neutral}內
+
+我們已更新「設定」區段中「週期性時程表」和「小時型別」清單的外觀和風格，並將其轉換為增強型清單。
+
+如需詳細資訊，請參閱[使用增強型清單](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md)。
 
 ## 適用於Workfront Planning的環境升級
 
