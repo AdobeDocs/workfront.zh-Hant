@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '850'
 ht-degree: 0%
 ---
 
@@ -80,10 +80,27 @@ ht-degree: 0%
 
 在Workfront Planning中作為獨立產品使用存取層級時，請考量下列事項：
 
+<!--* In the Production environment: modify indent here*******-->
+
 * 您無法在Workfront Planning中建立或修改存取層級。 已預先設定。
 
-* 當您將使用者新增至Adobe Admin Console並成為Workfront產品的管理員後，系統會自動將使用者指派給Workfront Planning中的此存取層級，且無法在Planning中編輯其存取層級。
-* 新增使用者至Admin Console後，您只能將Planning Standard存取層級指派給Planning中的使用者。 這是您可以手動指派給使用者的唯一存取層級。
+* 將使用者新增至Adobe Admin Console後，系統會自動將使用者指派至Workfront Planning中的此存取層級，且無法在Planning中編輯其存取層級。 當您在Adobe Admin Console中新增使用者作為管理員時，系統會自動將他們指派為Planning中的系統管理員。
+* 將Planning標準存取層級新增至Admin Console後，您只能將其指派給Planning中的使用者。 這是您可以手動指派給使用者的唯一存取層級。
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## 在Workfront Planning中作為獨立產品管理使用者
 
@@ -113,7 +130,7 @@ ht-degree: 0%
    * **姓氏**：與您新增至Admin Console的名稱相同。
    * **電子郵件地址（使用者名稱）**：您新增至Admin Console的電子郵件相同。
    * **使用者處於作用中狀態**：若要指出使用者處於作用中狀態，且可以登入Workfront Planning並指派給記錄，請開啟設定。
-   * **存取層級**：為非管理員使用者選取Planning標準。 這是唯一的選項。
+   * **存取層級**：非管理員使用者的Select Planning Standard。 這是唯一的選項。
 
      >[!TIP]
      >
@@ -131,16 +148,16 @@ ht-degree: 0%
 1. （可選）若要編輯現有使用者，請執行下列任一項作業：
 
    * 將滑鼠停留在清單中的使用者名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png) > **編輯使用者**
-   * 在清單中選取使用者，然後按一下頁面底部藍色工具列上的&#x200B;**編輯使用者**。
+   * Select清單中的使用者，然後按一下頁面底部藍色工具列上的&#x200B;**編輯使用者**。
 1. （選用）若要刪除使用者，請執行下列任一項作業：
 
    * 將滑鼠停留在清單中的使用者名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png) > **刪除使用者**
-   * 在清單中選取團隊，然後按一下頁面底部藍色工具列上的&#x200B;**刪除使用者**
+   * 在清單中Select團隊，然後按一下頁面底部藍色工具列上的&#x200B;**刪除使用者**
 1. 按一下&#x200B;**刪除**&#x200B;以進行確認。
 1. （可選）若要停用使用者，請執行下列任一項作業：
 
    * 將滑鼠停留在清單中的使用者名稱上，然後按一下&#x200B;**更多**&#x200B;功能表![更多](assets/more-menu.png) > **停用**
-   * 在清單中選取團隊，然後按一下頁面底部藍色工具列上的&#x200B;**「停用**」
+   * 在清單中Select團隊，然後按一下頁面底部藍色工具列上的&#x200B;**「停用**」
 1. 按一下&#x200B;**停用**&#x200B;以確認。
 
    若要保留您工作的歷程記錄，建議您停用使用者，而非刪除使用者。

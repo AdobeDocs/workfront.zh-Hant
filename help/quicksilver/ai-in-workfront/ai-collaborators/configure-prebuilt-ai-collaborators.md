@@ -6,9 +6,9 @@ description: 身為Adobe Workfront管理員，您可以從Adobe將預先建立�
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 3%
 ---
 # 設定預先建立的AI共同作業人員
@@ -70,7 +70,7 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 <div class="preview">
 
-您從&#x200B;**新增共同作業人員**&#x200B;頁面開啟預先建立的AI共同作業人員。 在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下您要設定的共同作業人員，例如&#x200B;**請求檢閱者**&#x200B;或&#x200B;**CX Coworker**。 有些預先建立的共同作業人員會列在&#x200B;**準備使用**&#x200B;下，您可以透過切換將其開啟。
+您從&#x200B;**新增共同作業人員**&#x200B;頁面開啟預先建立的AI共同作業人員。 在&#x200B;**Adobe原生共同作業人員**&#x200B;底下，按一下您要設定的共同作業人員，例如&#x200B;**要求檢閱者**&#x200B;或&#x200B;**CX Enterprise Coworker**。 有些預先建立的共同作業人員會列在&#x200B;**準備使用**&#x200B;下，您可以透過切換將其開啟。
 
 如需[詳細資料]和[觸發器]區域的步驟，請參閱[在預覽環境中設定共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment)。
 
@@ -82,13 +82,13 @@ becky check me: Updated the steps below for the new Add Collaborator page. Confi
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-由Adobe Agent Orchestrator提供支援的CX Enterprise Coworker代理程式。
+使用Adobe CX Enterprise Coworker完成工作請求。
 
 如需詳細資訊，請參閱[Workfront中的CX Enterprise Coworker概觀](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md)。
 
 ### 請求檢閱者 {#request-reviewer}
 
-「請求檢閱者」會檢查請求的詳細資料、自訂表單及附件，以找出遺失、不明確或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
+「請求檢閱者」會檢查請求的詳細資料、自訂表單及附件，以找出遺失或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
 
 如需詳細資訊，請參閱[要求檢閱者](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)。
 
@@ -113,7 +113,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 內容摘要產生器 {#context-summarizer}
 
-「內容摘要產生器」會摘要促銷活動，並將摘要以更新形式發佈至其連線的專案。 它可讓簡短的資訊順流而下，因此內容不會分散開來。 這可協助行銷活動經理和專案經理保持專案團隊的最新狀態，而不需撰寫報告。
+「內容摘要程式」會摘要對Workfront Planning記錄的變更，並將摘要張貼至該記錄的連線專案。 它可讓簡短的資訊順流而下，因此內容不會分散開來。 它有助於記錄管理員和專案管理員保持專案團隊的最新狀態，而無需編寫報告。
 
 需求： Workfront專案和Workfront Planning專案必須連線至Planning記錄。 必須觸發內容摘要程式才能執行。
 
@@ -121,7 +121,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 生產專家 {#production-specialist}
 
-生產專員會以您所需的各種大小產生影像，因此設計人員不必手動調整大小。 它會建立調整大小的工作清單版本。
+生產專員會以您所需的各種大小產生影像，因此設計人員不必手動調整大小。 它會根據任務說明中的規格調整上傳影像的大小。
 
 需求：使用者必須將「生產專家」指派給任務或問題。
 
@@ -129,7 +129,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 版本比較器 {#version-comparer}
 
-「版本比較器」會比較兩個版本的檔案，讓專案團隊可以更快速地移動內容，而不是親手發現差異。 它會以變更內容的簡短摘要進行評論。
+「版本比較器」會比較兩個版本的檔案，讓專案團隊可以更快速地移動內容，而不是親手發現差異。 它會比較最新檔案版本與先前版本，以及附有變更摘要的註解。
 
 需求：檔案必須有一個以上的版本。
 
@@ -137,7 +137,7 @@ becky check me: Added the next section for the Ready to use collaborators, which
 
 ### 中繼資料管理器 {#metadata-manager}
 
-中繼資料管理員可在工作進行中時協助行銷團隊尋找、標籤和標籤檔案，而非稍後在程式中尋找、標籤和標籤檔案。 它會建議可搜尋的影像中繼資料，並在套用前進行詢問。
+中繼資料管理員可在工作進行中時協助行銷團隊尋找、標籤和標籤檔案，而非稍後在程式中尋找、標籤和標籤檔案。 它會建議可搜尋的影像中繼資料，然後在使用者核准後套用。
 
 需求：上傳檔案時，可使用「中繼資料管理員」。 使用者必須從工具列觸發。
 

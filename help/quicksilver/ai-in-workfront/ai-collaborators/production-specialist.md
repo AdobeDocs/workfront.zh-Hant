@@ -2,11 +2,11 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 生產專家
-description: 瞭解生產專員（預先建立的AI Collaborator）如何在工作清單中建立調整大小的影像版本。
+description: 瞭解生產專家（預先建立的AI Collaborator）如何根據任務說明中的規格調整上傳影像的大小。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
 source-wordcount: '461'
 ht-degree: 4%
@@ -15,7 +15,7 @@ ht-degree: 4%
 
 <div class="preview">本頁資訊所提及的功能尚未普遍提供。 它僅在預覽環境中可供所有客戶使用。</div>
 
-生產專員是預先建立的AI Collaborator ，可產生各種所需大小的影像，因此設計人員不必手動調整大小。 它會建立調整大小的工作清單版本。
+生產專員是預先建立的AI Collaborator ，可產生各種所需大小的影像，因此設計人員不必手動調整大小。 它會根據任務說明中的規格調整上傳影像的大小。
 
 如需有關預先建立的AI共同作業人員的詳細資訊，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 

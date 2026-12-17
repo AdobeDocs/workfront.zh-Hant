@@ -12,9 +12,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '377'
 ht-degree: 0%
 ---
 
@@ -27,6 +27,23 @@ ht-degree: 0%
 本文說明在&#x200B;**創意力空間Beta**&#x200B;期間為Workfront Planning創意力空間所發行的功能。 創意力專用開放Beta空間預定在2026年11月12日至2027年2月1日期間執行。
 
 若為Adobe Workfront Planning發行版本，請參閱[Adobe Workfront Planning發行活動：文章索引](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)。
+
+## 重新設計的創意空間首頁
+
+>[!NOTE]
+>
+>適用於創意空間測試版客戶的預覽和生產環境： 2026年12月16日
+
+創意空間首頁有新版面。 包含下列更新：
+
+* 一段簡短示範如何使用構思空間的影片，會在您建立畫布時播放。
+* 「建立新畫布」圖磚現在顯示在「最近」畫布的左側，取代置中的「啟動新畫布」按鈕。
+* 頁面標題和說明現在會靠左對齊。
+* 「所有畫布」清單也會顯示專案計數，並新增篩選選項。 它有新的「已連線」和「已共用欄」，因此您可以檢視哪些畫布已連結至記錄，以及共用給哪些人員。
+* 「大小」欄已從「所有畫布」清單中移除。
+
+如需詳細資訊，請參閱[在創意力空間建立簡介](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md)。
+
 
 ## Adobe Workfront Planning中創意力空間的新主區域
 

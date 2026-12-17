@@ -19,10 +19,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '499'
-ht-degree: 3%
+source-wordcount: '731'
+ht-degree: 1%
 ---
 
 # 以獨立產品形式管理您的Adobe Workfront Planning執行個體
@@ -39,13 +39,26 @@ Add to this article the  "Administrator experience" section in this document, af
 >
 >如需搭配Adobe Workfront套件一起購買時的Workfront Planning相關資訊，請參閱[開始使用Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md)。
 
+<span class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。 在「預覽」版發行後，啟用的客戶每月可在「生產」環境中使用相同的功能。</span>
+
+<span class="preview">如需快速發行資訊，請參閱[為您的組織啟用或停用快速發行](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md)。</span>
+
 身為Workfront Planning管理員，您可以管理您的Adobe Workfront Planning執行個體。
 
-您可以為Workfront Planning設定下列設定：
+除了以其他使用者身份登入之外，您還可以為Workfront Planning設定下列設定：
 
-* 自訂季度
-* 客戶資訊
-* 偏好設定
+* [自訂季度或<span class="preview">日期和事件</span>](#configure-dates-and-events)
+
+<!--
+<div class="preview">
+
+* Access Levels
+
+</div>
+-->
+
+* [客戶資訊](#configure-customer-info)
+* [偏好設定](#configure-your-systems-preferences)
 * 團隊
 
   如需詳細資訊，請參閱[在Adobe Workfront Planning中將團隊管理為獨立產品](/help/quicksilver/planning/planning-sta/manage-teams-in-planning-sta.md)。
@@ -90,17 +103,129 @@ Add to this article the  "Administrator experience" section in this document, af
 
 作為Planning管理員，您可以以其他使用者身分登入，以疑難排解他們的問題。 在Workfront Planning中以其他使用者身份登入與在Workfront中以其他使用者身份登入類似。
 
+若要以其他使用者身分登入：
+
+1. 以系統管理員身分登入Workfront Planning。
+1. 按一下&#x200B;**主功能表**&#x200B;圖示![主功能表](assets/main-menu-shell.png)。
+1. 按一下&#x200B;**以**&#x200B;登入。
+
 如需詳細資訊，請參閱[以其他使用者身分登入](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/log-in-as-another-user.md)。
 
-## 設定自訂季度
 
-如果您的組織季度是根據行事曆日期以外的特定條件（例如營業日或購物日），則您可能會想要建立自訂季度。
+## 設定日期和事件
 
-您最多可以為您的Workfront Planning執行個體設定100個季度。 您可以在時間軸檢視中使用這些自訂季度。
+您可以為您的系統設定自訂季度、自訂周數、<span class="preview">個假日以及自訂事件。 然後，它們便可在記錄的時間表檢視中使用。</span>
 
-在Workfront Planning中設定自訂季度類似於在Workfront中設定自訂季度。
+若要設定自訂季度、周、假日和事件：
 
-如需詳細資訊，請參閱[啟用自訂季度和周](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-custom-quarters-projects.md)。
+1. 以系統管理員身分登入Workfront Planning。
+1. 按一下&#x200B;**主功能表**&#x200B;圖示![主功能表](assets/main-menu-shell.png)。
+1. 按一下&#x200B;**日期與事件**，然後選擇下列其中一項：
+
+   * **自訂季度**：如果貴組織的季度是根據行事曆日期以外的特定條件（例如營業日或購物日），您可能會想要建立自訂季度。
+
+     您最多可以為您的Workfront Planning執行個體設定100個季度。 您可以在時間軸檢視中使用這些自訂季度。
+
+     在Workfront Planning中設定自訂季度類似於在Workfront中設定自訂季度。
+
+   <div class="preview">
+
+   * **地區假日**：您可以將假日新增至貴組織的行事曆。
+   * **自訂事件**：您可以新增組織專屬的事件，這些事件可能會影響團隊可用性。
+
+     如需詳細資訊，請參閱[設定Adobe Workfront計畫的自訂季度](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)。
+
+   </div>
+
+<!--
+<div class="preview">
+
+## Access Levels
+
+<span class="preview">As a Planning administrator, you can control what users can see and do in the product. From the Access levels area in Setup, you can create, configure, and assign access levels to users. Planning as a standalone product includes a default Planning Standard license type. Access levels are available to all existing and new Planning customers.</span>
+
+To configure access levels: 
+
+1. Log in as a System administrator in Workfront Planning. 
+1. Click the **Main Menu** icon ![Main Menu](assets/main-menu-shell.png).
+1. Click **Access Levels**. 
+
+1. Select the access level you want to copy and customize, then click **Copy**.
+
+   Or
+
+   If you are editing an existing access level, select the access level by clicking the box at the left of that access level, then click **Edit**.
+
+1. In the box that displays, update the following to configure the custom access level:
+
+   <table style="table-layout:auto"> 
+    <col> 
+    <col> 
+    <tbody> 
+     <tr> 
+      <td role="rowheader">Name</td> 
+      <td> <p>Type a name for your access level. </p> <p>If you just copied an access level to create a new one, the default name is Access Level Name (Copy), where Access Level Name is the access level you copied.</p> <p><strong>Tip</strong>: We recommend that you include the original name of the access level in the name of the copy. For example, at ACME company, a copy of the Standard access level might be named ACME Standard.</p> </td> 
+     </tr> 
+     <tr> 
+      <td role="rowheader">Description </td> 
+      <td>Type a description for the access level. It's helpful to list here what an user with this access level will be able to access.</td> 
+     </tr> 
+   
+    </tbody> 
+   </table>
+
+1. Select any of the following: 
+
+
+   <table style="table-layout:auto"> 
+    <col> 
+    <col> 
+    <tbody> 
+     
+     <tr> 
+      <td role="rowheader">View only updates in which they have been included in the conversation</td> 
+      <td> Enables users to see only comments where their name or the name of their team has been included. <p> </td> 
+     </tr> 
+     <tr> 
+      <td role="rowheader">Never allow users to delete comments </td> 
+      <td> Prevents users from deleting the comments they make on items.  <p><b>NOTE</b>:</p> <p>No one can delete the comments of other users.</p> </td> 
+     </tr> 
+     <tr>
+      <td role="rowheader">Disable Ideation space</td> 
+      <td>
+      <p>Select this setting to allow users to access Ideation space.</p> 
+      <p>This is selected by default.</p>
+      <p>For more information, see <a href="/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md" class="MCXref xref">Get started with Ideation space for Adobe Workfront Planning </a>.</p>
+      <p>This is selected by default.</p>
+      </td> 
+     </tr>
+     <tr>
+      <td role="rowheader">Disable the CX Coworker panel in Workfront</td> 
+      <td>
+      <p>Select this setting to allow users to access the Coworker panel.</p> 
+      <p>For more information, see <a href="/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md" class="MCXref xref">Use CX Enterprise Coworker in Workfront</a>.</p>
+      <p><b>NOTE:</b></p>
+      <p>Not all customers have access to Coworker.</p>
+      </td> 
+     </tr>
+      
+     
+    
+    </tbody> 
+   </table>
+
+  
+1. Click **Save**.
+
+   After the access level is created, you can assign it to a user (unless it is a System Administrator access level). 
+   
+   For more information, see [Edit a user's profile](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md). 
+   
+   For information about how an Adobe administrator assigns a System Administrator access level to a users, see the section [Create system administrators in Workfront with the Adobe Admin Console](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/admin-console.md#create-system-administrators-in-workfront-with-the-adobe-admin-console). in the article Manage users in the Adobe Admin Console.
+
+</div>
+
+-->
 
 ## 設定客戶資訊
 
@@ -108,7 +233,11 @@ Add to this article the  "Administrator experience" section in this document, af
 
 在Workfront Planning中設定客戶資訊區段與在Workfront中設定類似。
 
-如需詳細資訊，請參閱[設定您系統的基本資訊](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-basic-info.md)。
+1. 以系統管理員身分登入Workfront Planning。
+1. 按一下&#x200B;**主功能表**&#x200B;圖示![主功能表](assets/main-menu-shell.png)。
+1. 按一下&#x200B;**系統**，然後按一下&#x200B;**客戶資訊**。
+
+   如需詳細資訊，請參閱[設定您系統的基本資訊](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-basic-info.md)。
 
 
 ## 設定您的系統偏好設定
@@ -121,5 +250,9 @@ Add to this article the  "Administrator experience" section in this document, af
 
 設定Workfront Planning系統偏好設定與在Workfront中設定類似。
 
-如需詳細資訊，請參閱[設定系統偏好設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
+1. 以系統管理員身分登入Workfront Planning。
+1. 按一下&#x200B;**主功能表**&#x200B;圖示![主功能表](assets/main-menu-shell.png)。
+1. 按一下&#x200B;**系統**，然後按一下&#x200B;**偏好設定**。
+
+   如需詳細資訊，請參閱[設定系統偏好設定](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md)。
 

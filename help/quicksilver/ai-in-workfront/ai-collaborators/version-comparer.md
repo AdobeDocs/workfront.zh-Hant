@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 版本比較器
-description: 瞭解預先建立的AI Collaborator Version Comparer如何將檔案和註釋的兩個版本與變更的摘要進行比較。
+description: 瞭解預先建立的AI Collaborator Version Comparer如何將最新版本的檔案與先前版本進行比較，並使用變更摘要提供註解。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '366'
-ht-degree: 3%
+source-wordcount: '378'
+ht-degree: 4%
 ---
 # 版本比較器
 
 <div class="preview">本頁資訊所提及的功能尚未普遍提供。 它僅在預覽環境中可供所有客戶使用。</div>
 
-版本比較器是預先建立的AI Collaborator，可比較檔案的兩個版本，讓專案團隊可以更快速地移動內容，而不是親手發現差異。 它會以變更內容的簡短摘要進行評論。
+版本比較器是預先建立的AI Collaborator，可比較檔案的兩個版本，讓專案團隊可以更快速地移動內容，而不是親手發現差異。 它會比較最新檔案版本與先前版本，以及附有變更摘要的註解。
 
 如需有關預先建立的AI共同作業人員的詳細資訊，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
