@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 請求檢閱者
-description: 瞭解預先建立的AI Collaborator請求稽核者如何檢查請求中是否有遺失、不明確或不一致的資訊。
+description: 瞭解預先建立的AI Collaborator請求檢閱者如何檢查請求中是否有缺少或不一致的資訊。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 3%
 ---
 # 請求檢閱者
 
 <div class="preview">本頁資訊所提及的功能尚未普遍提供。 它僅在預覽環境中可供所有客戶使用。</div>
 
-「請求檢閱者」是預先建立的AI Collaborator，可檢查請求的詳細資料、自訂表單和附件，以找出遺失、不清楚或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
+「請求檢閱者」是預先建立的AI Collaborator，可檢查請求的詳細資訊、自訂表單及附件，以找出遺失或不一致的資訊。 它會發佈意見回饋，或在使用者核准後進行變更。
 
 如需有關預先建立的AI共同作業人員的詳細資訊，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
@@ -33,11 +33,11 @@ ht-degree: 3%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p></td> 
+   <td><p>[！UICONTROL標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能設定「請求檢閱者」。</p><p>使用「請求檢閱者」不需要特定的存取層級。</p></td> 
+   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能設定「請求檢閱者」。</p><p>使用「請求檢閱者」不需要特定的存取層級。</p></td> 
   </tr> 
   </tbody> 
 </table>
@@ -57,7 +57,7 @@ ht-degree: 3%
 
 1. 在左側導覽列中，按一下&#x200B;**AI共同作業人員**。
 1. 按一下畫面右上角的&#x200B;**新增共同作業人員**。
-1. 在&#x200B;**「新增共同作業人員」**&#x200B;頁面的&#x200B;**「Adobe原生共同作業人員」**&#x200B;下，按一下&#x200B;**「請求檢閱者」**。
+1. 在&#x200B;**新增共同作業人員**&#x200B;頁面的&#x200B;**Adobe原生共同作業人員**&#x200B;下方，按一下&#x200B;**要求檢閱者**。
 1. 在&#x200B;**AI共同作業人員名稱**&#x200B;欄位中，輸入共同作業人員的名稱。 這是出現在任務可用受指派人清單中的名稱。
 1. 在&#x200B;**AI共同作業人員說明**&#x200B;欄位中，輸入共同作業人員用途或執行動作的說明。
 1. 在&#x200B;**存取層級**&#x200B;欄位中，選取此共同作業人員的存取層級。 此存取層級會控制共同作業人員可以執行的動作，就像存取層級會控制使用者可以執行的動作一樣。

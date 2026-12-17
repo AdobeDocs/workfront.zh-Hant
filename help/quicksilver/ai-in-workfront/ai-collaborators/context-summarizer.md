@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 內容摘要產生器
-description: 瞭解內容摘要器（預先建立的AI Collaborator）如何摘要Workfront Planning記錄，並將摘要作為更新發佈到其連線的Workfront物件上。
+description: 瞭解內容摘要器（預先建立的AI Collaborator）如何對Workfront Planning記錄的變更進行摘要，並將摘要發佈到該記錄的已連線專案。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 4%
 ---
 # 內容摘要產生器
 
 <div class="preview">本頁資訊所提及的功能尚未普遍提供。 它僅在預覽環境中可供所有客戶使用。</div>
 
-「內容摘要器」是預先建立的AI Collaborator，它會摘要Workfront Planning記錄並將摘要以更新形式發佈到其連線的Workfront物件上。 每次摘要Planning記錄時，連線的物件都會收到有關變更的更新。 這可讓簡短的資訊順流而下，以免在Workfront Planning和Workfront之間遺失內容。
+內容摘要程式是預先建立的AI Collaborator，它會摘要Workfront Planning記錄的變更，並將摘要張貼至該記錄的連線專案。 每次摘要Planning記錄時，連線的物件都會收到有關變更的更新。 這可讓簡短的資訊順流而下，以免在Workfront Planning和Workfront之間遺失內容。
 
 如需有關預先建立的AI共同作業人員的詳細資訊，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p></td> 
+   <td><p>[！UICONTROL標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能啟用內容摘要程式。</p></td> 
+   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能啟用內容摘要程式。</p></td> 
   </tr> 
   </tbody> 
 </table>

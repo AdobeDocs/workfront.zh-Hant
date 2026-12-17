@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: 中繼資料管理器
-description: 瞭解中繼資料管理員（預先建立的AI Collaborator）如何在套用影像之前建議影像和要求的可搜尋中繼資料。
+description: 瞭解中繼資料管理員（預先建立的AI Collaborator）如何建議可搜尋的影像中繼資料，並在使用者核准後套用。
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '447'
+source-wordcount: '448'
 ht-degree: 4%
 ---
 # 中繼資料管理器
 
 <div class="preview">本頁資訊所提及的功能尚未普遍提供。 它僅在預覽環境中可供所有客戶使用。</div>
 
-中繼資料管理員是預先建立的AI Collaborator，可在工作進行中（而非稍後程式中）協助行銷團隊尋找、標籤和加上標籤檔案。 它會建議可搜尋的影像中繼資料，並在套用前進行詢問。
+中繼資料管理員是預先建立的AI Collaborator，可在工作進行中（而非稍後程式中）協助行銷團隊尋找、標籤和加上標籤檔案。 它會建議可搜尋的影像中繼資料，然後在使用者核准後套用。
 
 如需有關預先建立的AI共同作業人員的詳細資訊，請參閱[設定預先建立的AI共同作業人員](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)。
 
@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[!UICONTROL 標準]</p></td> 
+   <td><p>[！UICONTROL標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能設定中繼資料管理員。</p><p>使用中繼資料管理員不需要特定的存取層級。</p></td> 
+   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能設定中繼資料管理員。</p><p>使用中繼資料管理員不需要特定的存取層級。</p></td> 
   </tr> 
   </tbody> 
 </table>
