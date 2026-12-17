@@ -33,11 +33,11 @@ ht-degree: 4%
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] 授權</td> 
-   <td><p>[！UICONTROL標準]</p></td> 
+   <td><p>[!UICONTROL 標準]</p></td> 
   </tr> 
   <tr> 
    <td>存取層級設定</td> 
-   <td><p>您必須是[！UICONTROL系統管理員]或群組管理員才能啟用內容摘要程式。</p></td> 
+   <td><p>您必須是[!UICONTROL 系統管理員]或群組管理員才能啟用內容摘要程式。</p></td> 
   </tr> 
   </tbody> 
 </table>
