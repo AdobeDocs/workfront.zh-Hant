@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '1037'
+source-wordcount: '1049'
 ht-degree: 2%
 ---
 <!--
@@ -35,6 +35,13 @@ recommendations: noDisplay, noCatalog
 >
 >如需搭配Adobe Workfront Workflow套件一起購買時的Workfront Planning相關資訊，請參閱[開始使用Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md)。
 
+<!--
+<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
+
+
 本文說明Adobe Workfront Planning作為獨立產品的授權、存取層級和使用者功能。
 
 ## Workfront計畫套件
@@ -48,7 +55,7 @@ recommendations: noDisplay, noCatalog
 下表說明每個封裝包含的內容：
 
 | 規劃功能 | 選擇 | Prime | Ultimate |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 規劃、協調、行銷活動管理 | ✓ | ✓ | ✓ |
 | Unlimited工作區 | ✓ | ✓ | ✓ |
 | 每個工作區的記錄數 | 25,000 | 500,000 | 1,000,000 |
@@ -70,7 +77,7 @@ the bullets repeat in the "Planning overview" article
 
 * Workfront Planning可作為獨立產品，供貴組織使用者使用。 這讓使用者無法存取任何Workfront Workflow功能，也無法存取Planning功能。
 
-如需以獨立產品形式包含在Planning中的功能相關資訊，請參閱文章[以獨立產品形式開始使用Workfront Planning &#x200B;](/help/quicksilver/planning/planning-sta/planning-sta-overview.md)中的「Adobe Workfront Planning中包含的功能」一節。
+如需以獨立產品形式包含在Planning中的功能相關資訊，請參閱文章[以獨立產品形式開始使用Workfront Planning ](/help/quicksilver/planning/planning-sta/planning-sta-overview.md)中的「Adobe Workfront Planning中包含的功能」一節。
 
 ## 使用者授權和存取層級
 
@@ -99,22 +106,22 @@ this is not available for Planning STA:
 下表說明Workfront Planning中每個Planning授權型別及其功能（若以獨立產品形式購買）：
 
 | 功能/授權型別 | 規劃管理員 | 規劃標準 |
-|---|---|---|
+| --- | --- | --- |
 | 存取層級說明 | 完整系統存取 | 可以管理工作區和內容 |
 | 主功能表中的Planning區域 | ✔ | ✔ |
 | 主功能表中的「使用者」區域 | ✔ | 僅限檢視 |
 | 主要功能表中的請求區域 | ✔ | ✔ |
-| 主要功能表的設定區域 | ✔ |   |
+| 主要功能表的設定區域 | ✔ | |
 | 管理工作區及其內容 | ✔ | ✔ |
 | 與團隊共用Planning資料 | ✔ | ✔ |
 | 提交請求 | ✔ | ✔ |
-| 建立或編輯使用者 | ✔ |   |
+| 建立或編輯使用者 | ✔ | |
 | 檢視使用者清單 | ✔ | 僅限檢視 |
-| 設定>團隊 | ✔ |   |
-| 設定>登入身份 | ✔ |   |
-| 設定>自訂季度 | ✔ |   |
-| 設定>系統>客戶資訊 | ✔ |   |
-| 設定>系統>偏好設定 | ✔ |   |
+| 設定>團隊 | ✔ | |
+| 設定>登入身份 | ✔ | |
+| 設定>自訂季度 | ✔ | |
+| 設定>系統>客戶資訊 | ✔ | |
+| 設定>系統>偏好設定 | ✔ | |
 
 如需有關指派使用者存取層級的資訊，請參閱[在Adobe Workfront Planning中將使用者管理為獨立產品](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)。
 
@@ -182,7 +189,11 @@ Managing your Adobe Workfront Planning instance is similar to managing an Adobe 
 
 ## 將Planning的存取層級設定為獨立產品
 
-當您購買Planning作為獨立產品時，存取層級是內建的，而且您無法為Planning使用者設定它們。
+<!--In the Production environment,--> 當您購買Planning作為獨立產品時，存取層級是內建的，而且您無法為Planning使用者設定它們。
+
+<!--
+<span class="preview">In the Preview environment, you can configure custom access levels for users which you can assign.</span>
+-->
 
 若要將存取層級指派給使用者，請以Planning管理員的身分：
 
@@ -191,9 +202,9 @@ Managing your Adobe Workfront Planning instance is similar to managing an Adobe 
   存在下列情況：
 
   * 新增至Adobe Console作為管理員的使用者，可在Workfront Planning中獲得Planning管理員存取層級。
-  * 新增至Adobe Console的使用者（作為使用者）可以在Workfront Planning中指派為Planning標準存取層級。 這是唯一可指派給Workfront Planning中新使用者作為獨立產品的存取權。
+  * 新增至Adobe Console的使用者（作為使用者）可以在Workfront Planning中將Planning Standard授權指派給其存取層級。 這是唯一可指派給Workfront Planning中新使用者作為獨立產品的授權。
 
-如需詳細資訊，請參閱[管理使用者](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)。
+如需詳細資訊，請參閱[在Adobe Workfront Planning中將使用者管理為獨立產品](/help/quicksilver/planning/planning-sta/manage-users-in-planning-sta.md)。
 
 ## 在Workfront Planning中作為獨立產品授予許可權
 
