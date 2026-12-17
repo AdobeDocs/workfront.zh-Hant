@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 2%
 ---
 # 管理表格檢視
@@ -362,7 +362,7 @@ Old:
      * 上次修改者
      * 記錄 ID
    * 公式欄位和查詢欄位具有與其欄位格式相對應的彙總。
-   * <span class="preview">在欄底部套用彙總後，彙總會套用整個欄值（在表格底部）和每個群組的底部（如果套用群組）。</span>
+   * <span class="preview">在欄底部套用彙總後，彙總會套用整個欄值（在表格底部）並在與群組相同的行中（如果套用群組）。</span>
    * 資料行層級<span class="preview">或群組層級</span>彙總器會在計算熒幕上載入的所有記錄（而非所有可用的記錄）時顯示結果。
 
 

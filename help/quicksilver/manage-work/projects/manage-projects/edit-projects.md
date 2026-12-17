@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 1%
 ---
 # 編輯專案
@@ -205,7 +205,7 @@ Old:
 
    或
 
-   從專案清單中選取一或多個專案，然後按一下清單頂端的&#x200B;**編輯**&#x200B;圖示![編輯圖示](assets/edit-icon.png)。
+   從專案清單中，選取一或多個專案，然後按一下[編輯] **![&#x200B; [編輯]圖示](assets/edit-icon.png)。**
 
    如需大量編輯專案的詳細資訊，請參閱本文中的[大量編輯專案](#edit-projects-in-bulk)一節。
 

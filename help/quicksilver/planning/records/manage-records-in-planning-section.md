@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 1%
 ---
 <!--add also Group and Company when they are available-->
@@ -346,7 +346,7 @@ Old:
 Workfront Planning記錄詳細資料預覽方塊開啟。
 1. 檢閱或編輯紀錄的相關資訊，或按一下&#x200B;**在新索引標籤中開啟**&#x200B;圖示![在新索引標籤中開啟記錄](assets/open-details-in-a-new-tab-icon.png)以開啟紀錄詳細資訊頁面。
 
-1. （選擇性）從Workfront中的自訂表單中，按一下記錄上的&#x200B;**移除**&#x200B;圖示![移除圖示](assets/remove-icon.png)，將其從Planning連線欄位中移除，並將其與Workfront物件中斷連線。
+1. （選擇性）從Workfront中的自訂表單中，按一下記錄名稱旁的&#x200B;**移除**&#x200B;圖示![移除圖示](assets/remove-icon.png)，將其從Planning連線欄位中移除，並將其與Workfront物件中斷連線。
 Workfront物件與Planning記錄中斷連線，且任何來自Workfront的查閱資訊都會從記錄中移除。
 
 1. 按一下&#x200B;**儲存變更**&#x200B;以儲存自訂表格以及您對Workfront物件所做的任何其他變更。
