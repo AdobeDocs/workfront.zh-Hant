@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 973e66b9cc729b72980b3dacef52fc0ee38dc898
 workflow-type: tm+mt
-source-wordcount: '3955'
+source-wordcount: '3968'
 ht-degree: 1%
 ---
 # 使用Adobe Cloud Drive
@@ -314,7 +314,10 @@ Adobe Cloud Drive支援電腦上安裝的應用程式可開啟的任何檔案型
 1. 在檔案上按一下滑鼠右鍵，然後選取&#x200B;**版本記錄**。
 1. Select版本可檢視其可用詳細資料和縮圖。
 
-   如果檔案沒有舊版，則顯示&#x200B;**沒有舊版**。 縮圖可能無法用於每個檔案或版本。
+>[!TIP]
+>
+>按一下「版本記錄」面板頂端的「重新整理」按鈕![「重新整理」按鈕圖示](assets/refresh-icon.png)，檢視最新的更新。
+
 
 ### 編輯版本資訊
 
@@ -324,7 +327,11 @@ Adobe Cloud Drive支援電腦上安裝的應用程式可開啟的任何檔案型
 1. 輸入&#x200B;**版本名稱**&#x200B;或&#x200B;**描述**。
 1. 選取&#x200B;**「儲存」**。
 
-   更新後的資訊會儲存並在您重新開啟「版本記錄」時顯示。
+>[!TIP]
+>
+>按一下書籤圖示![書籤圖示](assets/bookmark-icon.png)以標籤版本。 檔案名稱會作為版本名稱，稍後可以使用&#x200B;**編輯版本資訊**&#x200B;來變更此名稱。
+
+
 
 ### 還原至較早的版本
 
