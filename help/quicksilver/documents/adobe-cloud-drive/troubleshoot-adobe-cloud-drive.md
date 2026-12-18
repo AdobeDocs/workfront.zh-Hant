@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # 疑難排解Adobe Cloud Drive
@@ -85,6 +85,22 @@ ht-degree: 0%
 
 * **Mac：**&#x200B;按住Cmd並拖曳現有的功能表列圖示，重新排列或移除它們，為Adobe Cloud Drive圖示建立空間。
 * **Windows：**&#x200B;按一下工作列中的向上箭頭（**顯示隱藏圖示**）來尋找Adobe Cloud Drive圖示，然後將其拖曳到可見區域。
+
+### Adobe Cloud Drive未顯示在Finder中的位置底下（僅限Mac）
+
+**可能的原因：**
+
+* 已為Adobe Cloud Drive選取&#x200B;**從側欄移除**。
+* **在Finder的側邊欄設定中取消核取「雲端儲存空間**」。
+
+**解決方案：**
+
+1. 開啟&#x200B;**尋找器**&#x200B;視窗，然後從功能表列選取&#x200B;**尋找器>設定……** （或舊版macOS的&#x200B;**偏好設定……**）。
+1. Select **側欄**&#x200B;標籤。
+1. 在&#x200B;**位置**&#x200B;下，勾選&#x200B;**雲端儲存空間**&#x200B;旁的方塊。
+1. 如果已經核取&#x200B;**雲端儲存空間**，請取消核取，等候幾秒鐘，然後再次核取以重新整理側欄。
+1. 開啟新的Finder視窗，並檢查&#x200B;**Adobe Cloud Drive**&#x200B;是否出現在&#x200B;**位置**&#x200B;下。
+
 
 ### 未顯示專案，或缺少部分專案
 
@@ -205,7 +221,7 @@ ht-degree: 0%
 
 如有授權問題、專案存取問題或組織專屬設定，請聯絡您的Workfront管理員。
 
-若要與Adobe支援共用記錄檔，請依照[執行Adobe記錄收集器工具](https://helpx.adobe.com/tw/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html)中的步驟操作。
+若要與Adobe支援共用記錄檔，請依照[執行Adobe記錄收集器工具](https://helpx.adobe.com/creative-cloud/apps/troubleshoot/diagnostics-repair-tools/run-log-collector-tool.html)中的步驟操作。
 
 ## 最佳做法
 

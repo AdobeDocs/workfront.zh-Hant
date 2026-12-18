@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: eb8e99bec12b161958e9127e28ef208de7a0c2cf
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '552'
 ht-degree: 4%
 ---
 # 安裝Adobe Cloud Drive
@@ -91,7 +91,7 @@ ht-degree: 4%
 
 1. 使用您的 Adobe ID 登入。
 1. 在&#x200B;**一般**&#x200B;下載清單中，找到&#x200B;**Adobe雲端磁碟機**。
-1. 選取作業系統的安裝程式：
+1. Select作業系統的安裝程式：
 
    * **macOS：**&#x200B;適用於Mac （ARM64或Intel）的Adobe Cloud Drive
    * **Windows：**&#x200B;適用於Windows （x64或ARM64）的Adobe Cloud Drive
@@ -131,6 +131,11 @@ ht-degree: 4%
 
 * **macOS：**&#x200B;在&#x200B;**位置**&#x200B;下的Finder側邊欄中，做為&#x200B;**Adobe雲端磁碟機**。
 * **Windows：**&#x200B;在&#x200B;**這部電腦**&#x200B;下的檔案總管中，做為&#x200B;**Adobe雲端磁碟機**。
+
+>[!NOTE]
+>
+>在Mac上，使用者在安裝後首次選取位置底下的Adobe雲端磁碟機時，必須按一下Finder中的啟用。
+
 
 您應該會在磁碟機中看到您的Adobe雲端儲存空間專案被列為資料夾。
 
