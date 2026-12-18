@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
+source-wordcount: '1661'
 ht-degree: 3%
 ---
 # 稽核記錄概觀
@@ -92,10 +92,13 @@ ht-degree: 3%
 * [匯率](#exchange-rate)
 * [群組](#group)
 * [工作角色](#job-role)
+* [Portfolio轉換](#portfolio-conversion)
+* [主要資料夾](#primary-folder)
 * [優先順序](#priority)
 * [專案喜好設定](#project-preference)
 * [嚴重性](#severity)
 * [狀態](#status)
+* [沙箱重新整理](#sandbox-refresh)
 * [任務和問題偏好設定](#tasks-issues-preferences)
 * [使用者](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Business Rules僅適用於已購買Ultimate Workfront套件的客戶。 如需�
 
 如需設定工作角色的詳細資訊，請參閱[建立和管理工作角色](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)。
 
+### Portfolio 轉換
+
+產品組合轉換為使用企業儲存時的記錄。
+
+如需詳細資訊，請參閱[Adobe雲端儲存空間概觀](/help/quicksilver/review-and-approve-work/esm-overview.md)。
+
+### 主要資料夾
+
+記錄建立、重新命名、移動、刪除和共用與任務相關的主要檔案資料夾的變更，以及儲存Adobe雲端儲存空間檔案的發行專案。
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ When a Workfront administrator uses Log In As, the resulting login audit entry d
 * 刪除問題嚴重程度
 
 如需設定職位角色的詳細資訊，請參閱[建立或自訂問題嚴重程度](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md)。
+
+### 沙箱重新整理
+
+紀錄沙箱重新整理的排程和取消。 它不會記錄重新整理的完成。
 
 ### 狀態 {#status}
 
