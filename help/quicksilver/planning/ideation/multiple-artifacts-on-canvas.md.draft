@@ -1,0 +1,197 @@
+---
+title: Multiple Artifacts on the Ideation space Canvas
+description: Ideation space for Workfront Planning lets you keep your strategic outputs next to the evidence, ideas, and decisions that shaped them. This article explains how a brief works on the canvas and how to create and manage more than one artifact on the same canvas.
+author: Alina
+feature: Workfront Planning
+role: User, Admin
+recommendations: noDisplay, noCatalog
+TQID: 'https://experienceleague.adobe.com/5IDBk8O6F5tu6S9Y0jeQMU4pZZYtyIlkuFAloFrmXWs'
+product_v2:
+  - id: c4a86a5d-6562-4fc6-aa00-bfa25833aed9
+    internal-label: Workfront
+feature_v2:
+  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
+    internal-label: Work management
+subfeature_v2:
+  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
+    internal-label: Workfront Planning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+---
+
+# Multiple artifacts on the Ideation space canvas
+
+
+<!--add to TOC and miniTOC-->
+<!--consider using something else than "artifacts" and replace it in the names/ titles - asking Et on a private thread with Sriram - Dec 18-->
+
+<!--this is from Claude from the file Et sent, no editing-->
+
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only as part of the **Ideation space Beta** program. </span>   
+
+<span class="preview">For more information, see [Get started with Ideation space for Adobe Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md).</span>
+
+
+>[!IMPORTANT]
+>
+>The information in this article refers to functionality available only for Workfront customers who also have Adobe Workfront Planning. Your company must purchase an additional Planning package.
+>
+>The functionality described here is not available if your organization purchased Workfront Planning as a standalone product. 
+>
+>For general information about Workfront Planning, see [Get started with Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
+> 
+>
+
+Ideation space lets you keep your strategic outputs next to the ideas and decisions that shaped them. This article explains how a brief works on the canvas and how to create and manage more than one artifact on the same canvas.
+
+## Overview
+
+The result of brainstorming in the Ideation space is the creation of an ideation brief. For more information, see [Create briefs in the Ideation space](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md). 
+
+You can open the brief, edit its fields directly, and use it in context instead of working in a separate document.
+
+You can also create more than one brief on the same canvas, so you can explore different audiences, directions, or downstream needs without rebuilding your context. Each brief can connect to one or more existing Workfront Planning records, such as a campaign, program, audience, or deliverable.
+
+With these capabilities you can:
+
+* Create a brief from Planning, from an uploaded file, or from the standard Ideation space fields.
+* Ask Coworker to create an artifact for you.
+* Switch between artifacts using the artifact panel in the lower-left corner of the canvas.
+* Duplicate an artifact to create an alternative while keeping the original.
+* Edit fields directly or with AI-assisted text actions.
+* Connect a brief to one or more Workfront Planning records.
+* Download any artifact.
+
+>[!NOTE]
+>
+>A connection to a Planning record shows which records a brief relates to. It does not sync fields between the brief and the record.
+
+
+
+## Section 1: Work with a brief on the canvas
+
+Use these steps to open, review, and edit a brief, and to relate it to Workfront Planning.
+
+### Open a brief
+
+1. Open your canvas in Ideation space.
+2. In the lower-left corner, find the artifact panel. It shows the artifact count, a thumbnail, and the title of each artifact.
+3. Select the brief you want to work with. The brief opens on the canvas.
+
+### Edit brief fields
+
+1. In the open brief, select the field you want to change.
+2. Type directly in the field to edit its content.
+3. (Optional) To use AI, select the text in the field. A formatting toolbar appears. Select the AI text action, and then follow the prompts to refine the selected content.
+
+The AI text action works only on the content you select.
+
+### Connect a brief to Planning records
+
+1. At the top of the brief, select **Add or Manage Planning records**.
+2. In the picker, select a Workfront Planning workspace.
+3. Search for records, or browse by record type, such as Audiences, Brands, Deliverables, Programs, or Regions.
+4. Select one or more records.
+5. Confirm your selection.
+
+The connected records appear as pills at the top of the brief. When several records are connected, the pills collapse into an overflow indicator.
+
+> **Note:** The picker lets you select existing records only. You can't create a new Planning record from the picker.
+
+### Remove a Planning connection
+
+1. At the top of the brief, select **Add or Manage Planning records**.
+2. Remove the record you no longer want connected.
+
+Removing a connection doesn't delete the brief or the Planning record.
+
+### Open a connected record in Workfront Planning
+
+1. Select **Open in Workfront Planning**. This action appears only when the brief has at least one connected record.
+2. If the brief has several connected records, choose the record you want to open.
+
+### Download a brief
+
+1. Select **Download**.
+2. Choose a supported file type.
+3. Confirm the download.
+
+---
+
+## Section 2: Create and manage multiple artifacts
+
+Use these steps to add more briefs to the same canvas and move between them.
+
+### Add a new artifact
+
+1. In the artifact panel in the lower-left corner, open the artifact flyout.
+2. Select **Add new**.
+3. Choose one of the three creation paths:
+   * **From Planning**: start with Planning relationships.
+   * **From file upload**: use an uploaded document as the structure.
+   * **Default**: start with the standard Ideation space brief fields.
+
+The new artifact appears in the artifact panel with a count, thumbnail, title, source or origin, and selection state.
+
+### Create a brief from Planning
+
+1. Select **Add new** > **From Planning**.
+2. Select a Workfront Planning workspace. You must choose a workspace before you can search or browse for records.
+3. Search for records, or browse by record type.
+4. Select one or more records.
+5. Confirm your selection.
+
+The brief is created with those Planning relationships.
+
+### Create a brief from a file upload
+
+1. Select **Add new** > **From file upload**.
+2. Upload a supported file.
+3. Wait for the file to process.
+
+Ideation space uses the structure of your document to create the brief, mapping content to supported brief fields where it can. The file provides structure for the brief. It isn't a pixel-perfect conversion, so styling and content might differ from the original.
+
+If the file can't be processed, you see an error with a way to recover. Try a different supported file, or use **Default** instead.
+
+The brief doesn't stay synced with the uploaded file after it's created.
+
+### Create a default brief
+
+1. Select **Add new** > **Default**.
+
+Ideation space creates a brief with the standard fields and no Planning connection. You can connect records later.
+
+### Create an artifact with Coworker
+
+1. In the Coworker prompt, ask for a new artifact. For example, "Create another brief for the weekend audience."
+2. Review the new artifact in the artifact panel.
+
+Coworker creates a default artifact unless your request explicitly uses a supported source flow.
+
+### Duplicate an artifact
+
+1. Select the artifact you want to copy.
+2. Select the duplicate action.
+3. Edit the copy as your alternative brief or strategic direction.
+
+The original artifact stays unchanged. A duplicate doesn't inherit Planning connections. To connect it to records, select **Add or Manage Planning records** and choose them in the picker.
+
+### Switch between artifacts
+
+1. In the artifact panel, review the thumbnails, titles, and origin of each artifact.
+2. Select the artifact you want to work in. The selected artifact is highlighted in the panel.
+
+---
+
+## Notes and limitations
+
+* Each canvas supports briefs based on the configured brief schemas. Other artifact types aren't supported in this phase.
+* You can't create a Planning record from the picker.
+* Duplicating an artifact doesn't copy its Planning connections.
+* There's no automatic grouping, collections, or nested hierarchies for artifacts.
+* Planning records and artifacts don't sync fields or show "up to date" status.
+* Download is limited to supported file types.
+
