@@ -16,13 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 0%
 ---
 
 # 使用CX Enterprise Coworker從Airtable移轉至Workfront Planning
+
+<!-- add to TOC and miniTOC-->
+<!--below - from Claude, not edited yet, as of D ec 18, 2026-->
 
 ## 概觀
 

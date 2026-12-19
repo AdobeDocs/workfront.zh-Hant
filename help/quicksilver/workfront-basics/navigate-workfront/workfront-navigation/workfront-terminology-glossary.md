@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '22041'
+source-wordcount: '22070'
 ht-degree: 0%
 ---
 # [!DNL Adobe Workfront]術語辭彙表
@@ -1788,6 +1788,15 @@ The designated full time equivalency for users. A full-time user should have 100
    <p>將問題轉換為任務或專案時，被指定為問題[!UICONTROL 主要聯絡人]的使用者會成為專案或任務的[!UICONTROL 轉換的問題建立者]。 如果問題的[!UICONTROL 主要連絡人]在問題轉換後有所更新，則在轉換發生時，[!UICONTROL 轉換的問題建立者]將保留為問題的[!UICONTROL 主要連絡人]。 另請參閱本文中的「[!UICONTROL 轉換的問題建立者]」。</p> 
    </td> 
   </tr>
+<tr>
+<td>
+<p>[!UICONTROL 主要資料夾]</p>
+</td>
+<td>
+<p>與任務、問題專案（儲存Adobe雲端儲存檔案）關聯的主要檔案資料夾。</p>
+<p>稽核記錄檔會記錄對主要資料夾所做的任何變更。</p>
+</td>
+</tr>
   <tr> 
    <td>[!UICONTROL 優先順序]</td> 
    <td>可指派給任務、問題或專案以指定其重要性的值。 </td> 
