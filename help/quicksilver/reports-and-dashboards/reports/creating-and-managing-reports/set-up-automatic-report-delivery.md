@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3e9220d91f998644cd5b2a7e1ec83cdd903119af
+source-git-commit: 675f08797e28f3006fe11a0dec10e595d325d6b5
 workflow-type: tm+mt
-source-wordcount: '1355'
+source-wordcount: '1424'
 ht-degree: 3%
 ---
 # 排程自動報告傳送
@@ -102,7 +102,7 @@ ht-degree: 3%
    >
    >若要在指定時間手動傳送報告，請移至報告，然後按一下&#x200B;**報告動作** > **傳送報告** > **立即傳送**。
 
-1. 選取&#x200B;**重複傳遞**&#x200B;索引標籤。
+1. Select **重複傳遞**&#x200B;索引標籤。
 1. （視條件而定）若要修改現有的重複報告傳遞，請在對話方塊右側的&#x200B;**重複傳遞**&#x200B;區段中選取報告傳遞。
 1. 指定下列資訊：
 
@@ -132,7 +132,7 @@ ht-degree: 3%
      </tr> 
      <tr> 
       <td role="rowheader"> <p>格式</p> </td> 
-      <td> <p>選取您要用於傳送報表的格式：</p> 
+      <td> <p>Select您要用於傳送報表的格式：</p> 
        <ul> 
         <li> <p>HTML</p> </li> 
         <li> <p>PDF</p> <p>如果您選取PDF，則可以使用顯示的其他<strong>紙張大小</strong>和<strong>方向</strong>選項來格式化輸出。</p> </li> 
@@ -150,31 +150,31 @@ ht-degree: 3%
      </tr> 
      <tr> 
       <td role="rowheader"> <p>重覆</p> </td> 
-      <td> <p>選取報表應該每天、每週或每月傳送。</p> </td> 
+      <td> <p>Select報表應該每日、每週或每月傳送。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>重覆於每</p> </td> 
-      <td> <p>選取您要重複傳送的頻率。 您為此選項選取的值是根據<strong>重複</strong>下拉式清單中選取的選項。</p> </td> 
+      <td> <p>Select您希望傳遞重複進行的頻率。 您為此選項選取的值是根據<strong>重複</strong>下拉式清單中選取的選項。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>時間</p> </td> 
-      <td> <p>選取一天中要傳送傳遞的時間。</p> <p>提示：由於系統載入會影響報表傳送時間，因此排程時間與實際傳送時間之間最多可能有24小時的延遲。 如果您需要在特定時間之前傳送報表，建議在需要的時間之前排程傳送。 一般而言，我們建議將傳送排程至少早於所需日期一天。</p> </td> 
+      <td> <p>Select傳送傳遞的當天時間。</p> <p>提示：由於系統載入會影響報表傳送時間，因此排程時間與實際傳送時間之間最多可能有24小時的延遲。 如果您需要在特定時間之前傳送報表，建議在需要的時間之前排程傳送。 一般而言，我們建議將傳送排程至少早於所需日期一天。</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>重覆於</p> </td> 
       <td> <p>當<strong>重複</strong>選項設定為<strong>每週</strong>或<strong>每月</strong>時，此選項可供使用：</p> 
        <ul> 
-        <li> <p>當<strong>重複</strong>選項設定為<strong>每週</strong>時：選取傳送的星期幾。</p> </li> 
-        <li> <p>當<strong>重複</strong>選項設為<strong>每月</strong>：選取傳送是在當月、當週或當月最後一天進行（這些選項會運用您在<strong>開始於</strong>欄位中選取的日期）。</p> </li> 
+        <li> <p>當<strong>重複</strong>選項設定為<strong>每週</strong>： Select傳送的該周天數。</p> </li> 
+        <li> <p>當<strong>重複</strong>選項設為<strong>每月</strong>： Select會在當月、當週或當月最後一天傳送傳遞（這些選項會運用您在<strong>開始於</strong>欄位中選取的日期）。</p> </li> 
        </ul> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>開始於</p> </td> 
-      <td>選取排程傳遞的開始日期。</td> 
+      <td>Select排程傳遞的開始日期。</td> 
      </tr> 
      <tr> 
       <td role="rowheader"> <p>結束日期</p> </td> 
-      <td><p>選取排程傳遞的結束日期。</p> <p>備註：從您建立或更新交貨規則之日算起，結束日期不得超過13個月。</p></td> 
+      <td><p>Select排程傳送結束的日期。</p> <p>備註：從您建立或更新交貨規則之日算起，結束日期不得超過13個月。</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader"><p>使用中</p></td> 
@@ -191,7 +191,7 @@ ht-degree: 3%
 >
 >處理排程報表以進行傳送時，受內部時間限制。 如果報告花費的時間超過傳送限制，您將收到通知，且無論剩餘的任何排程傳送，都將不再傳送報告。 若要繼續傳送報告，請先嘗試透過篩選器和檢視縮小報告大小，然後建立新的排程傳送。
 >
->如果您使用排程報表傳送來透過BI工具分析Workfront資料，建議您改用Workfront Data Connect 。 如需詳細資訊，請參閱[Workfront Data Connect總覽](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md)。
+>如果您使用排程報表傳送來透過BI工具分析Workfront資料，建議您改用Workfront Data Connect 。 如需詳細資訊，請參閱[Workfront Data Connect概觀](/help/quicksilver/reports-and-dashboards/data-lake/data-lake-overview.md)。
 
 ## 刪除排程報告傳遞
 
@@ -203,31 +203,16 @@ ht-degree: 3%
 
 1. 在畫面頂端，按一下&#x200B;**報告動作**，然後從出現的下拉式清單&#x200B;**傳送報告**。 顯示&#x200B;**傳送報告**&#x200B;對話方塊。
 
-1. 選取&#x200B;**重複傳遞**&#x200B;索引標籤。
+1. Select **重複傳遞**&#x200B;索引標籤。
 1. 在對話方塊右側的&#x200B;**重複傳遞**&#x200B;區段中，按一下您要刪除的排程傳遞。
 1. 在&#x200B;**重複傳遞**&#x200B;詳細資訊區段中，按一下&#x200B;**刪除**。
 
 1. 按一下&#x200B;**刪除**&#x200B;確認。
 
-<!--
-## Video walk-through
+## 排程報表以在沙箱環境中傳送
 
-View the following video to learn how to schedule a report delivery. This video was recorded in Workfront Classic. However, the content also applies to the new Workfront experience.
+在沙箱環境中排程傳送的報告與在生產環境中排程報告相同。
 
-[ ![Video walkthrough of report delivery](assets/video-walk-through--350x197.png)](https://workfront-video.wistia.com/medias/45jffmll62)
-
-
-<h2 data-mc-conditions="QuicksilverOrClassic.Draft mode">Additional information</h2>
--->
-
-<!--
-<p data-mc-conditions="QuicksilverOrClassic.Draft mode">See also:</p>
--->
-
-<!--
-  <li data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/learningpath2/workfront-reporting-20Y0z000000blhLEAQ" target="_blank">Learning Path for reports and dashboards</a> </li>
-  -->
-
-<!--
-  <p data-mc-conditions="QuicksilverOrClassic.Draft mode"><a href="https://one.workfront.com/s/basic-report-creation-program">Basic Report Creation Program for the new Workfront experience</a> </p>
-  -->
+>[!NOTE]
+>
+>您可以在沙箱環境中設定排程報告傳遞，並透過環境升級將其移至另一個環境。 您無法直接從沙箱環境傳送要傳送的報告。 如需詳細資訊，請參閱[在Workfront環境（環境升級）之間移動物件的概述](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/environment-promotion-in-wf.md)。

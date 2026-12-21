@@ -23,9 +23,9 @@ role_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '131'
+source-wordcount: '123'
 ht-degree: 3%
 ---
 # 建立及管理報表
@@ -45,8 +45,7 @@ ht-degree: 3%
 * [報告傳遞總覽](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md)
 * [排程自動報告傳遞](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
 * [在Adobe Workfront中共用報告](../../../reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
-* [使用其他使用者的存取許可權執行並傳遞報告](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-* [在預覽Sandbox環境中傳送報告](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
+* [執行並傳遞具有其他使用者存取許可權的報告](../../../reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
 * [在報告中參考自訂表格](../../../reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
 * [匯出資料](../../../reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
 * [建立具有唯一匯率的財務資料報表](../../../reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)

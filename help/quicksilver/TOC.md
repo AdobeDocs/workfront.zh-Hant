@@ -3,9 +3,9 @@ user-guide-title: Workfront 指南
 user-guide-description: 使用文件、教學課程和其他資源，了解如何在您的組織中實作並有效使用 Adobe Workfront。
 role: User
 feature-set: Workfront
-source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '14833'
+source-wordcount: '14825'
 ht-degree: 2%
 ---
 # Workfront 指南 {#using}
@@ -1725,7 +1725,6 @@ ht-degree: 2%
       * [排程自動報告傳送](reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)
       * [在Adobe Workfront中共用報表](reports-and-dashboards/reports/creating-and-managing-reports/share-report.md)
       * [執行並傳遞具有其他使用者存取許可權的報告](reports-and-dashboards/reports/creating-and-managing-reports/run-deliver-report-access-rights-another-user.md)
-      * [在預覽Sandbox環境中傳送報告](reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)
       * [在報表中參考自訂表單](reports-and-dashboards/reports/creating-and-managing-reports/reference-custom-form-report.md)
       * [匯出資料](reports-and-dashboards/reports/creating-and-managing-reports/export-data.md)
       * [建立具有唯一匯率的財務資料報表](reports-and-dashboards/reports/creating-and-managing-reports/create-financial-data-reports-unique-exchange-rates.md)
