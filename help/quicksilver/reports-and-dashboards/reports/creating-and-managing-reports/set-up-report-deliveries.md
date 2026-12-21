@@ -28,9 +28,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cde4790120ba508fc1745ff720964f00e45082
+source-git-commit: 0c10377909ac1dce486e39ac532611d26d9254cd
 workflow-type: tm+mt
-source-wordcount: '1582'
+source-wordcount: '1558'
 ht-degree: 0%
 ---
 # 報表傳送概覽
@@ -45,8 +45,8 @@ ht-degree: 0%
 
 如需設定報表傳送的相關資訊，請參閱文章[排程自動報表傳送](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-automatic-report-delivery.md)。
 
-您無法排程報表進行傳送，也無法在「預覽Sandbox」環境中手動傳送。 如需有關預覽沙箱的詳細資訊，請參閱文章[Adobe Workfront預覽沙箱環境](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md)。\
-如需有關在預覽Sandbox環境中傳送報告的詳細資訊，請參閱文章[在預覽Sandbox環境中傳送報告](../../../reports-and-dashboards/reports/creating-and-managing-reports/send-report-preview-sandbox-environment.md)。
+您無法排程報表進行傳送，也無法在「預覽Sandbox」環境中手動傳送。 如需有關預覽沙箱的詳細資訊，請參閱文章[Adobe Workfront預覽沙箱環境](../../../administration-and-setup/set-up-workfront/workfront-testing-environments/wf-preview-sandbox-environment.md)。
+
 
 ## 報告傳遞限制
 
@@ -58,7 +58,7 @@ ht-degree: 0%
 
 * 您最多可以為任何指定報告排程10個重複報告傳遞。
 * 只有當您是報表的建立者時，才能排程報表傳送。 如果您需要傳送未建立的報表，可以手動傳送。
-* <span class="preview">在預覽中，每個排程報告傳送都必須有已定義的結束日期。 如果先前已將傳送設為「從不」，Workfront會自動將結束日期設為下次傳送報表日期起的13個月。</span>
+* 每個排程報告傳送都必須有已定義的結束日期。 如果先前已將傳送設為「永不」，Workfront會自動將結束日期設為下次傳送報表日期起的13個月。
 
 ## 匯出限制
 
