@@ -1,7 +1,7 @@
 ---
-title: CX Enterprise Coworker中的Workfront技能
+title: CX Enterprise Coworker中的Workfront技能和功能
 content-type: reference
-description: 瞭解Adobe Workfront中同事的可用技能。
+description: 瞭解Adobe Workfront中可供同事使用的技能和功能。
 author: Becky
 feature: Get Started with Workfront
 product_v2:
@@ -10,26 +10,54 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 67d5ab98bdddbf4ed82724c2c0138d70ee3d2793
 workflow-type: tm+mt
-source-wordcount: '462'
-ht-degree: 3%
+source-wordcount: '672'
+ht-degree: 2%
 ---
-# CX Enterprise Coworker中的Workfront技能
+# CX Enterprise Coworker中的Workfront技能和功能
 
 >[!IMPORTANT]
 >
 >AI助理在2027年4月15日後將不再可用。
 
-本文列出Workfront中CX Enterprise Coworker目前可用的技能。
+本文列出Workfront中CX Enterprise Coworker目前可用的功能和技能。
+
+## 功能
+
+以下是Workfront中同事的一般功能。 若要讓同事提出逐步計畫並暫停您的核准，再採取行動，請在聊天輸入方塊中開啟計畫模式。
+
+* **尋找並報告工作。** 以簡單語言搜尋並列出專案、任務、問題、使用者和投資組合。
+* **工作摘要。** 概述專案、任務和問題，包括「本專案的最後一週」。
+* **建立和管理工作。** 建立、更新及刪除專案、任務及工作分派，包括從範本建立的專案。
+* **管理核准。** 新增或移除參與者和階段、設定截止日期、傳送提醒，以及建立或套用核准範本。
+<!--
+Pushed to the Jan 7 release. Uncomment at release.
+* **Make approval decisions.** Approve or reject approvals on your behalf.
+* **Manage grouped approvals.** Create and update grouped approvals.
+-->
+* **使用Workfront Planning。** 查詢及管理記錄、記錄型別和檢視，包括使用Planning Designer。
+* **使用構思空間（測試版）。** 集思廣益，建立行銷活動簡報，並進行研究。
+* **回答產品問題。** 從Workfront檔案中擷取指示和參考資訊。
+* **跨Adobe工作。** 從右側面板存取其他Adobe產品，或跳至完整的Co-worker介面。
+* **遵循許可權。** 將動作限製為您在Workfront中已允許執行的操作，預設為唯讀存取。
+
+## 技能
 
 這些技能所涵蓋的技能可在同事中透過對話介面取得，您不需要直接呼叫這些技能。 不過，如果您確實要直接呼叫技能，可以在「同事」面板中輸入斜線`/`並輸入技能名稱，以呼叫技能。
 
 對於範例提示，請參閱文章[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)中的提示。
 
-## Workfront規劃技能
+* [Workfront規劃技能](#workfront-planning-skills)
+* [Workfront技能](#workfront-skills)
 
-### Workfront Planning解決方案設計師
+### Workfront規劃技能
+
+* [Workfront Planning解決方案設計師](#workfront-planning-solution-architect)
+* [管理Workfront Planning](#manage-workfront-planning)
+* [創意力空間（測試版）技能](#ideation-space-beta-skills)
+
+#### Workfront Planning解決方案設計師
 
 名稱： `wf-planning-solution-architect`
 
@@ -45,7 +73,7 @@ ht-degree: 3%
 * 整合
 * 依定價層級區分的產品限制
 
-### 管理Workfront Planning
+#### 管理Workfront Planning
 
 名稱： `manage-workfront-planning`
 
@@ -59,7 +87,7 @@ ht-degree: 3%
 * 記錄
 * 業務規則
 
-### 創意力空間（測試版）技能
+#### 創意力空間（測試版）技能
 
 >[!NOTE]
 >
@@ -81,9 +109,12 @@ ht-degree: 3%
 * 入門提示 — 取得建議的提示，以開始或擴大您的構思。
 * 開啟畫布 — 啟動或跳至創意空間畫布（從應用程式外部的常規聊天開始時使用）。
 
-## Workfront技能
+### Workfront技能
 
-### 管理Workfront物件
+* [管理Workfront物件](#manage-workfront-objects)
+* [查詢Workfront資料](#query-workfront-data)
+
+#### 管理Workfront物件
 
 名稱： `manage-workfront-objects`
 
@@ -94,7 +125,7 @@ ht-degree: 3%
 * 設定計畫日期
 * 指派任務
 
-### 查詢Workfront資料
+#### 查詢Workfront資料
 
 名稱： `query-workfront-data`
 
@@ -105,5 +136,6 @@ ht-degree: 3%
 * 問題
 * 使用者
 * 專案組合
+
 
 
