@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 4cf202e9fcb76213cce2c7d3bc1f2db38149ac92
 workflow-type: tm+mt
-source-wordcount: '974'
+source-wordcount: '977'
 ht-degree: 5%
 ---
 
@@ -122,7 +122,12 @@ ht-degree: 5%
 | 自訂表單 | |
 | 優先順序 | |
 
-> **注意：**&#x200B;變更&#x200B;**動作**&#x200B;會清除您已設定的任何欄位，並僅顯示新選取範圍的欄位。 請先選擇動作，然後再填寫其他設定。
+> **注意：**&#x200B;在「建立單一任務」和「建立單一問題」之間切換動作會刻意保留相容的共用欄位（父專案、受指派人、優先順序），並只清除目標物件型別無效的欄位。<!--from Clint G in slack: https://workfront.slack.com/archives/C0CSDVBLXV3/p1797287893591089-->
+
+<!--
+Old, not accurate: 
+Changing the **Action** clears any fields you already configured and shows only the fields for the new selection. Choose the action before you fill in the other settings.
+-->
 
 ## &#x200B;4. 共用表單
 
