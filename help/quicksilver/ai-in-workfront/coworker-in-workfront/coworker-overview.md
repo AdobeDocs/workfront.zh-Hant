@@ -10,9 +10,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: e33b4264741f952524f84c192da1cf7ace1eaac3
 workflow-type: tm+mt
-source-wordcount: '287'
+source-wordcount: '291'
 ht-degree: 0%
 ---
 # Workfront中的CX Enterprise Coworker概觀
@@ -33,7 +33,7 @@ CX Enterprise Coworker Chat是一個用於完成工作的對話式介面，現�
 
 如需有關在Workfront中使用同事的資訊，請參閱[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
 
-如需Workfront中同事可用的技能，請參閱CX Enterprise Coworker中的[Workfront技能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)。
+如需Workfront中同事可用的技能和功能，請參閱CX Enterprise Coworker中的[Workfront技能和功能](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md)。
 
 例如，在Workfront中提示Co-worker，請參閱文章[使用Adobe Workfront MCP伺服器](/help/quicksilver/ai-in-workfront/workfront-mcp-server/use-workfront-mcp-server.md)中的提示。
 
