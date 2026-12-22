@@ -61,7 +61,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md#new-system-preference-to-apply-advanced-display-logic-in-bulk-edits">新的系統偏好設定，可在大量編輯中套用進階顯示邏輯</a></p>
-                <p>[！BADGE Workflow Prime或更高版本]{type=Informational}</p>
+                <p>[!BADGE Workflow Prime或更高版本]{type=Informational}</p>
                 <p>您現在可以使用系統偏好設定中的新設定，設定當大量編輯物件時進階顯示邏輯是否有效。</p>
             </td>
             <td><p>2026年12月3日</p></td>
@@ -71,7 +71,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md#convert-basic-display-logic-to-advanced-display-logic">將基本顯示邏輯轉換為進階顯示邏輯</a></p>
-                <p>[！BADGE Workflow Prime或更高版本]{type=Informational}</p>
+                <p>[!BADGE Workflow Prime或更高版本]{type=Informational}</p>
                 <p>開啟進階邏輯選項時，現有的基本顯示邏輯會自動轉換為進階顯示邏輯公式。</p>
             </td>
             <td><p>2026年12月3日</p></td>
@@ -128,7 +128,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md#interface-update-for-timesheet-profiles-and-hour-types-lists">週期性時程表及小時型別清單的介面更新</a></p>
-                <p>[！BADGE Off Schedule]{type=Neutral}</p>
+                <p>[!BADGE Off Schedule]{type=Neutral}</p>
                 <p>「設定」中的「週期性時程表」和「小時型別」清單具有更新的外觀，現在已增強清單。</p>
             </td>
             <td><p>2026年11月19日</p></td>
@@ -138,7 +138,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md#environment-promotion-available-for-workfront-planning">適用於Workfront Planning的環境升級</a></p>
-                <p>[！BADGE Off Schedule]{type=Neutral}</p>
+                <p>[!BADGE Off Schedule]{type=Neutral}</p>
                 <p>Workfront管理員現在可以將Workfront Planning工作區及其物件從一個環境提升至另一個環境。</p>
             </td>
             <td><p>2026年12月17日</p></td>
@@ -175,7 +175,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-admin-and-setup.md#change-history-now-tracks-canvas-dashboard-objects">變更記錄現在會追蹤畫布控制面板物件</a></p>
-                <p>[！BADGE Off Schedule]{type=Neutral}</p>
+                <p>[!BADGE Off Schedule]{type=Neutral}</p>
                 <p>「變更歷史記錄」現在會記錄建立、更新或刪除畫布控制面板或報表的人員、變更時間以及變更內容。</p>
             </td>
             <td><p>2026年10月29日</p></td>
@@ -258,7 +258,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#configure-the-request-reviewer-prebuilt-ai-collaborator">設定請求檢閱者預先建立的AI共同作業人員</a></p>
-                <p>[！BADGE同時發行]{type=Neutral}</p>
+                <p>[!BADGE 同時發行]{type=Neutral}</p>
                 <p>管理員現在可以將請求稽核者（預先建立的AI Collaborator）設定為工作代理程式，以檢查資訊是否遺失或不一致的問題。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -280,7 +280,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#use-writer-playbooks-to-create-work-agents">使用Writer教戰手冊建立工作代理</a></p>
-                <p>[！BADGE同時發行]{type=Neutral}</p>
+                <p>[!BADGE 同時發行]{type=Neutral}</p>
                 <p>您現在可以使用Writer教戰手冊來建立工作代理。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -290,7 +290,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#work-agents-adobe-native-support">工作代理程式：Adobe原生支援</a></p>
-                <p>[！BADGE同時發行]{type=Neutral}</p>
+                <p>[!BADGE 同時發行]{type=Neutral}</p>
                 <p>您現在可以建立使用CX Enterprise Coworker Collaborator的工作代理程式，該工作代理程式會使用Adobe CX Enterprise Coworker完成工作請求，而不需要設定外部平台或輸入外部認證。</p>
             </td>
             <td><p>2026年11月12日</p></td>
@@ -342,8 +342,8 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md#new-features-in-adobe-cloud-drive-v120">Adobe Cloud Drive v1.2.0中的新功能</a></p>
-                <p>[！BADGE同時發行]{type=Neutral}</p>
-                <p>[！BADGE Workflow Ultimate]{type=Informative}</p>
+                <p>[!BADGE 同時發行]{type=Neutral}</p>
+                <p>[!BADGE Workflow Ultimate]{type=Informative}</p>
                 <p>Adobe Cloud Drive v1.2.0匯入Direct Upload、暫停並繼續同步、版本記錄、本機儲存空間管理、同步活動以及Workfront中的開啟。</p>
             </td>
             <td><p>2026年11月25日</p></td>
@@ -470,7 +470,7 @@ ht-degree: 1%
         <tr>
             <td>
                 <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md#unavailable-status-guidance">無法使用的狀態指引</a></p>
-                <p>[！BADGE Off Schedule]{type=Neutral}</p>
+                <p>[!BADGE Off Schedule]{type=Neutral}</p>
                 <p>當已儲存的問題、任務或專案狀態無法使用時，現在會出現警告，說明原因並顯示已儲存的狀態代碼。</p>
             </td>
             <td><p>2026年11月4</p></td>
@@ -783,14 +783,14 @@ Workfront Planning現在包含創意空間，這是團隊可以擷取、組織�
 
 作為報表中的替代專案，您可以使用建議的文字模式代碼（視需要使用`costRates`或`billingRates`）：
 
-    ``
+    &grave;&grave;
     displayname=Test
     listdelimiter=&lt;br>
     listmethod=nested(costRates)。lists
     type=iterate
     valueexpression=CONCAT({startDate}，&quot; - &quot;，{endDate}，&quot;： &quot;，{value})
     valueformat=HTML
-    ``
+    &grave;&grave;
 
 有關工作角色費率的資訊，請參閱[建立和管理工作角色](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md)。
 
