@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 3%
+source-wordcount: '587'
+ht-degree: 4%
 ---
 # 在Workfront中使用CX Enterprise Coworker
+
+<div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
 
 您可以在Workfront中存取CX Enterprise Coworker。
 
@@ -26,7 +28,7 @@ ht-degree: 3%
 
 由於同事是較大的Adobe CX Enterprise生態系統的一部分，因此您可以使用Co-worker在其他Adobe產品中處理資訊和物件（在Workfront的右側邊欄中），也可以從Workfront跳轉到Adobe Co-worker介面。
 
-如需在Workfront外部的同事及其功能的詳細資訊，請參閱[Adobe CX Enterprise Coworker聊天總覽](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/overview)。
+如需在Workfront外部的同事及其功能的詳細資訊，請參閱[Adobe CX Enterprise Coworker聊天總覽](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview)。
 
 
 ## 存取權要求
@@ -62,8 +64,12 @@ ht-degree: 3%
 
 ## 在Workfront中使用同事
 
-1. 在任何Workfront頁面頂端，按一下同事圖示![同事圖示](assets/coworker-icon.png)。
-1. 在熒幕右側的面板中輸入您的問題或提示。
+1. 執行下列其中一項：
+
+   * 在任何Workfront頁面頂端，按一下同事圖示![同事圖示](assets/coworker-icon.png)。
+   * <span class="preview">在首頁上，在頁面頂端的&#x200B;**詢問同事**&#x200B;方塊中輸入問題或提示，或按一下建議的提示。 如需詳細資訊，請參閱[從住家詢問同事](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box)。</span>
+
+1. （視條件而定）如果您按一下「同事」圖示，請在畫面右側的面板中輸入您的問題或提示。
 
 1. 如果Co-worker沒有提供您需要的答案，請調整您的提示，然後再試一次。
 
@@ -79,11 +85,11 @@ ht-degree: 3%
    * **麥克風**：使用語音輸入聽寫您的訊息。 Select再次停止錄製。
    * **傳送**：傳送訊息。 當同事聊天正在回應時，這會變成您可以用來中斷的「停止」控制項。
 
-   如需這些動作的詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[聊天輸入方塊](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box)。
+   如需這些動作的詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[聊天輸入方塊](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box)。
 
 1. 若要檢視和管理先前的聊天，請按一下「同事」面板中的「聊天」圖示![「聊天」圖示](assets/ai-icon.png)。
 
-   如需有關聊天室的詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[管理您的聊天室](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats)。
+   如需有關聊天室的詳細資訊，請參閱Adobe CX Enterprise Coworker檔案中的[管理您的聊天室](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats)。
 1. 若要展開「同事」面板，請按一下「展開」圖示![「展開」圖示](assets/coworker-expand-icon.png)。
 1. 若要進入Adobe CX Enterprise Coworker介面，請按一下頁面右上角的「應用程式」圖示![「應用程式」圖示](assets/apps-icon.png)，然後從可用應用程式清單中選取「同事」。
 
