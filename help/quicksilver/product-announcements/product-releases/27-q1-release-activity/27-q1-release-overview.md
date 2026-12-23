@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: cb2d725bd00e6df4a7b2dac171bae83e9a9d945c
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '2837'
+source-wordcount: '2873'
 ht-degree: 1%
 ---
 
@@ -218,6 +218,15 @@ ht-degree: 1%
             <td><strong>預覽</strong></td>
             <td><strong>快速發行</strong></td>
             <td><strong>每季</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md#ask-coworker-from-the-top-of-home">從首頁頂端詢問同事</a></p>
+                <p>首頁現在於頁面頂端包含一個「同事」提示方塊，可在側邊面板中開啟「同事」。</p>
+            </td>
+            <td><p>2026年12月3日</p></td>
+            <td><p>2026年12月17日</p></td>
+            <td><p>2027年1月21日</p></td>
         </tr>
         <tr>
             <td>
@@ -727,10 +736,6 @@ ht-degree: 1%
 如需有關下載和更新案頭校訂檢視器的資訊，請參閱[更新案頭校訂檢視器](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer)。
 
 ## 公告
-
-<!--
-becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
--->
 
 ### AI助理在2027年4月15日之後將不再可用
 

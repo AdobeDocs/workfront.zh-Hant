@@ -10,12 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 24dc4011a3326821fde5dc955cdf13da46b0d2b8
 workflow-type: tm+mt
-source-wordcount: '518'
-ht-degree: 3%
+source-wordcount: '587'
+ht-degree: 4%
 ---
 # 在Workfront中使用CX Enterprise Coworker
+
+<div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
 
 您可以在Workfront中存取CX Enterprise Coworker。
 
@@ -62,8 +64,12 @@ ht-degree: 3%
 
 ## 在Workfront中使用同事
 
-1. 在任何Workfront頁面頂端，按一下同事圖示![同事圖示](assets/coworker-icon.png)。
-1. 在熒幕右側的面板中輸入您的問題或提示。
+1. 執行下列其中一項：
+
+   * 在任何Workfront頁面頂端，按一下同事圖示![同事圖示](assets/coworker-icon.png)。
+   * <span class="preview">在首頁上，在頁面頂端的&#x200B;**詢問同事**&#x200B;方塊中輸入問題或提示，或按一下建議的提示。 如需詳細資訊，請參閱[從住家詢問同事](/help/quicksilver/workfront-basics/using-home/using-the-home-area/get-started-with-home.md#coworker-prompt-box)。</span>
+
+1. （視條件而定）如果您按一下「同事」圖示，請在畫面右側的面板中輸入您的問題或提示。
 
 1. 如果Co-worker沒有提供您需要的答案，請調整您的提示，然後再試一次。
 

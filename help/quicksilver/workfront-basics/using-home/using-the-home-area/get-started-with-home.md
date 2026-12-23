@@ -18,9 +18,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 1dfe5e65561accf5232045ae70b43a03656f4e79
 workflow-type: tm+mt
-source-wordcount: '1003'
+source-wordcount: '1106'
 ht-degree: 6%
 ---
 # 開始使用首頁
@@ -37,6 +37,9 @@ ht-degree: 6%
 >
 >本文內容已由開始使用新首頁文章的內容取代。 「新首頁」現在稱為「首頁」。
 
+
+<div class="preview">本頁醒目提示的資訊指出尚未普遍可用的功能。 它僅在預覽環境中可供所有客戶使用。</div>
+
 Adobe Workfront新的首頁體驗旨在改善目前的首頁體驗，同時提供更靈活的方式讓您聚焦於正確的工作。
 
 新首頁是管理您工作的強大新功能。 您可以自訂此彈性空間，以強調您最重要的工作，並簡化您的任務、問題、請求和核准管理。
@@ -44,6 +47,19 @@ Adobe Workfront新的首頁體驗旨在改善目前的首頁體驗，同時提�
 ## 自訂新首頁
 
 全新的「首頁」可高度客製化，讓您選取追蹤您最重要工作的小工具，根據工作到期日篩選工作範圍，甚至新增一絲顏色。
+
+
+<div class="preview">
+
+### 同事提示方塊 {#coworker-prompt-box}
+
+在「首頁」頂端的「問候語」下方會顯示提示方塊，可讓您在不離開首頁的情況下與CX Enterprise Coworker展開對話。 在方塊中輸入問題、構想或任務，或按一下其中一個建議的提示，「同事」會在側面板中開啟，以回應您的提示。
+
+如果看不到此方塊，則不會為您的組織啟用「同事」。
+
+如需詳細資訊，請參閱[在Workfront中使用CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md)。
+
+</div>
 
 ### 小工具
 
